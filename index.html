@@ -754,6 +754,7 @@
 
   // 蝦皮／台灣樂天搜尋：日文片假名品牌 → 台灣搜尋得到的名稱
   const BRAND_KANA = {
+    "エスティ ローダー": "ESTÉE LAUDER", "エスティローダー": "ESTÉE LAUDER", "プレミアアンチエイジング": "DUO", "オルビス": "ORBIS", "パピリオ": "PAPILIO", "シャボン玉": "Shabondama", "ドクターエア": "DOCTORAIR",
     "ブリリアージュ": "BRILLIAGE", "ジョー マローン": "Jo Malone London", "ジョーマローン": "Jo Malone London", "23yearsold": "23years old", "23years old": "23years old", "23YEARSOLD": "23years old", "クレイツイオン": "CREATE ION", "クレイツ イオン": "CREATE ION", "アルソア": "ARSOA", "コタ アイ ケア": "COTA i CARE", "ロージーローザ": "Rosy Rosa",
     "ミラノコレクション": "Kanebo Milano Collection", "キールズ": "Kiehl's 契爾氏", "kiehl's": "Kiehl's 契爾氏", "エヌオーガニック": "N organic", "N organic": "N organic",
     "リファカラット": "ReFa", "プリマヴィスタ": "Primavista", "CLINIQUE": "倩碧", "オルナオーガニック": "ORNA ORGANIC", "エスハートエス": "S-HEART-S", "shearts": "S-HEART-S", "レコルト": "récolte",
@@ -1055,7 +1056,58 @@
     [/ジェントル ?スキン ?クレンザー/, "溫和潔膚乳"], [/セタフィル.*モイスチャライジング ?クリーム|モイスチャライジング ?クリーム.*セタフィル/, "長效潤膚霜"],
     [/エスト.*ザ ?ローション/, "The Lotion"], [/アベンヌ ?ウオーター|アベンヌ ?ウォーター/, "舒護活泉水"], [/ビューティーアイズ ?エッセンスシート/, "Beauty Eyes Essence Sheet"],
     [/オージュア/, "Aujua"], [/セリオキシル/, "Serioxyl"], [/ワンダーシールド/, "Wonder Shield"], [/アヴェダ.*パドルブラシ|パドルブラシ.*AVEDA/, "Paddle Brush"], [/エレメアカール/, "Elemea Curl"],
-    [/クロノビューティ/, "Chrono Beauty"], [/ソフトストーン/, "Soft Stone W"], [/スーパーリッチシャイン/, "Super Rich Shine"], [/オルビス.*ザ ?クレンジング ?オイル/, "The Cleansing Oil 卸妝油"], [/オルビスユー/, "ORBIS U"]
+    [/クロノビューティ/, "Chrono Beauty"], [/ソフトストーン/, "Soft Stone W"], [/スーパーリッチシャイン/, "Super Rich Shine"], [/オルビス.*ザ ?クレンジング ?オイル/, "The Cleansing Oil 卸妝油"], [/オルビスユー/, "ORBIS U"],
+    // 第 2 輪（2026-11-30）：品牌官方英文名（有台灣正式名稱才寫中文）；療效系列不命名
+    [/(マック|M・A・C|MAC).{0,20}プロ ?ブロウ ?ディファイナー/, "Pro Brow Definer"], [/カラー ?エクセス ?ジェル ?ペンシル/, "Colour Excess Gel Pencil"], [/(マック|M・A・C|MAC).{0,20}ミネラライズ ?ブラッシュ/, "Mineralize Blush"],
+    [/グロー ?プレイ ?クッショニー ?ブラッシュ/, "Glow Play Cushiony Blush"], [/スクワート ?プランピング ?グロス/, "Squirt Plumping Gloss Stick"], [/M・A・C.*ブラシ ?クレンザー/, "Brush Cleanser"],
+    [/アディクト ?リップ ?マキシマイザー/, "Addict Lip Maximizer"], [/アディクト ?リップ ?グロウ(?! ?オイル)/, "Addict Lip Glow"], [/スキン ?フォーエヴァー ?スキン ?コレクト|スキンフォーエヴァースキンコレクト/, "Forever Skin Correct"],
+    [/フォーエヴァー ?スキン ?パーフェクト ?スティック/, "Forever Skin Perfect Stick"], [/フォーエヴァー ?ベルベット ?ヴェール/, "Forever Velvet Veil"], [/ショウ ?サンク ?クルール/, "Diorshow 5 Couleurs"],
+    [/バックステージ ?ロージー ?グロウ/, "Backstage Rosy Glow"], [/バックステージ ?グロウ ?マキシマイザー/, "Backstage Glow Maximizer Palette"],
+    [/シィル ?ブースター/, "Cils Booster"], [/イプノ ?ドール/, "Hypnôse Doll Eyes"], [/イプノーズ/, "Hypnôse"], [/ラッシュ ?イドル/, "Lash Idôle"], [/UV ?エクスペール ?トーン ?アップ/, "UV Expert Tone Up"],
+    [/ムース ?エクラ/, "Mousse Éclat"], [/ジェニフィック.{0,12}ライト ?パール/, "Advanced Génifique Light Pearl"], [/イドル ?リップ ?ライナー/, "Idôle Lip Liner"],
+    
+    
+    [/ラッシュ ?ビルディング ?プライマー/, "Lash Building Primer"], [/ドラマティカリー ?ディファレント/, "Dramatically Different Moisturizing Lotion+"], [/テイク ?ザ ?デイ ?オフ/, "Take The Day Off"],
+    [/クリニーク.*クイック ?ライナー ?フォー ?アイ/, "Quickliner For Eyes Intense"], [/クリニーク.{0,6}インパクト ?リキッド ?アイライナー/, "High Impact Liquid Eyeliner"],
+    [/ケイト ?ザ ?アイカラー/, "The Eye Color"],
+    
+    [/アンリミテッド ?ラスティング ?フルイド/, "Unlimited Lasting Fluid"], [/アンリミテッド ?mopo|アンリミテッド ?モポ/, "Unlimited mopo Loose Powder"],
+    [/グロス ?アブソリュ/, "Gloss Absolu"], [/クロノロジスト/, "Chronologiste"], [/シモン ?テルミック/, "Ciment Thermique"], [/ネクター ?テルミック/, "Nectar Thermique"],
+    [/ラブ ?シャイン/, "Loveshine"], [/オールアワーズ/, "All Hours"], [/ラディアント ?タッチ ?グロウ ?パクト/, "Touche Éclat Glow Pact"], [/ラディアント ?タッチ/, "Touche Éclat"], [/クチュール ?ミニ ?クラッチ/, "Couture Mini Clutch"],
+    [/アフターグロー ?センシュアル ?シャイン/, "Afterglow Sensual Shine Lipstick"], [/アフターグロー ?リキッド ?ブラッシュ/, "Afterglow Liquid Blush"], [/ソフト ?マット ?コンプリート ?コンシーラー/, "Soft Matte Complete Concealer"],
+    [/ライト ?リフレクティング ?セッティング ?パウダー/, "Light Reflecting Setting Powder"], [/ナチュラル ?ラディアント ?ロングウェア ?クッション/, "Natural Radiant Longwear Cushion"],
+    [/B\.A ?ローション/, "B.A Lotion"], [/B\.A ?ミルク/, "B.A Milk"], [/B\.A ?3D ?コンシーラー/, "B.A 3D Concealer"],
+    [/フィット ?ミー/, "Fit Me"], [/マグナム/, "Volum' Express The Magnum"], [/ボリューム ?エクスプレス ?ハイパーカール|ハイパーカール/, "Volum' Express Hyper Curl"],
+    [/エクストラ ?リップ ?ティンテッド ?バーム/, "Extra Lip Tint"], [/シアー ?フィニッシュ ?プレスト ?パウダー/, "Sheer Finish Pressed Powder"], [/スキン ?コレクター ?スティック/, "Skin Corrector Stick"],
+    [/プリサイス ?ブロー ?ペンシル/, "Precise Brow Pencil"], [/ビタ ?エンリッチド/, "Vitamin Enriched Face Base"],
+    
+    [/ルージュ ?デュオ ?ウルトラ ?トゥニュ/, "Le Rouge Duo Ultra Tenue"], [/ボーム ?エサンシ?エル/, "Baume Essentiel"], [/クレイヨン ?レーヴル/, "Le Crayon Lèvres"], [/キャトル ?オンブル/, "Les 4 Ombres"],
+    [/パレット ?スルスィル/, "La Palette Sourcils"], [/スティロ ?スルスィル/, "Stylo Sourcils Waterproof"], [/クレーム ?マン/, "La Crème Main"],
+    [/フェイシャル ?トリートメント ?マスク/, "Facial Treatment Mask"], [/フェイシャル ?トリートメント ?クリア ?ローション/, "Facial Treatment Clear Lotion"], [/フェイシャル ?トリートメント ?ジェントル ?クレンザー/, "Facial Treatment Gentle Cleanser"],
+    [/ビューテック ?ドライヤー ?プロ/, "Beautech Dryer Pro"], 
+    [/エッセンス ?スキン ?グロウ ?プライマー/, "Essence Skin Glow Primer"], [/マイクロ ?ライナー ?インク/, "MicroLiner Ink"], [/リップ ?ライナー ?インク ?デュオ/, "LipLiner InkDuo"],
+    [/アルティミューン ?パワライジング/, "Ultimune Power Infusing Serum"], [/オイデルミン/, "Eudermine"],
+    
+    
+    [/スムース ?シャイン.{0,6}ドライヤー/, "Smooth Shine Dryer"],
+    [/オイル ?リッチ ?グロウ ?ルース/, "Oil Rich Glow Loose Powder"], [/シアー ?ルース ?パウダー ?e/, "Sheer Loose Powder"], [/コンプレクション ?フェイス ?カラー/, "Complexion Face Color"],
+    [/3D ?コントロール ?アイブロウ/, "3D Control Eyebrow"], [/ザ ?リクイド ?ファンデーション ?e/, "The Liquid Foundation"], [/ブラー ?リクイド ?リップ/, "Blur Liquid Lip"], [/クリーミィ ?カバー ?コンシーラー/, "Creamy Cover Concealer"],
+    
+    
+    [/(ロッシュ ?ポゼ|ROCHE).{0,20}トーンアップ ?UV/, "UVIDEA XL Tone Up"], [/(ロッシュ ?ポゼ|ROCHE).{0,30}UV ?イデア|UV ?イデア ?XL/, "UVIDEA XL"], [/エファクラ ?フォーミング/, "Effaclar 淨透潔膚凝膠"], [/レスペクティッシム ?ポイント ?メイクアップ ?リムーバー/, "Respectissime 眼唇卸妝液"],
+    [/ラスティング ?ジェル ?クリーミィ/, "Lasting Gel Creamy Foundation"], [/フローレス ?カバレッジ/, "Liquid Foundation Flawless Coverage"], [/UV ?フェイス ?プロテクター/, "UV Face Protector"],
+    [/ピュア ?コンプレクション ?ブラッシュ/, "Pure Complexion Blush"], [/シンクロマティック ?アイシャドウ/, "Syncromatic Eyeshadow Palette"], [/コレクティング ?ヴェール ?コンシーラー/, "Correcting Veil Concealer"],
+    
+    
+    
+    
+    
+    
+    [/イングリッシュ ?ペアー ?＆ ?フリージア/, "English Pear & Freesia"],
+    
+    [/メルティング ?カラー ?バーム/, "Melting Color Balm Kit"],
+    // 查到國際通路／免稅店正式英文名才加回
+    [/クイック ?ラッシュ ?カーラー(?! ?リムーバー)/, "Quick Lash Curler"], [/3D ?アイブロウ ?カラー/, "3D Eyebrow Color"], [/スキン ?モデリング ?アイズ/, "Skin Modeling Eyes"], [/スタイリング ?アイゾーン ?コンパクト/, "Styling Eye Zone Compact"],
   ];
   function withZh(p) {
     if (!p || p.twName || p.isOY || p.zhAuto) return p;
@@ -1082,7 +1134,33 @@
       else z = zhTitle(p.brand, p.itype, p.jp, p.country);
     }
     if (z) { p.name = z; p.zhAuto = true; }
+    noKanaName(p);
     return p;
+  }
+  // 最後把關：顯示名稱不留日文假名。品牌是日文 → 換成英文品牌名（BRAND_KANA）或括號裡的英文，沒有就不寫品牌；
+  // 名稱還是日文 → 用「品牌＋中文品項＋英文系列字＋規格」
+  const OTHER_ZH = [[/シャワーホース/, "蓮蓬頭水管"], [/シャワーヘッド/, "蓮蓬頭"], [/口腔洗浄器|ジェットウォッシャー/, "沖牙機"], [/エチケットカッター/, "鼻毛修剪器"], [/替刃/, "替換刀頭"],
+    [/ネックマッサージ/, "頸部按摩器"], [/ハンディガン|マッサージガン/, "按摩槍"], [/マッサージ|コリラックス/, "按摩器"], [/ワイドハイター|漂白/, "漂白劑"], [/シミ ?と?り/, "衣物去漬劑"],
+    [/トイレ|尿石/, "馬桶清潔劑"], [/油汚れ/, "油污清潔劑"], [/撥水スプレー|コーティングスプレー/, "防水噴霧"], [/カビ|ヌメリ|排水口/, "排水口清潔劑"], [/バケツ/, "摺疊水桶"],
+    [/スタンプネイル|スタンパー/, "指甲彩繪印章"], [/シール/, "貼紙"], [/サブスク/, "美妝訂閱盒"], [/洗たく用せっけん|洗濯洗剤|洗剤/, "洗衣精"], [/柔軟剤/, "柔軟精"],
+    [/ヘアアイロン|ファインウェーブ/, "整髮器"], [/ドライヤー/, "吹風機"], [/レプロナイザー|REPRONIZER/, "吹風機"], [/シャンプー/, "洗髮精"], [/トリートメント/, "護髮"],
+    [/スキンベース|ベース/, "妝前乳"], [/アウトレット/, "福利品"]];
+  function noKanaName(p) {
+    const KANA = /[ぁ-ゖァ-ヺ]/;
+    let b = String(p.brand || "").trim();
+    if (KANA.test(b)) {
+      const k = Object.entries(BRAND_KANA).find(([jk]) => b.includes(jk));
+      const latin = (b.match(/[A-Za-z][A-Za-z&.'\- ]+[A-Za-z]/) || [])[0] || "";
+      const nb = k && !KANA.test(k[1]) ? k[1].replace(/\s*(吹風機|除毛|洗衣精|洗衣球|洗衣|柔軟精|泡澡錠|眼影)$/, "") : latin;
+      if (String(p.name || "").startsWith(b)) p.name = (nb + " " + p.name.slice(b.length).trim()).trim();
+      b = nb;
+    }
+    if (!KANA.test(p.name || "")) return;
+    const jp = p.jp || p.name || "";
+    const w = (OTHER_ZH.find(([re]) => re.test(jp)) || [])[1] || (p.itype && p.itype !== "other" ? zhTypeWord(p.itype, jp) : (p.cat || "") + "用品");
+    const se = seriesWords(jp, b), sp = zhSpec(jp);
+    p.name = [b, w, se].filter(Boolean).join(" ") + (sp.length ? `（${sp.join("・")}）` : "");
+    p.zhAuto = true;
   }
   // Olive Young 商品：價格超過 14 天就不顯示金額（特價常常幾天就結束，避免誤導）
   function oyPrice(o) {
