@@ -1,6 +1,6 @@
 {
  "_說明": "排行前面商品的 YouTube 評測影片（每天最多更新 20 件、每件 14 天重查一次）。",
- "updated": "2026-11-29T07:03+08:00",
+ "updated": "2026-11-30T02:35+08:00",
  "items": {
   "rakuten24:11405676": {
    "date": "2026-11-19",
@@ -2291,6 +2291,180 @@
     "グレード マグネシウム レビュー"
    ],
    "videos": []
+  },
+  "dermaroller-japan:10000000": {
+   "date": "2026-11-30",
+   "q": [
+    "HC902 心得",
+    "HC902 ダーマローラー レビュー"
+   ],
+   "videos": [
+    {
+     "id": "jJeqDKwwZJ8",
+     "title": "ダーマローラーHC902 セルフケア使用方法",
+     "channel": "Dermaroller Japan",
+     "date": "2023-02-16",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/jJeqDKwwZJ8/mqdefault.jpg",
+     "views": 67476
+    },
+    {
+     "id": "cdclKxZ4UG8",
+     "title": "ダーマローラーHC902 セルフケア使用方法（藤原望未Ver.）",
+     "channel": "Dermaroller Japan",
+     "date": "2024-11-06",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/cdclKxZ4UG8/mqdefault.jpg",
+     "views": 12203
+    },
+    {
+     "id": "FfnLJSjaZgE",
+     "title": "お家で美肌ケアにおすすめ！ダーマローラーHC902",
+     "channel": "もんじゃる鍼灸整骨院",
+     "date": "2024-12-14",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/FfnLJSjaZgE/mqdefault.jpg",
+     "views": 5020
+    }
+   ]
+  },
+  "sian:10012206": {
+   "date": "2026-11-30",
+   "q": [
+    "エリクシール シュペリエル レビュー"
+   ],
+   "videos": [
+    {
+     "id": "49dI9de2zc8",
+     "title": "【正直言います】57歳バイヤーのエリクシールのリアル解説",
+     "channel": "ピンクバイヤー【58歳コスメバイヤー】",
+     "date": "2025-12-24",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/49dI9de2zc8/mqdefault.jpg",
+     "views": 460343
+    },
+    {
+     "id": "vFM33kk0HTI",
+     "title": "【もはやデパコス超え】新生エリクシールの完全進化が凄い！！単独トラネキサム酸＆全種アルコールフリー化！謎多き『コラジェネシス』も紐解くとヤバかった…。",
+     "channel": "かずのすけ",
+     "date": "2025-08-26",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/vFM33kk0HTI/mqdefault.jpg",
+     "views": 331917
+    },
+    {
+     "id": "epDQSD7IzBA",
+     "title": "【検証結果を正直レビュー】大人気エリクシールの化粧水をガチで使い続けた結果と今こそ言える本音をぶっちゃけてご紹介するぞ",
+     "channel": "美容ノゆうや",
+     "date": "2026-09-20",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/epDQSD7IzBA/mqdefault.jpg",
+     "views": 324826
+    }
+   ]
+  },
+  "bjc-onlinestore:10000036": {
+   "date": "2026-11-30",
+   "q": [
+    "SPICARE 心得",
+    "SPICARE レビュー"
+   ],
+   "videos": [
+    {
+     "id": "Ch5zbGDoERw",
+     "title": "SPICARE様の #v3インテリジェントファンデーション",
+     "channel": "鈴蘭 コスメ・スキンケア好き",
+     "date": "2025-05-22",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/Ch5zbGDoERw/mqdefault.jpg",
+     "views": 31279
+    },
+    {
+     "id": "GUGqTLKbbmw",
+     "title": "【 SPICARE 】スピケア V3ファンデーション / 寝屋川 美容室 ユーアンボワーズ",
+     "channel": "カットユーちゃんねる　寝屋川市 美容室CUT-U",
+     "date": "2024-11-21",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/GUGqTLKbbmw/mqdefault.jpg",
+     "views": 4897
+    }
+   ]
+  },
+  "almado01:10000465": {
+   "date": "2026-11-30",
+   "q": [
+    "アルマード チェルラーファルコ レビュー"
+   ],
+   "videos": [
+    {
+     "id": "zGGgWLxH40A",
+     "title": "【アルマード公式】チェルラー パーフェクトスキンケアセットの使い方",
+     "channel": "アルマード公式チャンネル",
+     "date": "2019-06-20",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/zGGgWLxH40A/mqdefault.jpg",
+     "views": 28972
+    }
+   ]
+  },
+  "ropping:10011643": {
+   "date": "2026-11-30",
+   "q": [
+    "NIPLUX 心得",
+    "NIPLUX コリラックス レビュー"
+   ],
+   "videos": []
+  },
+  "atomya:10001656": {
+   "date": "2026-11-30",
+   "q": [
+    "シリアル ラディアント レビュー"
+   ],
+   "videos": []
+  },
+  "tora1983:10000540": {
+   "date": "2026-11-30",
+   "q": [
+    "ETRA 心得",
+    "ETRA ステンレスオートディスペンサー レビュー"
+   ],
+   "videos": []
+  },
+  "kiroran:10000197": {
+   "date": "2026-11-30",
+   "q": [
+    "FULNG 心得",
+    "FULNG キッチン レビュー"
+   ],
+   "videos": [
+    {
+     "id": "l-dUreMFzOU",
+     "title": "皆さんはどのタイプの洗面台排水口を使ってますか？うちはFULNGに変えた。",
+     "channel": "FULNG",
+     "date": "2026-01-16",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/l-dUreMFzOU/mqdefault.jpg",
+     "views": 12362
+    },
+    {
+     "id": "cZKDSYEs6EU",
+     "title": "FULNGのお風呂ヘアキャッチャーが良すぎた",
+     "channel": "みーみち",
+     "date": "2026-04-13",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/cZKDSYEs6EU/mqdefault.jpg",
+     "views": 12192
+    },
+    {
+     "id": "02TWYMkSw00",
+     "title": "SNSで鬼バズったFULNGお風呂排水口ヘアキャッチャー#便利グッズ #FULNG #ヘアキャッチャー",
+     "channel": "FULNG",
+     "date": "2026-04-07",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/02TWYMkSw00/mqdefault.jpg",
+     "views": 6712
+    }
+   ]
   }
  }
 }
