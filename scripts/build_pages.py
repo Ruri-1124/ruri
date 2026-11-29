@@ -1,0 +1,210 @@
+# 產生給 Google 看的「分類排行」靜態頁面＋sitemap.xml
+# 做法：用無頭瀏覽器打開網站本身（index.html），把每個分類畫出來的商品卡片讀下來，
+# 再寫成一般的 HTML 頁面（例如 /japan-makeup/），這樣 Google 不用跑 JavaScript 也看得到商品。
+# 商品名稱、價格、連結都跟網站上一模一樣，不另外改寫。
+import html, json, os, re, sys, threading, datetime, functools
+from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
+from playwright.sync_api import sync_playwright
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SITE = "https://ruribeauty.tw"
+MAX_ITEMS = 30
+
+# slug（網址）、網站裡的分頁、標題、說明
+PAGES = [
+    ("japan-makeup", "makeup", "日本彩妝排行", "日本樂天「底妝・彩妝」每日熱賣排行：粉底、蜜粉、唇膏、眼影、睫毛膏，附中文商品名、日幣與台幣價格。"),
+    ("japan-skincare", "skincare", "日本保養排行", "日本樂天「保養」每日熱賣排行：卸妝、洗面乳、化妝水、精華、乳霜、面膜、防曬，附中文商品名與價格。"),
+    ("japan-hair", "hair", "日本髮品排行", "日本樂天「護髮・造型」每日熱賣排行：洗髮精、護髮、髮油、造型品，附中文商品名與價格。"),
+    ("japan-body", "bodycare", "日本身體・沐浴排行", "日本樂天身體保養與沐浴每日熱賣：身體乳、護手霜、沐浴乳、體香、泡澡用品。"),
+    ("japan-daily", "daily", "日本日用品排行", "日本樂天日用品每日熱賣：洗衣精、柔軟精、牙刷牙膏、雨傘、水壺、環保袋。"),
+    ("japan-beauty-devices", "device", "日本美容家電排行", "日本樂天美容家電每日熱賣：吹風機、離子夾、美顏器，附電壓提醒與價格。"),
+    ("korea-beauty", "oy", "韓國美妝熱賣", "Olive Young 暢銷與熱門韓國彩妝保養，加上在日本也很紅的韓系商品。"),
+    ("beauty-awards", "awards", "日本美妝大賞得獎商品", "@cosme、LIPS、MAQUIA、VOCE 等日本美妝大賞的得獎商品整理。"),
+    ("creators", "creators", "化妝師與美妝創作者推薦", "整理化妝師、YouTuber、IG 與小紅書美妝創作者推薦的日韓商品。"),
+]
+
+EXTRACT = r"""
+() => [...document.querySelectorAll('main article.card:not(.mini)')].map(c => {
+  const t = s => (c.querySelector(s)?.textContent || '').replace(/\s+/g, ' ').trim();
+  const price = c.querySelector('.price');
+  return {
+    rank: t('.rank'), brand: t('.brand > span:first-child'), kind: t('.brand .flag'),
+    name: t('.nm'), desc: t('.desc'), rate: t('.rate'), meta: t('.meta'), why: t('.why'),
+    awards: [...c.querySelectorAll('.aw')].map(a => a.textContent.trim()),
+    tags: [...c.querySelectorAll('.tag')].map(a => a.textContent.trim()),
+    volt: t('.volt'),
+    priceMain: price ? (price.childNodes[0]?.textContent || '').trim() : '',
+    priceSub: price ? (price.querySelector('small')?.textContent || '').trim() : '',
+    img: c.querySelector('.pic img')?.getAttribute('src') || '',
+    buy: [...c.querySelectorAll('.bottom a[href]')].map(a => ({ href: a.href, text: a.textContent.replace(/\s+/g, ' ').trim() })),
+  };
+})
+"""
+
+E = html.escape
+
+
+def serve():
+    class Quiet(SimpleHTTPRequestHandler):
+        def log_message(self, *a): pass
+    handler = functools.partial(Quiet, directory=ROOT)
+    srv = ThreadingHTTPServer(("127.0.0.1", 0), handler)
+    threading.Thread(target=srv.serve_forever, daemon=True).start()
+    return srv
+
+
+def full_name(p):
+    b, n = p["brand"].strip(), p["name"].strip()
+    first = b.split(" ")[0].lower() if b else ""
+    return n if (not b or (first and first in n.lower())) else f"{b} {n}"
+
+
+def card_html(p, i):
+    img = f'<img src="{E(p["img"])}" alt="{E(full_name(p))}" loading="{"eager" if i < 4 else "lazy"}" width="240" height="240">' if p["img"] else ""
+    rank = f'<span class="rk">{E(p["rank"])}</span>' if p["rank"] else ""
+    bits = []
+    if p["desc"]: bits.append(f'<p class="ds">{E(p["desc"])}</p>')
+    for a in p["awards"]: bits.append(f'<span class="aw">{E(a)}</span>')
+    if p["rate"]: bits.append(f'<p class="rt">{E(p["rate"])}</p>')
+    if p["meta"]: bits.append(f'<p class="mt">{E(p["meta"])}</p>')
+    if p["why"]: bits.append(f'<p class="wy">{E(p["why"])}</p>')
+    if p["tags"]: bits.append('<p class="tg">' + " ".join(E(t) for t in p["tags"]) + "</p>")
+    if p["volt"]: bits.append(f'<p class="vt">{E(p["volt"])}</p>')
+    price = f'<p class="pr"><b>{E(p["priceMain"])}</b> <small>{E(p["priceSub"])}</small></p>' if (p["priceMain"] or p["priceSub"]) else ""
+    buy = "".join(f'<a class="by" href="{E(b["href"])}" target="_blank" rel="sponsored noopener">{E(b["text"])}</a>' for b in p["buy"][:2])
+    return f'''<li class="it"><div class="pc">{img}{rank}</div><div class="bd">
+<p class="br">{E(p["brand"])}<span>{E(p["kind"])}</span></p><h3>{E(p["name"])}</h3>{"".join(bits)}{price}<div class="bys">{buy}</div></div></li>'''
+
+
+CSS = """*{box-sizing:border-box}body{margin:0;background:#FBF6F2;color:#3E3133;font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;line-height:1.6}
+a{color:#B05C6B}header{background:#fff;border-bottom:1px solid #EADCD6}.w{max-width:1100px;margin:0 auto;padding:0 16px}
+header .w{display:flex;align-items:center;gap:10px;height:60px}header a.lg{display:flex;align-items:center;gap:8px;color:inherit;text-decoration:none;font-weight:700;letter-spacing:.06em}header img{width:34px;height:34px}
+nav.cats{display:flex;gap:8px;overflow-x:auto;padding:12px 0}nav.cats a{flex:none;padding:6px 14px;border:1px solid #EADCD6;border-radius:999px;background:#fff;text-decoration:none;color:#3E3133;font-size:14px}nav.cats a[aria-current]{background:#B05C6B;color:#fff;border-color:#B05C6B}
+.bc{font-size:13px;color:#8A7472;margin:6px 0}.bc a{color:#8A7472}h1{font-size:28px;margin:4px 0}.lead{color:#5d4a4c;margin:6px 0 4px}.up{font-size:13px;color:#8A7472}
+.cta{display:inline-block;margin:12px 0 4px;background:#B05C6B;color:#fff;text-decoration:none;padding:10px 20px;border-radius:999px;font-weight:700}
+ol.ls{list-style:none;padding:0;margin:18px 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}\n@media(max-width:600px){ol.ls{grid-template-columns:1fr 1fr;gap:10px}.bd{padding:10px}h3{font-size:14px}.by{font-size:13px;padding:7px 6px}.pr b{font-size:16px}h1{font-size:24px}}
+.it{background:#fff;border:1px solid #EFE2DA;border-radius:18px;overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.pc{position:relative;background:#F6EDE9;aspect-ratio:1}.pc img{width:100%;height:100%;object-fit:contain;display:block}
+.rk{position:absolute;left:10px;top:10px;min-width:32px;height:32px;padding:0 8px;border-radius:999px;background:#3E3133;color:#fff;display:grid;place-items:center;font-weight:700}
+.bd{padding:12px 14px 14px;display:flex;flex-direction:column;gap:4px;min-width:0;flex:1}.bd p{margin:0}.br{font-size:13px;color:#8A7472;display:flex;justify-content:space-between;gap:6px;flex-wrap:wrap}
+h3{font-size:16px;margin:0;overflow-wrap:anywhere}.ds,.mt,.wy,.tg,.vt{font-size:13px;color:#6b5658;overflow-wrap:anywhere}.rt{font-size:13px;color:#B07A2A}
+.aw{display:inline-block;font-size:12px;background:#FBF1DC;border-radius:8px;padding:1px 8px;margin-right:4px}
+.pr{margin-top:auto!important;padding-top:6px}.pr b{font-size:18px}.pr small{color:#8A7472}.bys{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.by{flex:1;text-align:center;background:#EE4D2D;color:#fff;text-decoration:none;padding:8px 10px;border-radius:999px;font-weight:700;font-size:14px;white-space:nowrap}.by+.by{background:#fff;color:#B05C6B;border:1px solid #EADCD6}
+section.ab{background:#fff;border:1px solid #EFE2DA;border-radius:18px;padding:14px 18px;margin:18px 0;font-size:14px}section.ab h2{font-size:17px;margin:0 0 6px;color:#B05C6B}
+footer{font-size:12px;color:#8A7472;padding:20px 0 40px}"""
+
+
+def nav(cur):
+    return '<nav class="cats" aria-label="排行分類">' + "".join(
+        f'<a href="/{s}/"{" aria-current=page" if s == cur else ""}>{E(t)}</a>' for s, _, t, _ in PAGES) + "</nav>"
+
+
+def page_html(slug, key, title, desc, items, updated):
+    url = f"{SITE}/{slug}/"
+    full = f"{title}｜ruri 日韓熱賣情報站"
+    ld = [
+        {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "ruri 日韓熱賣情報站", "item": SITE + "/"},
+            {"@type": "ListItem", "position": 2, "name": "排行一覽", "item": SITE + "/rankings/"},
+            {"@type": "ListItem", "position": 3, "name": title, "item": url}]},
+        {"@context": "https://schema.org", "@type": "ItemList", "name": title, "numberOfItems": len(items),
+         "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": full_name(p)} for i, p in enumerate(items)]},
+    ]
+    og_img = next((p["img"] for p in items if p["img"]), SITE + "/icon-512.png")
+    top = "、".join(full_name(p) for p in items[:3])
+    return f'''<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{E(full)}</title>
+<meta name="description" content="{E(desc)}">
+<link rel="canonical" href="{url}">
+<meta property="og:type" content="website"><meta property="og:url" content="{url}"><meta property="og:title" content="{E(full)}">
+<meta property="og:description" content="{E(desc)}"><meta property="og:image" content="{E(og_img)}">
+<link rel="icon" href="/favicon.png">
+<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PX05E4CEZC"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag("js",new Date());gtag("config","G-PX05E4CEZC",{{anonymize_ip:true}});</script>
+<style>{CSS}</style>
+</head>
+<body>
+<header><div class="w"><a class="lg" href="/"><img src="/logo-bird.png" alt="">RURI 日韓熱賣情報站</a></div></header>
+<main class="w">
+{nav(slug)}
+<p class="bc"><a href="/">首頁</a> › <a href="/rankings/">排行一覽</a> › {E(title)}</p>
+<h1>{E(title)}</h1>
+<p class="lead">{E(desc)}</p>
+<p class="up">資料更新：{E(updated)}（每天台灣時間早上 6 點左右自動更新）{f"・今天前幾名：{E(top)}" if top else ""}</p>
+<a class="cta" href="/#{key}">到網站看完整排行（可依品項、膚質、價格篩選）›</a>
+<ol class="ls">
+{"".join(card_html(p, i) for i, p in enumerate(items))}
+</ol>
+<section class="ab"><h2>這份排行怎麼來的</h2>
+<p>排行與價格來自公開的購物網站與美妝大賞資料，ruri 每天自動整理，並加上台灣慣用的中文商品名。評價與心得是整理自網路上的公開資訊，不代表本站的使用經驗，也不代表商品效果。價格為日本或韓國當地售價，台幣為估算；台灣通路的組合與價格可能不同，請以各平台頁面為準。</p>
+<p>商品若有法規或安全疑慮（例如睫毛美容液、生髮、染髮類），本站不會放上排行，所以名次是依本站實際列出的順序。</p></section>
+</main>
+<footer class="w">本站含蝦皮、樂天、Olive Young 聯盟連結，透過連結購買本站可能獲得分潤，價格不會因此改變。本站不販售任何商品，也不是任何品牌或平台的官方網站。<a href="/privacy.html">隱私權說明</a></footer>
+</body>
+</html>
+'''
+
+
+def hub_html(done, updated):
+    lis = "".join(f'<li class="it"><div class="bd"><h3><a href="/{s}/">{E(t)}</a></h3><p class="ds">{E(d)}</p><p class="mt">目前 {n} 樣</p></div></li>' for s, t, d, n in done)
+    return f'''<!doctype html>
+<html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>日韓美妝排行一覽｜ruri 日韓熱賣情報站</title>
+<meta name="description" content="日本樂天彩妝、保養、髮品、身體、日用品、美容家電每日排行，韓國 Olive Young 熱賣，以及日本美妝大賞與達人推薦，一頁看完所有分類。">
+<link rel="canonical" href="{SITE}/rankings/"><link rel="icon" href="/favicon.png"><style>{CSS}</style></head>
+<body><header><div class="w"><a class="lg" href="/"><img src="/logo-bird.png" alt="">RURI 日韓熱賣情報站</a></div></header>
+<main class="w"><p class="bc"><a href="/">首頁</a> › 排行一覽</p><h1>日韓美妝排行一覽</h1>
+<p class="up">資料更新：{E(updated)}</p><ol class="ls">{lis}</ol></main>
+<footer class="w"><a href="/privacy.html">隱私權說明</a></footer></body></html>
+'''
+
+
+def main():
+    srv = serve()
+    base = f"http://127.0.0.1:{srv.server_address[1]}/"
+    latest = json.load(open(os.path.join(ROOT, "data", "latest.json"), encoding="utf-8"))
+    updated = str(latest.get("updated", ""))[:10] or datetime.date.today().isoformat()
+    done = []
+    with sync_playwright() as pw:
+        b = pw.chromium.launch()
+        pg = b.new_page(viewport={"width": 1280, "height": 900})
+        pg.route("**/*", lambda r: r.continue_() if r.request.url.startswith(base) else r.abort())
+        for slug, key, title, desc in PAGES:
+            pg.goto(base + "index.html#" + key)
+            try:
+                pg.wait_for_selector("main article.card:not(.mini)", timeout=20000)
+            except Exception:
+                print("沒有商品，略過", slug); continue
+            pg.wait_for_timeout(500)
+            items = [p for p in pg.evaluate(EXTRACT) if p["name"]][:MAX_ITEMS]
+            if len(items) < 3:
+                print("商品太少，略過", slug); continue
+            os.makedirs(os.path.join(ROOT, slug), exist_ok=True)
+            with open(os.path.join(ROOT, slug, "index.html"), "w", encoding="utf-8") as f:
+                f.write(page_html(slug, key, title, desc, items, updated))
+            done.append((slug, title, desc, len(items)))
+            print(slug, len(items))
+        b.close()
+    srv.shutdown()
+    if not done:
+        sys.exit("一頁都沒產生，保留舊的頁面")
+    os.makedirs(os.path.join(ROOT, "rankings"), exist_ok=True)
+    with open(os.path.join(ROOT, "rankings", "index.html"), "w", encoding="utf-8") as f:
+        f.write(hub_html(done, updated))
+    today = datetime.date.today().isoformat()
+    urls = [("", "daily", "1.0"), ("rankings/", "daily", "0.9")] + [(s + "/", "daily", "0.8") for s, *_ in done] + [("privacy.html", "yearly", "0.2")]
+    with open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8") as f:
+        f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n')
+        for u, cf, pr in urls:
+            f.write(f"  <url><loc>{SITE}/{u}</loc><lastmod>{today}</lastmod><changefreq>{cf}</changefreq><priority>{pr}</priority></url>\n")
+        f.write("</urlset>\n")
+
+
+if __name__ == "__main__":
+    main()
