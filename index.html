@@ -1856,7 +1856,8 @@
         : (p.rank && (page.catFilter || byType) ? `<div class="meta">樂天${esc(p.cat)}第 ${p.catRank || p.rank} 名</div>` : "");
       // 有選品項時，名次改成「這個品項裡的第幾名」
       const showRank = state.sort === "rank" && !page.catFilter && !state.merge && (page.groups.length === 1 || byType);
-      const rankOf = (p, i) => showRank ? (byType || page.source === "month" ? i + 1 : (p.rank < 100 ? p.rank : null)) : null;
+      // 名次一律依「網站上實際顯示的順序」1、2、3…連號：樂天原始名次裡被排除（有疑慮商品）或重複的不會留下空號
+      const rankOf = (p, i) => showRank ? (byType || page.source === "month" ? i + 1 : (p.rank < 100 ? i + 1 : null)) : null;
       const shown = byType ? { ...page, title: (page.source === "month" ? "本月熱門・" : "日本") + typeLabel(state.itype) + "排行", desc: `${page.title.replace(/排行$/, "")}裡的「${typeLabel(state.itype)}」，依日本樂天名次排序` } : page;
       if (page.itypes || page.catFilter) html += crumbs([["首頁", "home"], ...(page.parent === "jp" ? [] : [["全部商品", "all"]]), ...(page.key === "all" ? [] : [[page.label.replace(/^\S+\s/, ""), byType ? page.key : ""]]), ...(byType ? [[typeLabel(state.itype), ""]] : [])]);
       html += pagehead(shown, badge, updatedText());

@@ -234,6 +234,9 @@ def build_youtube():
         print(f"✗ YouTube 更新失敗：{e}")
 
 
+SEARCH_SKIP = ["お試し", "サンプル", "試供品", "福袋", "サシェ", "パウチ", "トライアル"]
+
+
 def search_found(items, out_path, label):
     """items 裡每個有 kw 的商品去樂天搜尋一次，名稱要含有 mustHave 的每個字才算找到；結果存到 out_path"""
     old = json.loads(out_path.read_text(encoding="utf-8")) if out_path.exists() else {}
@@ -250,6 +253,9 @@ def search_found(items, out_path, label):
             for raw in results:
                 item = simplify(raw)
                 if any(w in item["itemName"] for w in RISK_WORDS):
+                    continue
+                # 2026-11-29：試用包、福袋、多件組不算（ALBION 原本對到 0.3ml 試用包、YOLU 髮膜對到福袋）；個別商品可再加 mustNot
+                if any(w in item["itemName"] for w in SEARCH_SKIP + list(it.get("mustNot") or [])):
                     continue
                 flat = item["itemName"].lower().replace(" ", "").replace("　", "")
                 if all(m.lower().replace(" ", "") in flat for m in must):
