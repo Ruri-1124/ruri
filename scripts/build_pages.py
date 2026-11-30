@@ -165,6 +165,39 @@ def hub_html(done, updated):
 '''
 
 
+def load_articles():
+    try:
+        arts = json.load(open(os.path.join(ROOT, "data", "articles.json"), encoding="utf-8")).get("articles", [])
+    except Exception:
+        return []
+    return [a for a in arts if os.path.isfile(os.path.join(ROOT, "articles", a["slug"], "index.html"))]
+
+
+def articles_html(arts):
+    cards = "".join(f'''<li><a class="ac" href="/articles/{E(a["slug"])}/"><span class="acp"><img src="/{E(a["cover"])}" alt="" width="1200" height="630" loading="{"eager" if i < 2 else "lazy"}"></span>
+<span class="acb">{f'<span class="act">{E(a.get("tag", ""))}</span>' if a.get("tag") else ""}<b>{E(a["title"])}</b><small>{E(a.get("desc", ""))}</small><time>{E(a.get("date", ""))}</time></span></a></li>''' for i, a in enumerate(arts))
+    css = CSS + """.al{list-style:none;padding:0;margin:18px 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.ac{display:flex;flex-direction:column;height:100%;background:#fff;border:1px solid #EFE2DA;border-radius:18px;overflow:hidden;text-decoration:none;color:#3E3133;transition:transform .15s,box-shadow .15s}
+.ac:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(62,49,51,.12)}.acp{display:block;aspect-ratio:1200/630;background:#F6EDE9}.acp img{width:100%;height:100%;object-fit:cover;display:block}
+.acb{display:flex;flex-direction:column;gap:6px;padding:14px 16px 16px}.act{align-self:flex-start;font-size:12px;background:#FBF1DC;border-radius:8px;padding:1px 8px}.acb b{font-size:17px;line-height:1.45}
+.acb small{font-size:13px;color:#6b5658;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.acb time{font-size:12px;color:#8A7472}"""
+    return f'''<!doctype html>
+<html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>日韓美妝文章｜ruri 日韓熱賣情報站</title>
+<meta name="description" content="ruri 整理的日韓美妝主題文章：美妝大賞、人氣商品比較、選購重點，附日本價格和網路心得。">
+<link rel="canonical" href="{SITE}/articles/"><link rel="icon" href="/favicon.png">
+<meta property="og:title" content="日韓美妝文章｜ruri 日韓熱賣情報站"><meta property="og:image" content="{SITE}/{E(arts[0]["cover"])}">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PX05E4CEZC"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag("js",new Date());gtag("config","G-PX05E4CEZC",{{anonymize_ip:true}});</script>
+<style>{css}</style></head><body>
+<header><div class="w"><a class="lg" href="/"><img src="/logo-bird.png" alt="">RURI 日韓熱賣情報站</a></div></header>
+<main class="w"><p class="bc"><a href="/">首頁</a> › 文章</p><h1>日韓美妝文章</h1>
+<p class="lead">美妝大賞、人氣商品比較和選購重點，點圖片看整篇文章。</p>
+<ol class="al">{cards}</ol>
+<p><a class="cta" href="/rankings/">看每天更新的排行一覽 ›</a></p></main>
+<footer class="w">本站含聯盟連結，透過連結購買本站可能獲得分潤，價格不會因此改變。<a href="/privacy.html">隱私權說明</a></footer></body></html>
+'''
+
+
 def main():
     srv = serve()
     base = f"http://127.0.0.1:{srv.server_address[1]}/"
@@ -199,10 +232,12 @@ def main():
         f.write(hub_html(done, updated))
     today = datetime.date.today().isoformat()
     urls = [("", "daily", "1.0"), ("rankings/", "daily", "0.9")] + [(s + "/", "daily", "0.8") for s, *_ in done]
-    art = os.path.join(ROOT, "articles")   # 文章頁（手動新增的資料夾）也放進 sitemap
-    if os.path.isdir(art):
+    arts = load_articles()
+    if arts:
+        with open(os.path.join(ROOT, "articles", "index.html"), "w", encoding="utf-8") as f:
+            f.write(articles_html(arts))
         urls.append(("articles/", "weekly", "0.7"))
-        urls += [(f"articles/{d}/", "monthly", "0.7") for d in sorted(os.listdir(art)) if os.path.isfile(os.path.join(art, d, "index.html"))]
+        urls += [(f"articles/{a['slug']}/", "monthly", "0.7") for a in arts]
     urls += [("privacy.html", "yearly", "0.2")]
     with open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8") as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n')

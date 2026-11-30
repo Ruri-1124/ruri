@@ -109,6 +109,16 @@
   .dlinks a { padding: 7px 0; color: var(--ink); text-decoration: none; font-size: 14px; }
   .dlinks a.allc { grid-column: 1 / -1; color: var(--ruri); font-weight: 700; }
   .dfeat { display: grid; padding: 8px 0; }
+  .arts { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .artc { display: flex; flex-direction: column; background: var(--surface); border: 1px solid var(--line); border-radius: 18px; overflow: hidden; text-decoration: none; color: var(--ink); transition: transform .15s, box-shadow .15s; }
+  .artc:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(62,49,51,.12); }
+  .artp { display: block; aspect-ratio: 1200 / 630; background: var(--bg); }
+  .artp img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .artb { display: flex; flex-direction: column; gap: 6px; padding: 12px 14px 14px; }
+  .artb em { align-self: flex-start; font-style: normal; font-size: 12px; background: #FBF1DC; border-radius: 8px; padding: 1px 8px; }
+  .artb b { font-size: 16px; line-height: 1.45; }
+  .artb time { font-size: 12px; color: var(--muted); }
+  @media (max-width: 600px) { .arts { grid-auto-flow: column; grid-template-columns: none; grid-auto-columns: 84%; overflow-x: auto; scroll-snap-type: x mandatory; } .artc { scroll-snap-align: start; } }
   .dfeat a { padding: 12px 16px; color: var(--ink); text-decoration: none; font-weight: 700; }
   /* 第二層分類：日本、韓國底下的小分類 */
   .subtabs { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; padding: 10px 0 12px; border-top: 1px solid var(--line); }
@@ -1206,6 +1216,7 @@
     AWARDS = await get("data/awards.json") || AWARDS;
     const [types, awFound, shops, krItems, oyBrands] = await Promise.all([get("data/types.json"), get("data/awards_items.json"), get("data/shops.json"), get("data/kr_items.json"), get("data/oy_brands.json")]);
     FEATURE = await get("data/feature.json");
+    ARTICLES = ((await get("data/articles.json")) || {}).articles || [];
     OYB = (oyBrands && oyBrands.brands) || [];
     const EXRAW = { experts, exFound };
     if (!latest) throw new Error("no data");
@@ -1703,7 +1714,7 @@
     return `<section class="pagehead"><div><h1>${page.title}</h1><p>${page.desc}</p></div><div class="info">${badge || ""}${info ? `<span>${info}</span>` : ""}</div></section>` + (page.key === "skincare" ? quizBanner("5 題找出膚質，幫你從排行裡挑卸妝到防曬一整套") : "");
   }
   // 排行趨勢標籤：跟 7 天前比（data/history），再看商品資料庫的上榜天數
-  let FEATURE = null, WEEK = null, weekLoading = false;
+  let FEATURE = null, WEEK = null, weekLoading = false, ARTICLES = [];
   function loadWeek() {
     if (WEEK || weekLoading || !LATEST_DAY) return; weekLoading = true;
     const d0 = new Date(LATEST_DAY + "T00:00:00Z");
@@ -2027,6 +2038,9 @@
         ${top5.length ? `<div class="drows">${top5.map((p, i) => `<div class="drow${i ? "" : " first"}"><span class="dno">${String(i + 1).padStart(2, "0")}</span><button class="dth" type="button" data-detail="${esc(p.id)}" aria-label="看 ${esc(p.name)} 的詳細介紹">${p.img ? `<img src="${esc(p.img)}" alt="" loading="lazy" onerror="this.remove()">` : ""}</button><button class="dinfo" type="button" data-detail="${esc(p.id)}"><span class="b">${esc(p.brand)}</span><span class="n">${esc(p.name)}</span><span class="m">${esc(p.itype && p.itype !== "other" ? typeLabel(p.itype) : (p.desc || p.cat || ""))}</span></button><span class="dtr">${trendPill(p, hc[2])}</span><span class="dpr">${p.price ? `${yen(p.price)}<small>${twd(p.price).replace("約台幣 ", "約 ")}</small>` : ""}</span><button class="heart" type="button" data-fav="${esc(p.id)}" aria-pressed="${!!FAVS[p.id]}" aria-label="${FAVS[p.id] ? "從我的最愛移除" : "加入我的最愛"}">${heartSvg}</button></div>`).join("")}</div><a class="dmore" href="#${hc[0] === "all" ? "all" : hc[3]}">看${esc(hc[1])}完整排行 →</a>` : `<div class="empty">這個分類今天沒有資料。</div>`}
       </section>`;
 
+      // ③-2 最新文章（data/articles.json，橫式封面＋標題，點進去看整篇）
+      if (ARTICLES.length) html += `<section class="sec"><div class="sechead"><h2><small>Articles</small>美妝文章</h2><a href="articles/">看全部文章 ›</a></div>
+        <div class="arts">${ARTICLES.slice(0, 3).map(a => `<a class="artc" href="articles/${esc(a.slug)}/"><span class="artp"><img src="${esc(a.cover)}" alt="" loading="lazy" onerror="this.remove()"></span><span class="artb">${a.tag ? `<em>${esc(a.tag)}</em>` : ""}<b>${esc(a.title)}</b><time>${esc(a.date || "")}</time></span></a>`).join("")}</div></section>`;
       // ④ 大賞得獎
       if (AW_ITEMS.length) {
         const aw = [...AW_ITEMS].sort((a, b) => (b.img ? 1 : 0) - (a.img ? 1 : 0) || Math.min(...a.award.awards.map(x => x.rank || 99)) - Math.min(...b.award.awards.map(x => x.rank || 99))).slice(0, 12);
@@ -2245,7 +2259,7 @@
     document.getElementById("drawer").innerHTML = `<div class="drawer-head">商品分類<button type="button" id="drawerClose" aria-label="關閉">×</button></div>
       ${NAV.filter(n => n.cat).map(n => `<details class="dgroup"><summary>${esc(n.label)}</summary><div class="dlinks">
         <a class="allc" href="#${n.key}">看${esc(n.label)}全部排行 ›</a>${typeIndex(n.cat).map(({ t, ps }) => `<a href="#${n.key}/${t.key}">${esc(t.label)}</a>`).join("")}</div></details>`).join("")}
-      <div class="dfeat">${NAV.filter(n => n.key && !n.cat).map(n => `<a href="#${n.key}">${esc(n.label)}</a>`).join("")}<a href="#quiz">✎ 膚質小測驗</a><a href="#all">🛍️ 全部商品</a><a href="#fav">♥ 我的最愛</a></div>`;
+      <div class="dfeat">${NAV.filter(n => n.key && !n.cat).map(n => `<a href="#${n.key}">${esc(n.label)}</a>`).join("")}<a href="#quiz">✎ 膚質小測驗</a><a href="#all">🛍️ 全部商品</a><a href="#fav">♥ 我的最愛</a><a href="articles/">📝 美妝文章</a><a href="rankings/">📊 各分類排行一覽</a></div>`;
     window.megaHtml = cat => {
       const n = NAV.find(x => x.cat === cat);
       return `<div class="wrap megain"><div><h3>${esc(n.label)}</h3><p>${esc(CAT_DESC[cat] || "")}</p><a class="all" href="#${n.key}">看${esc(n.label)}全部排行 ›</a></div>

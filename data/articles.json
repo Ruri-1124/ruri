@@ -1,0 +1,13 @@
+{
+  "_說明": "文章列表。新文章放最上面：slug 是 articles/ 底下的資料夾名，cover 是橫式封面圖（1200×630）",
+  "articles": [
+    {
+      "slug": "lips-best-cosme-2026",
+      "title": "日本 LIPS 2026 年度大賞 5 選：蜜粉、眼影、唇油、洗面乳",
+      "desc": "日本美妝 App「LIPS」2026 年度大賞得獎商品，挑 5 樣台灣人也買得到的，附日本價格、用法和網路心得整理。",
+      "date": "2026-12-01",
+      "cover": "articles/lips-best-cosme-2026/cover.jpg",
+      "tag": "美妝大賞"
+    }
+  ]
+}
