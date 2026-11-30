@@ -73,7 +73,7 @@ def card_html(p, i):
     price = f'<p class="pr"><b>{E(p["priceMain"])}</b> <small>{E(p["priceSub"])}</small></p>' if (p["priceMain"] or p["priceSub"]) else ""
     buy = "".join(f'<a class="by" href="{E(b["href"])}" target="_blank" rel="sponsored noopener">{E(b["text"])}</a>' for b in p["buy"][:2])
     return f'''<li class="it"><div class="pc">{img}{rank}</div><div class="bd">
-<p class="br">{E(p["brand"])}<span>{E(p["kind"])}</span></p><h3>{E(p["name"])}</h3>{"".join(bits)}{price}<div class="bys">{buy}</div></div></li>'''
+<p class="br">{E(p["brand"])}<span>{E(p["kind"])}</span></p><h3>{E(full_name(p))}</h3>{"".join(bits)}{price}<div class="bys">{buy}</div></div></li>'''
 
 
 CSS = """*{box-sizing:border-box}body{margin:0;background:#FBF6F2;color:#3E3133;font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;line-height:1.6}
@@ -198,7 +198,12 @@ def main():
     with open(os.path.join(ROOT, "rankings", "index.html"), "w", encoding="utf-8") as f:
         f.write(hub_html(done, updated))
     today = datetime.date.today().isoformat()
-    urls = [("", "daily", "1.0"), ("rankings/", "daily", "0.9")] + [(s + "/", "daily", "0.8") for s, *_ in done] + [("privacy.html", "yearly", "0.2")]
+    urls = [("", "daily", "1.0"), ("rankings/", "daily", "0.9")] + [(s + "/", "daily", "0.8") for s, *_ in done]
+    art = os.path.join(ROOT, "articles")   # 文章頁（手動新增的資料夾）也放進 sitemap
+    if os.path.isdir(art):
+        urls.append(("articles/", "weekly", "0.7"))
+        urls += [(f"articles/{d}/", "monthly", "0.7") for d in sorted(os.listdir(art)) if os.path.isfile(os.path.join(art, d, "index.html"))]
+    urls += [("privacy.html", "yearly", "0.2")]
     with open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8") as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n')
         for u, cf, pr in urls:
