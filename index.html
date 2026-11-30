@@ -2015,7 +2015,10 @@
           ${hero.note ? `<div class="dnote"><img src="logo-bird.png" alt="">${`<b>ruri's note</b>`}${esc(hero.note)}</div>` : ""}</div></section>`;
       }
       html += quizBanner("回答 5 題，看你是乾肌、油肌、混合肌還是敏感肌，直接推薦一整套保養");
-      html += `<nav class="dfeats" aria-label="網站功能"><a href="#quiz"><i>✎</i>膚質測驗<small>5 題找適合的保養</small></a><a href="#all"><i>♛</i>人氣排行<small>每天早上更新</small></a><button type="button" data-goq="1"><i>⌕</i>中文搜尋<small>打中文也找得到</small></button><button type="button" data-gofav="1"><i>♡</i>我的最愛<small>收藏想買的</small></button><a href="#creators"><i>✧</i>達人推薦<small>日本美妝達人選的</small></a><a href="#awards"><i>♕</i>年度熱門<small>美妝大賞得獎</small></a></nav>`;
+      html += `<nav class="dfeats" aria-label="網站功能"><a href="#quiz"><i>✎</i>膚質測驗<small>5 題找適合的保養</small></a><a href="#all"><i>♛</i>人氣排行<small>每天早上更新</small></a><button type="button" data-goq="1"><i>⌕</i>中文搜尋<small>打中文也找得到</small></button><button type="button" data-gofav="1"><i>♡</i>我的最愛<small>收藏想買的</small></button><a href="#creators"><i>✧</i>達人推薦<small>日本美妝達人選的</small></a><a href="#awards"><i>♕</i>年度熱門<small>美妝大賞得獎</small></a><a href="articles/"><i>✐</i>美妝文章<small>大賞・比較整理</small></a></nav>`;
+      // ①-2 最新文章（放在功能入口下面，一進首頁就看得到）（data/articles.json，橫式封面＋標題，點進去看整篇）
+      if (ARTICLES.length) html += `<section class="sec"><div class="sechead"><h2><small>Articles</small>美妝文章</h2><a href="articles/">看全部文章 ›</a></div>
+        <div class="arts">${ARTICLES.slice(0, 3).map(a => `<a class="artc" href="articles/${esc(a.slug)}/"><span class="artp"><img src="${esc(a.cover)}" alt="" loading="lazy" onerror="this.remove()"></span><span class="artb">${a.tag ? `<em>${esc(a.tag)}</em>` : ""}<b>${esc(a.title)}</b><time>${esc(a.date || "")}</time></span></a>`).join("")}</div></section>`;
 
       // ② 用品項找（圓形入口）
       const tcats = CATS.filter(c => uniq.some(p => p.cat === c));
@@ -2038,9 +2041,6 @@
         ${top5.length ? `<div class="drows">${top5.map((p, i) => `<div class="drow${i ? "" : " first"}"><span class="dno">${String(i + 1).padStart(2, "0")}</span><button class="dth" type="button" data-detail="${esc(p.id)}" aria-label="看 ${esc(p.name)} 的詳細介紹">${p.img ? `<img src="${esc(p.img)}" alt="" loading="lazy" onerror="this.remove()">` : ""}</button><button class="dinfo" type="button" data-detail="${esc(p.id)}"><span class="b">${esc(p.brand)}</span><span class="n">${esc(p.name)}</span><span class="m">${esc(p.itype && p.itype !== "other" ? typeLabel(p.itype) : (p.desc || p.cat || ""))}</span></button><span class="dtr">${trendPill(p, hc[2])}</span><span class="dpr">${p.price ? `${yen(p.price)}<small>${twd(p.price).replace("約台幣 ", "約 ")}</small>` : ""}</span><button class="heart" type="button" data-fav="${esc(p.id)}" aria-pressed="${!!FAVS[p.id]}" aria-label="${FAVS[p.id] ? "從我的最愛移除" : "加入我的最愛"}">${heartSvg}</button></div>`).join("")}</div><a class="dmore" href="#${hc[0] === "all" ? "all" : hc[3]}">看${esc(hc[1])}完整排行 →</a>` : `<div class="empty">這個分類今天沒有資料。</div>`}
       </section>`;
 
-      // ③-2 最新文章（data/articles.json，橫式封面＋標題，點進去看整篇）
-      if (ARTICLES.length) html += `<section class="sec"><div class="sechead"><h2><small>Articles</small>美妝文章</h2><a href="articles/">看全部文章 ›</a></div>
-        <div class="arts">${ARTICLES.slice(0, 3).map(a => `<a class="artc" href="articles/${esc(a.slug)}/"><span class="artp"><img src="${esc(a.cover)}" alt="" loading="lazy" onerror="this.remove()"></span><span class="artb">${a.tag ? `<em>${esc(a.tag)}</em>` : ""}<b>${esc(a.title)}</b><time>${esc(a.date || "")}</time></span></a>`).join("")}</div></section>`;
       // ④ 大賞得獎
       if (AW_ITEMS.length) {
         const aw = [...AW_ITEMS].sort((a, b) => (b.img ? 1 : 0) - (a.img ? 1 : 0) || Math.min(...a.award.awards.map(x => x.rank || 99)) - Math.min(...b.award.awards.map(x => x.rank || 99))).slice(0, 12);
@@ -2242,7 +2242,7 @@
     { key: "bodycare", label: "身體・沐浴", cat: "身體" }, { key: "daily", label: "日用品", cat: "日用品" }, { key: "device", label: "美容家電", cat: "美容家電" },
     { sep: true },
     { key: "awards", label: "🏆 年度熱門" }, { key: "month", label: "本月熱門" }, { key: "oy", label: "韓國美妝", also: ["kr-makeup", "kr-skincare", "kr-hair", "kr-injp"] },
-    { key: "creators", label: "達人推薦" }, { key: "shops", label: "Hands・無印" }
+    { key: "creators", label: "達人推薦" }, { key: "shops", label: "Hands・無印" }, { href: "articles/", label: "📝 美妝文章" }
   ];
   const CAT_DESC = { "彩妝": "底妝、眼妝、唇彩，日本樂天每天的真實排行", "保養": "卸妝、化妝水、精華、面膜、防曬", "身體": "身體乳、護手霜、沐浴乳、體香、泡澡", "髮品": "洗潤髮、護髮油、造型、頭皮與梳子", "日用品": "洗衣精、柔軟精、牙刷牙膏、雨傘、水壺、環保袋", "美容家電": "吹風機、離子夾、捲髮器" };
   // 某個大分類底下有哪些品項、各有幾件商品（日本商品：分類排行＋品項排行）
@@ -2254,7 +2254,7 @@
   }
   function buildNav() {
     document.getElementById("navrow").innerHTML = NAV.map(n => n.sep ? `<span class="navsep" aria-hidden="true"></span>`
-      : `<a class="nav ${n.cat ? "" : "feat"}" href="#${n.key}" data-nav="${n.key}" ${n.cat ? `data-mega="${n.cat}"` : ""}>${esc(n.label)}${n.cat ? `<span class="caret" aria-hidden="true">▾</span>` : ""}</a>`).join("");
+      : `<a class="nav ${n.cat ? "" : "feat"}" href="${n.href || "#" + n.key}" data-nav="${n.key || ""}" ${n.cat ? `data-mega="${n.cat}"` : ""}>${esc(n.label)}${n.cat ? `<span class="caret" aria-hidden="true">▾</span>` : ""}</a>`).join("");
     const pic = p => p && p.img ? `<img src="${esc(p.img)}" alt="" loading="lazy" onerror="this.remove()">` : "";
     document.getElementById("drawer").innerHTML = `<div class="drawer-head">商品分類<button type="button" id="drawerClose" aria-label="關閉">×</button></div>
       ${NAV.filter(n => n.cat).map(n => `<details class="dgroup"><summary>${esc(n.label)}</summary><div class="dlinks">
