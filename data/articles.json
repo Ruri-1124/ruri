@@ -2,6 +2,22 @@
   "_說明": "文章列表。新文章放最上面：slug 是 articles/ 底下的資料夾名，cover 是橫式封面圖（1200×630）",
   "articles": [
     {
+      "slug": "japan-cleansing-oil-compare",
+      "title": "日本人氣卸妝油比較：Attenir、FANCL、ORBIS、植村秀差在哪？",
+      "desc": "日本樂天卸妝排行前段的 4 款卸妝油一次比較：Attenir、FANCL MCO速淨卸粧油、ORBIS、植村秀，附價格、容量、用法和 @cosme 心得整理。",
+      "date": "2026-12-02",
+      "cover": "articles/japan-cleansing-oil-compare/cover.jpg",
+      "tag": "比較"
+    },
+    {
+      "slug": "japan-loose-powder-5",
+      "title": "日本人氣蜜粉 5 選：從 NT$400 到聖誕限定，日本人都在買哪幾款？",
+      "desc": "日本樂天蜜粉排行前 15 名裡挑 5 款：黛珂、資生堂、NARS、ByUR，加上每年限量的 Kanebo Milano Collection，附日本價格、色號和 @cosme 心得整理。",
+      "date": "2026-12-02",
+      "cover": "articles/japan-loose-powder-5/cover.jpg",
+      "tag": "人氣排行"
+    },
+    {
       "slug": "lips-best-cosme-2026",
       "title": "日本 LIPS 2026 年度大賞 5 選：蜜粉、眼影、唇油、洗面乳",
       "desc": "日本美妝 App「LIPS」2026 年度大賞得獎商品，挑 5 樣台灣人也買得到的，附日本價格、用法和網路心得整理。",
