@@ -2313,6 +2313,7 @@
     if (state.tab !== "search" && state.q) { state.q = ""; document.getElementById("q").value = ""; }   // 離開搜尋頁就清掉搜尋字，避免其他頁被偷偷篩掉
     state.needs.clear(); state.skins.clear(); state.cat = "all"; state.price = "all"; state.sideOpen = false; state.aw = "all";
     state.itype = sub && (sub === "other" || ITYPES.some(t => t.key === sub)) ? sub : "all";
+    if (state.tab === "search" && sub) { state.q = sub; state.itype = "all"; document.getElementById("q").value = sub; }   // 從其他頁面的搜尋框跳過來
     render();
     const cur = document.querySelector(`.stab[aria-selected="true"]`);
     if (cur) cur.scrollIntoView({ block: "nearest", inline: "nearest" });

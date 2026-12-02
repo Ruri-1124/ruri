@@ -43,6 +43,38 @@ EXTRACT = r"""
 
 E = html.escape
 
+# 子頁面（分類排行、文章、關於）共用的頁首：logo、搜尋、回首頁按鈕＋跟首頁一樣的分類選單（2026-12-02）
+TOPNAV = [("首頁", "/"), ("彩妝", "/#makeup"), ("保養", "/#skincare"), ("髮品", "/#hair"), ("身體・沐浴", "/#bodycare"),
+          ("日用品", "/#daily"), ("美容家電", "/#device"), ("🏆 年度熱門", "/#awards"), ("本月熱門", "/#month"),
+          ("韓國美妝", "/#oy"), ("達人推薦", "/#creators"), ("Hands・無印", "/#shops"), ("📝 美妝文章", "/articles/"), ("🐥 關於 ruri", "/about/")]
+NAV_CSS = """header.sh{background:#fff;border-bottom:1px solid #EADCD6;position:sticky;top:0;z-index:20}
+.sh .w1{display:flex;align-items:center;gap:12px;height:60px}.sh a.lg{display:flex;align-items:center;gap:8px;color:#3E3133;text-decoration:none;font-weight:700;letter-spacing:.06em;flex:none}.sh a.lg img{width:34px;height:34px}
+.sh form{flex:1;max-width:440px;margin-left:auto}.sh input{width:100%;border:1px solid #EADCD6;border-radius:999px;padding:9px 16px;font-size:15px;background:#FBF6F2;font-family:inherit}
+.sh .home{flex:none;background:#B05C6B;color:#fff;text-decoration:none;border-radius:999px;padding:8px 16px;font-weight:700;font-size:14px}
+.sh nav .w2{height:auto!important;align-items:center}.sh nav a,.sh .home{font-weight:500}.sh .home{font-weight:700}
+.sh nav{border-top:1px solid #F3E8E3;background:#FBF6F2}.sh nav .w2{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;padding-top:6px;padding-bottom:6px}.sh nav .w2::-webkit-scrollbar{display:none}
+.sh nav a{flex:none;color:#3E3133;text-decoration:none;padding:7px 12px;border-radius:999px;font-size:15px;white-space:nowrap}.sh nav a:hover{background:#F3E4DE}.sh nav a[aria-current]{background:#B05C6B;color:#fff}
+@media(min-width:641px){.sh nav .w2{flex-wrap:wrap;justify-content:center;max-width:1240px}.sh nav a{padding:7px 10px}}
+@media(max-width:640px){.sh .home{margin-left:auto}.sh nav .w2{-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent)}.sh .w1{height:auto;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}.sh a.lg span{display:none}.sh form{order:3;flex-basis:100%;max-width:none}}
+"""
+
+
+def site_header(cur=""):
+    links = "".join(f'<a href="{h}"{" aria-current=page" if h == cur else ""}>{t}</a>' for t, h in TOPNAV)
+    return (f'<header class="sh"><div class="w w1"><a class="lg" href="/"><img src="/logo-bird.png" alt=""><span>RURI 日韓熱賣情報站</span></a>'
+            f'<form action="/" onsubmit="var q=this.q.value.trim();if(q)location.href=\'/#search/\'+encodeURIComponent(q);return false;"><input name="q" type="search" placeholder="搜尋品牌或商品，例如 ReFa、卸妝油" aria-label="搜尋"></form>'
+            f'<a class="home" href="/">← 回首頁</a></div><nav aria-label="網站選單"><div class="w w2">{links}</div></nav></header>')
+
+
+def patch_static(path, cur):
+    """把手動做的頁面（文章、關於）的頁首換成共用頁首，CSS 也補上"""
+    if not os.path.isfile(path): return
+    t = open(path, encoding="utf-8").read()
+    t2 = re.sub(r'<header[^>]*>.*?</header>', lambda m: site_header(cur), t, count=1, flags=re.S)
+    if "header.sh{" not in t2: t2 = t2.replace("</style>", NAV_CSS + "</style>", 1)
+    else: t2 = re.sub(r'header\.sh\{.*?(?=</style>)', lambda m: NAV_CSS, t2, count=1, flags=re.S)
+    if t2 != t: open(path, "w", encoding="utf-8").write(t2)
+
 
 def serve():
     class Quiet(SimpleHTTPRequestHandler):
@@ -76,7 +108,7 @@ def card_html(p, i):
 <p class="br">{E(p["brand"])}<span>{E(p["kind"])}</span></p><h3>{E(full_name(p))}</h3>{"".join(bits)}{price}<div class="bys">{buy}</div></div></li>'''
 
 
-CSS = """*{box-sizing:border-box}body{margin:0;background:#FBF6F2;color:#3E3133;font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;line-height:1.6}
+CSS = NAV_CSS + """*{box-sizing:border-box}body{margin:0;background:#FBF6F2;color:#3E3133;font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;line-height:1.6}
 a{color:#B05C6B}header{background:#fff;border-bottom:1px solid #EADCD6}.w{max-width:1100px;margin:0 auto;padding:0 16px}
 header .w{display:flex;align-items:center;gap:10px;height:60px}header a.lg{display:flex;align-items:center;gap:8px;color:inherit;text-decoration:none;font-weight:700;letter-spacing:.06em}header img{width:34px;height:34px}
 nav.cats{display:flex;gap:8px;overflow-x:auto;padding:12px 0}nav.cats a{flex:none;padding:6px 14px;border:1px solid #EADCD6;border-radius:999px;background:#fff;text-decoration:none;color:#3E3133;font-size:14px}nav.cats a[aria-current]{background:#B05C6B;color:#fff;border-color:#B05C6B}
@@ -130,7 +162,7 @@ def page_html(slug, key, title, desc, items, updated):
 <style>{CSS}</style>
 </head>
 <body>
-<header><div class="w"><a class="lg" href="/"><img src="/logo-bird.png" alt="">RURI 日韓熱賣情報站</a></div></header>
+{site_header("/#" + key)}
 <main class="w">
 {nav(slug)}
 <p class="bc"><a href="/">首頁</a> › <a href="/rankings/">排行一覽</a> › {E(title)}</p>
@@ -158,7 +190,7 @@ def hub_html(done, updated):
 <title>日韓美妝排行一覽｜ruri 日韓熱賣情報站</title>
 <meta name="description" content="日本樂天彩妝、保養、髮品、身體、日用品、美容家電每日排行，韓國 Olive Young 熱賣，以及日本美妝大賞與達人推薦，一頁看完所有分類。">
 <link rel="canonical" href="{SITE}/rankings/"><link rel="icon" href="/favicon.png"><style>{CSS}</style></head>
-<body><header><div class="w"><a class="lg" href="/"><img src="/logo-bird.png" alt="">RURI 日韓熱賣情報站</a></div></header>
+<body>{site_header()}
 <main class="w"><p class="bc"><a href="/">首頁</a> › 排行一覽</p><h1>日韓美妝排行一覽</h1>
 <p class="up">資料更新：{E(updated)}</p><ol class="ls">{lis}</ol></main>
 <footer class="w"><a href="/privacy.html">隱私權說明</a></footer></body></html>
@@ -189,7 +221,7 @@ def articles_html(arts):
 <meta property="og:title" content="日韓美妝文章｜ruri 日韓熱賣情報站"><meta property="og:image" content="{SITE}/{E(arts[0]["cover"])}">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-PX05E4CEZC"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag("js",new Date());gtag("config","G-PX05E4CEZC",{{anonymize_ip:true}});</script>
 <style>{css}</style></head><body>
-<header><div class="w"><a class="lg" href="/"><img src="/logo-bird.png" alt="">RURI 日韓熱賣情報站</a></div></header>
+{site_header("/articles/")}
 <main class="w"><p class="bc"><a href="/">首頁</a> › 文章</p><h1>日韓美妝文章</h1>
 <p class="lead">美妝大賞、人氣商品比較和選購重點，點圖片看整篇文章。</p>
 <ol class="al">{cards}</ol>
@@ -233,6 +265,8 @@ def main():
     today = datetime.date.today().isoformat()
     urls = [("", "daily", "1.0"), ("rankings/", "daily", "0.9")] + [(s + "/", "daily", "0.8") for s, *_ in done]
     arts = load_articles()
+    for a in arts: patch_static(os.path.join(ROOT, "articles", a["slug"], "index.html"), "/articles/")
+    patch_static(os.path.join(ROOT, "about", "index.html"), "/about/")
     if arts:
         with open(os.path.join(ROOT, "articles", "index.html"), "w", encoding="utf-8") as f:
             f.write(articles_html(arts))
