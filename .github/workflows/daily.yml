@@ -4,6 +4,8 @@ name: 每天更新樂天排行
 on:
   schedule:
     - cron: "17 22 * * *"   # 每天 UTC 22:17 ＝ 台灣時間早上 6:17
+    - cron: "47 1 * * *"    # 備用：台灣時間早上 9:47（6 點那次被 GitHub 延後或跳過時補跑）
+    - cron: "47 4 * * *"    # 備用：台灣時間中午 12:47
   workflow_dispatch:         # 也可以在 GitHub 上按按鈕手動執行
 
 permissions:
@@ -16,12 +18,21 @@ jobs:
       - name: 下載網站檔案
         uses: actions/checkout@v5
 
+      - name: 今天已經更新過就不再跑（只有排程時檢查，手動按一定會跑）
+        id: check
+        run: |
+          today=$(TZ=Asia/Taipei date +%F)
+          last=$(python3 -c "import json;print(json.load(open('data/latest.json')).get('updated','')[:10])" 2>/dev/null || echo "")
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$last" = "$today" ]; then echo "skip=true" >> $GITHUB_OUTPUT; echo "今天（$today）已經更新過，這次跳過"; else echo "skip=false" >> $GITHUB_OUTPUT; fi
+
       - name: 準備 Python
+        if: steps.check.outputs.skip != 'true'
         uses: actions/setup-python@v6
         with:
           python-version: "3.12"
 
       - name: 去樂天抓排行
+        if: steps.check.outputs.skip != 'true'
         run: python scripts/fetch_rankings.py
         env:
           RAKUTEN_APP_ID: ${{ secrets.RAKUTEN_APP_ID }}
@@ -31,6 +42,7 @@ jobs:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
 
       - name: 產生分類排行頁面（給 Google 看）和 sitemap
+        if: steps.check.outputs.skip != 'true'
         continue-on-error: true   # 這步失敗也不影響每天的排行更新
         run: |
           pip install playwright==1.49.1
@@ -38,9 +50,10 @@ jobs:
           python scripts/build_pages.py
 
       - name: 存回網站
+        if: steps.check.outputs.skip != 'true'
         run: |
           git config user.name "ruri-bot"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data sitemap.xml rankings japan-makeup japan-skincare japan-hair japan-body japan-daily japan-beauty-devices korea-beauty beauty-awards creators || git add data
+          git add data sitemap.xml rankings japan-makeup japan-skincare japan-hair japan-body japan-daily japan-beauty-devices korea-beauty beauty-awards creators articles || git add data
           git diff --cached --quiet || git commit -m "更新樂天排行 $(TZ=Asia/Taipei date +%F)"
           git push
