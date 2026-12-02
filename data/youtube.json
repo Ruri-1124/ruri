@@ -1,28 +1,12 @@
 {
- "updated": "2026-12-01T18:58+08:00",
+ "updated": "2026-12-02T21:54+08:00",
  "videos": [
-  {
-   "id": "Z0E6PGoBZtY",
-   "title": "【Qoo10メガ割】小田切ヒロがガチ厳選！この冬買わなきゃ損する最新トレンド韓国コスメ&スキンケア10選よ〜🤍",
-   "channel": "HIRO BEAUTY CHANNEL",
-   "date": "2026-11-21",
-   "views": 676522,
-   "thumb": "https://i.ytimg.com/vi/Z0E6PGoBZtY/mqdefault.jpg",
-   "mentions": [
-    "1:40 espoir ダーマカバーブレミッシュバーム SPF50+ / PA++++ 全4色",
-    "2:57 numbuzin 1番 パントテン酸スキンケア100フィルターパウダー",
-    "5:15 AMUSE デューセラムリキッドブラッシュ S04 ベージュモカ (OAT MOCA)",
-    "9:42 COSRX ザ・セラミド赤みケアクリーム"
-   ],
-   "country": "日本",
-   "cat": "彩妝"
-  },
   {
    "id": "MptprIn4jvk",
    "title": "【2026年ベストコスメ】デパコス級の名品が勢揃い！小田切ヒロが本気で感動した「プチプラ・韓コス・ドラコス編」全14選よ〜🤍✨",
    "channel": "HIRO BEAUTY CHANNEL",
    "date": "2026-11-29",
-   "views": 626836,
+   "views": 763106,
    "thumb": "https://i.ytimg.com/vi/MptprIn4jvk/mqdefault.jpg",
    "mentions": [
     "0:19 KATE ジュレリープセラムプライマー SPF30 / PA++ 全1色　1,980円(税込･ch調べ)※一部店舗・WEBにて発売",
@@ -37,11 +21,27 @@
    "cat": "彩妝"
   },
   {
+   "id": "Z0E6PGoBZtY",
+   "title": "【Qoo10メガ割】小田切ヒロがガチ厳選！この冬買わなきゃ損する最新トレンド韓国コスメ&スキンケア10選よ〜🤍",
+   "channel": "HIRO BEAUTY CHANNEL",
+   "date": "2026-11-21",
+   "views": 690441,
+   "thumb": "https://i.ytimg.com/vi/Z0E6PGoBZtY/mqdefault.jpg",
+   "mentions": [
+    "1:40 espoir ダーマカバーブレミッシュバーム SPF50+ / PA++++ 全4色",
+    "2:57 numbuzin 1番 パントテン酸スキンケア100フィルターパウダー",
+    "5:15 AMUSE デューセラムリキッドブラッシュ S04 ベージュモカ (OAT MOCA)",
+    "9:42 COSRX ザ・セラミド赤みケアクリーム"
+   ],
+   "country": "日本",
+   "cat": "彩妝"
+  },
+  {
    "id": "QT-LpShGj_k",
    "title": "【ベストコスメ】小田切ヒロが本気で選んだ！2026年下半期に買うべき名品コスメ全19部門を徹底発表よ〜🤍",
    "channel": "HIRO BEAUTY CHANNEL",
    "date": "2026-11-14",
-   "views": 606356,
+   "views": 613352,
    "thumb": "https://i.ytimg.com/vi/QT-LpShGj_k/mqdefault.jpg",
    "mentions": [
     "0:19 DIOR ディオール フォーエヴァー ベルベット ヴェール SPF15 / PA++　7,370円(税込)",
@@ -64,7 +64,7 @@
    "title": "【Qoo10メガ割】案件なし‼️美容オタクがリアルに底見え・リピ買いしてる「本当に使ってる愛用品」だけ全て徹底解説します‼️✨️",
    "channel": "ゆっぴチャンネル",
    "date": "2026-11-18",
-   "views": 594596,
+   "views": 606525,
    "thumb": "https://i.ytimg.com/vi/2MCxJUK3tNs/mqdefault.jpg",
    "mentions": [
     "3:03medicube",
@@ -81,14 +81,14 @@
     "46:17too cool for school"
    ],
    "country": "日本",
-   "cat": "彩妝"
+   "cat": "保養"
   },
   {
    "id": "TO7CD72eluQ",
    "title": "광고❌ 청담샵 메이크업 아티스트들도 쓰는 다이소 뷰티템?! 찐추천템부터 실패템까지 싹 다 공개 (기초, 툴부터 색조까지)",
    "channel": "헤메코-뷰티 전문가들의 이야기",
    "date": "2026-11-19",
-   "views": 461705,
+   "views": 478845,
    "thumb": "https://i.ytimg.com/vi/TO7CD72eluQ/mqdefault.jpg",
    "mentions": [
     "VT_PDRN 광채 토너 200ml",
@@ -102,7 +102,7 @@
    "title": "【2026年下半期ベスコス】これを使えば間違いなし！小田切ヒロが厳選した奇跡のスキンケア部門別発表✨",
    "channel": "HIRO BEAUTY CHANNEL",
    "date": "2026-11-15",
-   "views": 419051,
+   "views": 427919,
    "thumb": "https://i.ytimg.com/vi/mQ1mAwpvH3Q/mqdefault.jpg",
    "mentions": [
     "0:19 NARS NARSskin ライトリフレクティング クレンジングオイル　6,490円(税込)",
@@ -115,11 +115,28 @@
    "cat": "彩妝"
   },
   {
+   "id": "kH1qLrlBRZM",
+   "title": "40대 50대라면 이거 담으세요! 올영 직원에게 직접 물어본 올리브영 추천템",
+   "channel": "블링수 뷰티",
+   "date": "2026-11-24",
+   "views": 305804,
+   "thumb": "https://i.ytimg.com/vi/kH1qLrlBRZM/mqdefault.jpg",
+   "mentions": [
+    "02:07 웨이크메이크 워터 글로우 코팅밤 | 건조한 피부에 광채 베이스 | 건성 극건성 쿠션 추천",
+    "04:10 에뛰드·라네즈 립 마스크 | 자기 전 입술 각질 관리 | 올리브영 레전드템",
+    "07:01 페리페라 4구 아이섀도우 팔레트 | 웜톤·쿨톤 컬러 고르기 | 40대 50대 아이섀도우",
+    "07:51 어뮤즈 듀 세럼 리퀴드 블러쉬 | 데일리 볼터치",
+    "08:02 웨이크메이크 네일건 핑크영양제 | 젤네일 제거 후 손톱 관리"
+   ],
+   "country": "韓國",
+   "cat": "保養"
+  },
+  {
    "id": "pxpl-RfNOL8",
    "title": "❨광고❌❩ 🫒올해 마지막 올영세일, 셀프 산타 하라는 계시다..🎅🏻 | 종류별 추천템 31개❕올리브영 GOLD 등급의 겨울나기 필수템☃️",
    "channel": "지냐 Jinyaa",
    "date": "2026-11-28",
-   "views": 261489,
+   "views": 284694,
    "thumb": "https://i.ytimg.com/vi/pxpl-RfNOL8/mqdefault.jpg",
    "mentions": [
     "[EYE] : 컬러그램 포켓링 아이 팔레트 - 슴슴누디",
@@ -134,11 +151,24 @@
    "cat": "彩妝"
   },
   {
+   "id": "wIzlAKsRS5k",
+   "title": "백화점엔 20만원, 다이소는 5천원? 피부 좋아지는 다이소 꿀템 10가지",
+   "channel": "피부결",
+   "date": "2026-11-30",
+   "views": 270742,
+   "thumb": "https://i.ytimg.com/vi/wIzlAKsRS5k/mqdefault.jpg",
+   "mentions": [
+    "3️⃣ VT 리들샷 100 스틱형 3,000원"
+   ],
+   "country": "韓國",
+   "cat": "保養"
+  },
+  {
    "id": "5Ycxqsy1BfA",
    "title": "【2026年11月最新】メガ割で買うべきコスメ＆新作情報まとめ！",
    "channel": "コスメヲタちゃんねるサラ",
    "date": "2026-11-19",
-   "views": 260609,
+   "views": 264313,
    "thumb": "https://i.ytimg.com/vi/5Ycxqsy1BfA/mqdefault.jpg",
    "mentions": [
     "2:02 クリオ / プロアイ パレットエアー",
@@ -148,51 +178,22 @@
    "cat": "彩妝"
   },
   {
-   "id": "yZG7ezv2gyA",
-   "title": "12월 올영세일ㅣ1만원 이하 가성비부터 겨울 필수템까지 싹 정리했습니다🧹",
+   "id": "DrEaT8DZhVQ",
+   "title": "겨울에 연애 하려면, 이것들은 꼭 챙기세요",
    "channel": "스완SWAN_현실남자관리",
-   "date": "2026-11-30",
-   "views": 96453,
-   "thumb": "https://i.ytimg.com/vi/yZG7ezv2gyA/mqdefault.jpg",
+   "date": "2026-11-11",
+   "views": 200783,
+   "thumb": "https://i.ytimg.com/vi/DrEaT8DZhVQ/mqdefault.jpg",
    "mentions": [
+    "1. 토리든 - 솔리드인 세라마이드 크림",
+    "3. 토리든 - 솔리드인 세라마이드 립 에센스",
+    "5. 라운드랩 - 약콩 판테놀 토너",
     "10. 달바 - 워터풀 마일드 선크림",
-    "05:30 올영세일 추천템 - 달바 워터풀 마일드 선크림"
+    "6. 마녀공장 - 퓨어 소이빈 클렌징밀크",
+    "10. 코스알엑스 - 어드밴스드 더 비타민C 23 세럼",
+    "11. 코스알엑스 - 더 레티놀 0.1 크림"
    ],
    "country": "韓國",
-   "cat": "彩妝"
-  },
-  {
-   "id": "Zevjdtz2e4o",
-   "title": "광고❌ 12월 올영세일 결제 전 보세요🚨 화장품 개발자가 매일 쓰는 찐템 22개",
-   "channel": "스칼렛 언니",
-   "date": "2026-11-26",
-   "views": 92998,
-   "thumb": "https://i.ytimg.com/vi/Zevjdtz2e4o/mqdefault.jpg",
-   "mentions": [
-    "03:30 컬러그램 누디 블러 스틱 #03 발레핑크",
-    "06:09 선크림 비교 – 메디힐 vs 달바",
-    "메디힐 마데카소사이드 수분 선세럼 흔적 리페어",
-    "달바 워터풀 판테놀 리퀴드 에센스 선세럼",
-    "12:41 어뮤즈 듀 세럼 리퀴드 블러쉬 #P02 로즈 차이",
-    "19:17 어뮤즈 에어리 포어 블러 팩트 #01 라이트"
-   ],
-   "country": "韓國",
-   "cat": "保養"
-  },
-  {
-   "id": "gtYhCguTImo",
-   "title": "【絶対的一軍10選】もし手持ちのスキンケアが全部なくなったら？｜本当に手放せない愛用品",
-   "channel": "Tsumiki つみき",
-   "date": "2026-11-17",
-   "views": 88106,
-   "thumb": "https://i.ytimg.com/vi/gtYhCguTImo/mqdefault.jpg",
-   "mentions": [
-    "03:56 コスメデコルテ/薬用 マイクロバーム ローション ミスト",
-    "05:45 オバジ/C10セラム",
-    "06:52 コスメデコルテ/リポソーム アドバンスト リペアクリーム",
-    "09:04 キュレル/リップケア クリーム"
-   ],
-   "country": "日本",
    "cat": "保養"
   },
   {
@@ -200,7 +201,7 @@
    "title": "올리브영 세일한대서 2026 톱오브톱, 찐 추천템으로 골랐습니다! (+배우님 샤라웃?!)",
    "channel": "디렉터파이",
    "date": "2026-11-30",
-   "views": 85233,
+   "views": 134060,
    "thumb": "https://i.ytimg.com/vi/12JnJDwBBR0/mqdefault.jpg",
    "mentions": [
     "넘버즈인 3번 도자기결 톤업베이지 선크림 SPF50+ PA++++ 50ml / 26,000원",
@@ -217,23 +218,66 @@
    "cat": "彩妝"
   },
   {
-   "id": "JBeqnzMRlqM",
-   "title": "【ベスコスの実力を語りあう！】2026年下半期ベスコス座談会【メイク編】",
-   "channel": "VOCEchannel",
-   "date": "2026-11-20",
-   "views": 78627,
-   "thumb": "https://i.ytimg.com/vi/JBeqnzMRlqM/mqdefault.jpg",
+   "id": "wzRa1bZXdzM",
+   "title": "12월 올영세일! 26년에만 천만 원 넘게 쓰고 건진 찐&뉴 추천템12💚 돈 쓸 가치가 있는 템들만 보여드립니다! (n통째 공병템들, 이너뷰티템, 색조, 간식, 미친 컨실러)",
+   "channel": "최모나choimona",
+   "date": "2026-11-28",
+   "views": 120364,
+   "thumb": "https://i.ytimg.com/vi/wzRa1bZXdzM/mqdefault.jpg",
    "mentions": [
-    "ルナソル",
-    "エレガンス",
-    "￥7700／エレガンス コスメティックス",
-    "SUQQU",
-    "ディオール",
-    "ルージュ ディオール オン ステージ 110",
-    "￥6270／パルファン・クリスチャン・ディオール",
-    "NARS",
-    "￥5390／NARS JAPAN",
-    "THREE"
+    "️이 영상은 메이크프렘, 메디힐의 부분 광고가 포함되어 있습니다.",
+    "[메디힐 마데카소사이드 더마세럼]",
+    "[어뮤즈] 듀 세럼 리퀴드 블러쉬 / 복숭아 라떼, 로즈 차이",
+    "[롬앤] 더 쥬시 래스팅 틴트 / 02 누카다미아"
+   ],
+   "country": "韓國",
+   "cat": "彩妝"
+  },
+  {
+   "id": "yZG7ezv2gyA",
+   "title": "12월 올영세일ㅣ1만원 이하 가성비부터 겨울 필수템까지 싹 정리했습니다🧹",
+   "channel": "스완SWAN_현실남자관리",
+   "date": "2026-11-30",
+   "views": 112011,
+   "thumb": "https://i.ytimg.com/vi/yZG7ezv2gyA/mqdefault.jpg",
+   "mentions": [
+    "10. 달바 - 워터풀 마일드 선크림",
+    "05:30 올영세일 추천템 - 달바 워터풀 마일드 선크림"
+   ],
+   "country": "韓國",
+   "cat": "彩妝"
+  },
+  {
+   "id": "gtYhCguTImo",
+   "title": "【絶対的一軍10選】もし手持ちのスキンケアが全部なくなったら？｜本当に手放せない愛用品",
+   "channel": "Tsumiki つみき",
+   "date": "2026-11-17",
+   "views": 88994,
+   "thumb": "https://i.ytimg.com/vi/gtYhCguTImo/mqdefault.jpg",
+   "mentions": [
+    "03:56 コスメデコルテ/薬用 マイクロバーム ローション ミスト",
+    "05:45 オバジ/C10セラム",
+    "06:52 コスメデコルテ/リポソーム アドバンスト リペアクリーム",
+    "09:04 キュレル/リップケア クリーム"
+   ],
+   "country": "日本",
+   "cat": "保養"
+  },
+  {
+   "id": "FLT014ioK7k",
+   "title": "【2026下半期ベスコス】簡単に若見え垢抜ける神アイテムを厳選✨〈40代〉",
+   "channel": "MAI TAKASUGI",
+   "date": "2026-11-28",
+   "views": 84611,
+   "thumb": "https://i.ytimg.com/vi/FLT014ioK7k/mqdefault.jpg",
+   "mentions": [
+    "🟠NARS",
+    "🟠コスメデコルテ",
+    "🟠サナ　エクセルザプライムアイブロウ",
+    "🟠セザンヌ",
+    "🟠キャンメイク",
+    "🟠デジャヴュ",
+    "🟠KATE"
    ],
    "country": "日本",
    "cat": "彩妝"
@@ -243,7 +287,7 @@
    "title": "【韓国購入品】プロが本気で選んだ最新コスメ＆インナーケア爆買い開封！💄オリヤン新業態オリーブベター・ダイソー・薬局コスメまで全部見せます✨🇰🇷【韓国最新コスメ】",
    "channel": "長井かおり | おしゃべりメイクBOX",
    "date": "2026-11-28",
-   "views": 73467,
+   "views": 79021,
    "thumb": "https://i.ytimg.com/vi/JT1Ca0e141U/mqdefault.jpg",
    "mentions": [
     "03:44 CLIO キルブロウスリムアッシュブロウカラ   002   2,482円（税込）",
@@ -255,11 +299,27 @@
    "cat": "彩妝"
   },
   {
+   "id": "-9K7QBcHyBw",
+   "title": "【ベスコス】2026年下半期スキンケア編🥇個人的ベストコスメを紹介！",
+   "channel": "美容家 石井美保 ボーテストTV",
+   "date": "2026-12-01",
+   "views": 77356,
+   "thumb": "https://i.ytimg.com/vi/-9K7QBcHyBw/mqdefault.jpg",
+   "mentions": [
+    "01:33 [洗顔] Dior プレステージ ラ ムース N・Diorプレステージ ル ゴマージュ N",
+    "13:00 [化粧水] ELIXIR リフトモイスト ローション マスク級高保湿ca (医薬部外品)",
+    "34:32 [クリーム] GUERLAIN アベイユロイヤル ナイトテープ トリートメント クリーム",
+    "40:48 [リップケア] PRADA プラダ リップ ジェリー 00 グリーン/ 01 ブルー"
+   ],
+   "country": "日本",
+   "cat": "彩妝"
+  },
+  {
    "id": "vqA3C7sL7tg",
    "title": "大野真理子＆辻元舞が【リアル愛用キュレル】を語る！｜キュレル Lover's Room連載[PR]",
    "channel": "VOCEchannel",
    "date": "2026-11-20",
-   "views": 64403,
+   "views": 70317,
    "thumb": "https://i.ytimg.com/vi/vqA3C7sL7tg/mqdefault.jpg",
    "mentions": [
     "キュレルを愛用している著名人の方々が非常に多いということで、キュレルとのコラボで始まりました、キュレル Lover’s Room連載✨",
@@ -272,30 +332,11 @@
    "cat": "保養"
   },
   {
-   "id": "W5jdvMo_OtU",
-   "title": "【2026年下半期ベストコスメ｜スキンケア部門】美容のプロ86人が選んだ！ 美肌のために今使うべきスキンケアアイテムは？咲丘恵美さん＆上西星来さんがナビゲート♡",
-   "channel": "美的",
-   "date": "2026-11-25",
-   "views": 64237,
-   "thumb": "https://i.ytimg.com/vi/W5jdvMo_OtU/mqdefault.jpg",
-   "mentions": [
-    "0:44 SK-II フェイシャル トリートメント セラム",
-    "6:12 クレ・ド・ポー ボーテ クレームレストラトゥリスＳ",
-    "10:00 エリクシール リフトモイスト ローション マスク級高保湿 ca ［医薬部外品］",
-    "14:44 SUQQU アクフォンス エモリエント フィニッシング フルイド",
-    "19:50 キュレル 潤浸保湿 定着保湿オイル美容液 ［医薬部外品］",
-    "20:31 ラ ロッシュ ポゼ メラ B3 ダブル コンセントレート セラム",
-    "22:14 コスメデコルテ AQ ミリオリティ ザ クリーム デコラシオン"
-   ],
-   "country": "日本",
-   "cat": "彩妝"
-  },
-  {
    "id": "tdL6AwUaXUE",
    "title": "【友利新先生参戦！】2026年下半期のベスコスを語り尽くす【スキンケア座談会】",
    "channel": "VOCEchannel",
    "date": "2026-11-21",
-   "views": 63896,
+   "views": 65913,
    "thumb": "https://i.ytimg.com/vi/tdL6AwUaXUE/mqdefault.jpg",
    "mentions": [
     "01:47 資生堂のたるみケアがすごい",
@@ -315,11 +356,25 @@
    "cat": "彩妝"
   },
   {
+   "id": "bwAz9mPg7bw",
+   "title": "광고❌올영세일에 돈 아깝게 낭비하지 마세요! | 장벽크림 팩폭리뷰",
+   "channel": "비트 BTE",
+   "date": "2026-11-27",
+   "views": 57971,
+   "thumb": "https://i.ytimg.com/vi/bwAz9mPg7bw/mqdefault.jpg",
+   "mentions": [
+    "04:12 3. 토리든 솔리드인 세라마이드 크림",
+    "09:41 6. 코스알엑스 더 세라마이드 스킨 베리어 모이스처라이저"
+   ],
+   "country": "韓國",
+   "cat": "保養"
+  },
+  {
    "id": "Iq0jveNm59g",
    "title": "광고❌ 올해 마지막 올영세일에서 꼭 사야할것들 ദ്ദി♥︎꒳♥︎) | 12월 올리브영 추천템 20가지 | 겨울 스킨케어, 신상 색조, 간식, 최애 헤어&바디케어",
    "channel": "민제 meenje",
    "date": "2026-11-29",
-   "views": 49512,
+   "views": 55839,
    "thumb": "https://i.ytimg.com/vi/Iq0jveNm59g/mqdefault.jpg",
    "mentions": [
     "SHISEIDO 시세이도 리바이탈에센스 글로우 파운데이션 30ml",
@@ -330,55 +385,26 @@
    "cat": "彩妝"
   },
   {
-   "id": "L_0F4qPPfOo",
-   "title": "광고❌ 12월 올영세일, 결국 또 사게 되는 찐 재구매템만!💚",
-   "channel": "오션 OCEAN",
-   "date": "2026-11-29",
-   "views": 39680,
-   "thumb": "https://i.ytimg.com/vi/L_0F4qPPfOo/mqdefault.jpg",
+   "id": "Wntd0pmU1DE",
+   "title": "(sub soon) 연말 올영세일 추천템!? 찐템 오브 찐템들로 질문 많았던 것들 위주로 추천 갑시다!!🔥🔥🔥",
+   "channel": "효블리 Hyovely",
+   "date": "2026-12-01",
+   "views": 45699,
+   "thumb": "https://i.ytimg.com/vi/Wntd0pmU1DE/mqdefault.jpg",
    "mentions": [
-    "아비브 수분초 히알루론산 선세럼 워터리 튜브"
-   ],
-   "country": "韓國",
-   "cat": "彩妝"
-  },
-  {
-   "id": "HmN6kORAjmA",
-   "title": "[SUB]실패없는 올리브영•쿠팡 추천템 모음zip💸 2026 연말결산 정착템ㅣ기초•스킨케어•색조•클렌징•마스크팩•애정템",
-   "channel": "박현지입니다",
-   "date": "2026-11-26",
-   "views": 39110,
-   "thumb": "https://i.ytimg.com/vi/HmN6kORAjmA/mqdefault.jpg",
-   "mentions": [
-    "🩷바이오던스 콜라겐 마스크 어워즈 한정 기획세트🩷",
-    "바이오던스 3만원 이상 구매 시 5% 할인 (최대 5,000원)",
-    "참여해 주신 분들 중 30분께 영상에 나온 바이오던스 콜라겐 마스크 어워즈 기획세트를 선물로 드릴게요!",
-    "📌경품 : 바이오던스 콜라겐 마스크 어워즈 기획세트 (콜라겐 마스크 8매+콜라겐 세럼 2ml 샤쉐 8매)",
-    "#박현지 #박현지입니다 #환승연애4 #광고 #바이오던스 #콜라겐마스크 #겔마스크 #올리브영 #올영세일 #올영세일단독 #올영세일기획 #올리브영어워즈"
-   ],
-   "country": "韓國",
-   "cat": "彩妝"
-  },
-  {
-   "id": "KuN77CStuHc",
-   "title": "올영에 또 천만원 썼네;; 지독한 올영vvip가 머리부터 발끝까지 추천해드림🌟스킨케어∙메이크업∙바디∙손/발∙향수 13가지 올영세일 추천템",
-   "channel": "미닝 Minning",
-   "date": "2026-11-26",
-   "views": 35791,
-   "thumb": "https://i.ytimg.com/vi/KuN77CStuHc/mqdefault.jpg",
-   "mentions": [
-    "🍏코스알엑스",
-    "🍏어뮤즈"
+    "토리든 다이브인 저분자 히알루론산 인텐시브 크림 랩핑 마스크 4매",
+    "클리오 샤프 쏘 심플 워터프루프 펜슬라이너 더블 기획",
+    "어뮤즈 듀 세럼 리퀴드 블러쉬"
    ],
    "country": "韓國",
    "cat": "彩妝"
   },
   {
    "id": "QIR8Lhd1g1g",
-   "title": "광고❌ 마지막 올영세일🔥 지성·여드름 피부 필수시청⚠️  N통째 재구매한 인생템 추천🫒 (2026 연말결산) 신상템 살말? 정해드림⭕️ | 조말랭",
+   "title": "광고❌ 12월 올영세일🫒 지성·여드름 피부 N통째 재구매한 인생템만 싹 털어옴🔥 (2026 연말결산) 신상템 살까? 말까? 정해드림⭕️",
    "channel": "조말랭Jomalraeng",
    "date": "2026-11-29",
-   "views": 35571,
+   "views": 39508,
    "thumb": "https://i.ytimg.com/vi/QIR8Lhd1g1g/mqdefault.jpg",
    "mentions": [
     "코스알엑스 원스텝 패드-블레미쉬 모공케어 (단순선물)",
@@ -395,7 +421,7 @@
    "title": "【ベスコス】ベストコスメ2026下半期 スキンケア編！美容のプロフェッショナルが選んだ受賞コスメを徹底分析！",
    "channel": "MAQUIAチャンネル",
    "date": "2026-11-20",
-   "views": 35119,
+   "views": 35889,
    "thumb": "https://i.ytimg.com/vi/rOq_4rUjIWg/mqdefault.jpg",
    "mentions": [
     "1:09　ベスト・オブ・ベスト大賞：エリクシール トータルV ファーミングクリーム ca",
@@ -412,11 +438,31 @@
    "cat": "彩妝"
   },
   {
+   "id": "J02k0GsnVLs",
+   "title": "사놓고 안쓰는 처박템❌ 8년차 뷰튜버가 실용템만 골라드림✅",
+   "channel": "단이 DANI",
+   "date": "2026-11-30",
+   "views": 35405,
+   "thumb": "https://i.ytimg.com/vi/J02k0GsnVLs/mqdefault.jpg",
+   "mentions": [
+    "01:56 토리든 다이브인 인텐시브크림",
+    "02:48 달바 퍼플 톤업 선크림",
+    "03:02 VT리들샷 패치",
+    "07:06 컬러그램 누디블러틴트",
+    "08:26 웨이크메이크 블러 치크",
+    "09:53 에스쁘아 아이코어팔레트",
+    "11:31 페리페라 스키니브로우",
+    "12:24 페리페라 스키니 브로우 마스카라"
+   ],
+   "country": "韓國",
+   "cat": "保養"
+  },
+  {
    "id": "U77hkKiUsqA",
    "title": "【ベスコス】VoCE・美的・MAQUIA 美容雑誌3誌の2026年下半期ベストコスメ 1番多く1位を獲得したコスメを一気見せ！下半期に人気だったデパコスはこれ！【2026年下半期ベストコスメ】",
    "channel": "SERINA メイクアップチャンネル 【デパコス×パーソナルカラー】",
    "date": "2026-11-24",
-   "views": 28010,
+   "views": 28939,
    "thumb": "https://i.ytimg.com/vi/U77hkKiUsqA/mqdefault.jpg",
    "mentions": [
     "SUQQU",
@@ -433,7 +479,7 @@
    "title": "「シワ改善5大成分」を徹底比較！”失敗しない”選び方とオススメの組み合わせ✋【40代50代60代】",
    "channel": "yuriアラフィフlife 🌱",
    "date": "2026-11-14",
-   "views": 27342,
+   "views": 27728,
    "thumb": "https://i.ytimg.com/vi/p2htGmmHH2g/mqdefault.jpg",
    "mentions": [
     "01:19 ① 純粋レチノール｜エリクシール レチノパワー リンクルクリーム",
@@ -441,6 +487,61 @@
    ],
    "country": "日本",
    "cat": "保養"
+  },
+  {
+   "id": "g7QoTXZ38LI",
+   "title": "광고❌2026 올영세일 연말결산 스킨케어 추천템🏆 12월 올영세일 \"개존좋\" 찐템들만 들로만 싹 가져왔습니다!!!!🔥 수부지/여드름/민감성이시라면 완전 강추🔥",
+   "channel": "톡신TOXIN",
+   "date": "2026-12-01",
+   "views": 23014,
+   "thumb": "https://i.ytimg.com/vi/g7QoTXZ38LI/mqdefault.jpg",
+   "mentions": [
+    "🔹이니스프리 그린티 밀크 에센스",
+    "🔹에스트라 아토베리어 365 하이드로 에센스",
+    "🔸VT 피디알엔 캡슐 크림 100",
+    "🔸메디힐 마데카소사이드 더마 세럼",
+    "🔹아누아 TXA 나이아신 흔적 세럼",
+    "4:39 이니스프리 그린티 밀크 에센스",
+    "5:33 에스트라 아토베리어365 하이드로 에센스",
+    "10:27 VT PDRN 캡슐크림 100",
+    "14:08 메디힐 마데카소사이드 더마 세럼",
+    "15:57 아누아 TXA 나이아신 흔적 세럼"
+   ],
+   "country": "韓國",
+   "cat": "保養"
+  },
+  {
+   "id": "XLgfO8ckfFk",
+   "title": "신상 장벽크림 생각보다 별론데? 올영 신상 살/말 딱 정해드림❗️",
+   "channel": "준돌",
+   "date": "2026-11-30",
+   "views": 22569,
+   "thumb": "https://i.ytimg.com/vi/XLgfO8ckfFk/mqdefault.jpg",
+   "mentions": [
+    "07:46 토리든 다이브인 인텐시브 토너",
+    "12:59 메디힐 더마 세럼 랩핑 마스크 마데카소사이드"
+   ],
+   "country": "韓國",
+   "cat": "保養"
+  },
+  {
+   "id": "OcO8ZWrgKA0",
+   "title": "【2026年下半期ベストコスメ】メイク編！美容プロが厳選、大人のための垢抜け名品を発表！",
+   "channel": "美ST Channel",
+   "date": "2026-11-30",
+   "views": 21547,
+   "thumb": "https://i.ytimg.com/vi/OcO8ZWrgKA0/mqdefault.jpg",
+   "mentions": [
+    "00:26　メイク大賞 第3位 SHISEIDO エッセンス スキンスムース ファンデーション",
+    "02:32　第2位 クレ・ド・ポーボーテ アンベリスールデクラ",
+    "04:21　第1位 SUQQU ザファンデーションe",
+    "06:39　コンシーラー賞 第1位 コスメデコルテトーン&フラット パーフェクティングパレット",
+    "09:00　チーク賞 第1位 NARS インセイシャブル リキッドブラッシュ 06003",
+    "12:38　マットリップ賞 第1位 SUQQU ブラー リクイド リップ 04",
+    "14:06　パレットアイシャドウ賞 第1位 LUNASOL アイカラーレーションN 26"
+   ],
+   "country": "日本",
+   "cat": "彩妝"
   }
  ]
 }
