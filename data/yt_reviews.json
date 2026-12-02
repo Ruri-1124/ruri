@@ -1,6 +1,6 @@
 {
  "_說明": "排行前面商品的 YouTube 評測影片（每天最多更新 20 件、每件 14 天重查一次）。",
- "updated": "2026-12-02T21:59+08:00",
+ "updated": "2026-12-03T01:35+08:00",
  "items": {
   "rakuten24:11405676": {
    "date": "2026-11-19",
@@ -73,11 +73,20 @@
    ]
   },
   "attenir:10000252": {
-   "date": "2026-11-19",
+   "date": "2026-12-03",
    "q": [
     "スキンクリア クレンズ レビュー"
    ],
    "videos": [
+    {
+     "id": "IqRwoy4zcME",
+     "title": "Attenir スキンクリア クレンズ オイル プレミアム 商品動画ヨコ（30秒）",
+     "channel": "アテニアAttenir",
+     "date": "2026-11-16",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/IqRwoy4zcME/mqdefault.jpg",
+     "views": 3381516
+    },
     {
      "id": "majSrM7cK_o",
      "title": "スキンケアアドバイザーによる『Attenir(アテニア)スキンクリア クレンズ オイル』のレビュー│塗り方・使い方",
@@ -85,7 +94,7 @@
      "date": "2021-08-03",
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/majSrM7cK_o/mqdefault.jpg",
-     "views": 18608
+     "views": 18724
     }
    ]
   },
@@ -126,25 +135,25 @@
    ]
   },
   "supernice-store:10000012": {
-   "date": "2026-11-19",
+   "date": "2026-12-03",
    "q": [
     "SPICARE 心得",
-    "SPICARE ファンデーション レビュー"
+    "SPICARE スピケア レビュー"
    ],
    "videos": [
     {
-     "id": "yyuFj3a2we8",
-     "title": "SPICARE V3ファンデーション「HARI美容の進化篇」",
-     "channel": "【公式】SPICARE",
-     "date": "2025-02-27",
+     "id": "GUGqTLKbbmw",
+     "title": "【 SPICARE 】スピケア V3ファンデーション / 寝屋川 美容室 ユーアンボワーズ",
+     "channel": "カットユーちゃんねる　寝屋川市 美容室CUT-U",
+     "date": "2024-11-21",
      "where": "日本",
-     "thumb": "https://i.ytimg.com/vi/yyuFj3a2we8/mqdefault.jpg",
-     "views": 90371
+     "thumb": "https://i.ytimg.com/vi/GUGqTLKbbmw/mqdefault.jpg",
+     "views": 4909
     }
    ]
   },
   "arianakosume:10000637": {
-   "date": "2026-11-19",
+   "date": "2026-12-03",
    "q": [
     "コスメデコルテ フェイスパウダー レビュー"
    ],
@@ -156,98 +165,70 @@
      "date": "2023-12-15",
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/Mz2T44jWSwM/mqdefault.jpg",
-     "views": 1007343
+     "views": 1011038
     },
     {
-     "id": "y9XuzXoHslY",
-     "title": "大人肌にはツヤが必須❗️若々しい肌を叶えるフェイスパウダー✨ 67歳 天野佳代子｜コスメデコルテ",
-     "channel": "天野佳代子の大人美容 【歳をとるのは怖くない】",
-     "date": "2024-03-24",
+     "id": "ucAOHNQj4Vk",
+     "title": "【ミニサイズも新たに登場！】ベストコスメ78冠受賞のルース パウダー人気色まとめ【コスメデコルテ】",
+     "channel": "DECORTÉ Concierge Channel / コスメデコルテ",
+     "date": "2026-04-27",
      "where": "日本",
-     "thumb": "https://i.ytimg.com/vi/y9XuzXoHslY/mqdefault.jpg",
-     "views": 633437
+     "thumb": "https://i.ytimg.com/vi/ucAOHNQj4Vk/mqdefault.jpg",
+     "views": 192744
     },
     {
-     "id": "RUCDFzgtpnU",
-     "title": "コスメデコルテのパウダーが進化したの🤍 2024年のトレンドには必須なパウダーよ〜🤍",
-     "channel": "HIRO BEAUTY CHANNEL",
-     "date": "2024-02-24",
+     "id": "183IVvNU9Ts",
+     "title": "【コスメデコルテ ルースパウダー】完全保存版！リニューアルしたコスメデコルテ ルースパウダー全色レビュー パフ塗り・ブラシ塗りの違い、自然光レビュー、質感・カラーを徹底比較【コスデコ パウダー】",
+     "channel": "SERINA メイクアップチャンネル 【デパコス×パーソナルカラー】",
+     "date": "2024-01-18",
      "where": "日本",
-     "thumb": "https://i.ytimg.com/vi/RUCDFzgtpnU/mqdefault.jpg",
-     "views": 317277
+     "thumb": "https://i.ytimg.com/vi/183IVvNU9Ts/mqdefault.jpg",
+     "views": 103793
     }
    ]
   },
   "beautypark2017:10002719": {
-   "date": "2026-11-19",
+   "date": "2026-12-03",
    "q": [
-    "LOA THE 心得",
-    "ロアザオイル LOA レビュー"
+    "LOA OIL 心得",
+    "LOA ロアザオイル レビュー"
    ],
    "videos": [
     {
-     "id": "WBCO5Q4t-ZU",
-     "title": "【ロアザオイル】今流行りのヘアオイルを美容師が忖度なしで徹底解剖！【LOA THE OIL】",
-     "channel": "channel hangover@酒好きおっさん美容師",
-     "date": "2025-02-17",
-     "where": "日本",
-     "thumb": "https://i.ytimg.com/vi/WBCO5Q4t-ZU/mqdefault.jpg",
-     "views": 51395
+     "id": "qs59NGAqKt8",
+     "title": "東京購物開箱 | 質感香氛 LOA髮油、SHIRO護手霜必買/三萬以下精品包愛不釋手/超舒服On慢跑鞋🔥",
+     "channel": "蔚茵 WeiYin",
+     "date": "2026-02-22",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/qs59NGAqKt8/mqdefault.jpg",
+     "views": 18172
     },
     {
-     "id": "nVA57d9iytI",
-     "title": "【新作】LOA THE  OIL Perfume ロアザオイルの新作レビュー",
-     "channel": "channel hangover@酒好きおっさん美容師",
-     "date": "2026-06-24",
+     "id": "XD4PytMomdw",
+     "title": "【髪の香水】美容師が選ぶ！LOAオイル人気ランキングTOP5",
+     "channel": "ガモウ関西 公式",
+     "date": "2025-11-21",
      "where": "日本",
-     "thumb": "https://i.ytimg.com/vi/nVA57d9iytI/mqdefault.jpg",
-     "views": 5028
+     "thumb": "https://i.ytimg.com/vi/XD4PytMomdw/mqdefault.jpg",
+     "views": 147506
     },
     {
-     "id": "e_DpdxPVOmc",
-     "title": "【LOA香水】新商品！あのロアザオイルから香水が発売！",
-     "channel": "channel hangover@酒好きおっさん美容師",
-     "date": "2026-03-13",
+     "id": "rj2izdB8UTQ",
+     "title": "【髪の香水】LOAがあれば香水いらない説｜香り×スタイリングが強すぎた。",
+     "channel": "SATOSHI ASAZUMA 30代の衣食住と髪",
+     "date": "2025-05-15",
      "where": "日本",
-     "thumb": "https://i.ytimg.com/vi/e_DpdxPVOmc/mqdefault.jpg",
-     "views": 4619
+     "thumb": "https://i.ytimg.com/vi/rj2izdB8UTQ/mqdefault.jpg",
+     "views": 61383
     }
    ]
   },
   "mtgec-beauty:10002091": {
-   "date": "2026-11-19",
+   "date": "2026-12-03",
    "q": [
-    "リファエールブラシ ブラシ レビュー"
+    "リファエールブラシ ヘアアレンジ レビュー"
    ],
-   "videos": [
-    {
-     "id": "7lYdP9CNXXc",
-     "title": "【2023年発売のリファヘアブラシ比較】リファイオンケアブラシプレミアムとリファエールブラシの違いは？リファハートブラシレイも含めた3つの違いを紹介！",
-     "channel": "ピチエコチャンネル",
-     "date": "2023-09-01",
-     "where": "日本",
-     "thumb": "https://i.ytimg.com/vi/7lYdP9CNXXc/mqdefault.jpg",
-     "views": 83461
-    },
-    {
-     "id": "-0vZOmMTzHQ",
-     "title": "リファエールブラシのどの色がおすすめ？！5つのカラーの違いを比較！#リファエールブラシ #ヘアブラシ #スタイリング",
-     "channel": "ピチエコチャンネル",
-     "date": "2026-05-22",
-     "where": "日本",
-     "thumb": "https://i.ytimg.com/vi/-0vZOmMTzHQ/mqdefault.jpg",
-     "views": 21909
-    },
-    {
-     "id": "wegr8RVuP54",
-     "title": "天然豚毛のブラシは硬い？リファエールブラシレイは尖りがほとんどなかった",
-     "channel": "ピチエコチャンネル",
-     "date": "2026-11-04",
-     "where": "日本",
-     "thumb": "https://i.ytimg.com/vi/wegr8RVuP54/mqdefault.jpg",
-     "views": 3699
-    }
-   ]
+   "videos": []
   },
   "shuuemura:10000018": {
    "date": "2026-11-21",

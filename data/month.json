@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T21:52+08:00",
+ "updated": "2026-12-03T01:28+08:00",
  "days": 30,
  "groups": {
   "beauty": [
@@ -16,25 +16,10 @@
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00tna6o.nrqgiedd.g00tna6o.nrqgj296/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fattenir%2F166013%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "daysOn": 30,
     "bestRank": 2,
-    "avgRank": 4.6
+    "avgRank": 4.7
    },
    {
     "rank": 2,
-    "itemCode": "shuuemura:10000018",
-    "itemName": "【ポイント10倍 11/30 00:00～11/30 23:59まで】アルティム8∞ ベストセラーキット / ブライト クレンジングオイル キット | シュウウエムラクレンジング クレンジング 楽天市場店限定 洗顔 メイク落とし 毛穴 洗顔料 スキンケア 美容 化粧落とし 送料無料 楽天ベストコスメ",
-    "price": 13200,
-    "rating": 4.84,
-    "reviews": 36573,
-    "shopName": "シュウ ウエムラ 公式ショップ",
-    "shopCode": "shuuemura",
-    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/shuuemura/cabinet/12824584/12825927/14173013/imgrc0144873782.jpg?_ex=300x300",
-    "url": "https://hb.afl.rakuten.co.jp/hgc/g00tl4no.nrqgi194.g00tl4no.nrqgj7ef/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshuuemura%2Fshu30001jp%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
-    "daysOn": 28,
-    "bestRank": 1,
-    "avgRank": 8.5
-   },
-   {
-    "rank": 3,
     "itemCode": "tvert:10000064",
     "itemName": "【ポイント5倍★12/1限定】【送料無料】乳液 セラミド 高保湿 さらさら 乾燥 敏感 インナードライ 楽天ベストコスメ2023 殿堂入り 60m 選べる3タイプ トゥベール トゥヴェール ナノエマルジョン／ナノエマルジョンプラス／ナノエマルジョンディープ",
     "price": 3610,
@@ -46,7 +31,22 @@
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00q4g8o.nrqgi843.g00q4g8o.nrqgj374/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftvert%2F972273%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "daysOn": 28,
     "bestRank": 3,
-    "avgRank": 11.7
+    "avgRank": 12.0
+   },
+   {
+    "rank": 3,
+    "itemCode": "shuuemura:10000018",
+    "itemName": "【ポイント10倍 11/30 00:00～11/30 23:59まで】アルティム8∞ ベストセラーキット / ブライト クレンジングオイル キット | シュウウエムラクレンジング クレンジング 楽天市場店限定 洗顔 メイク落とし 毛穴 洗顔料 スキンケア 美容 化粧落とし 送料無料 楽天ベストコスメ",
+    "price": 13200,
+    "rating": 4.84,
+    "reviews": 36573,
+    "shopName": "シュウ ウエムラ 公式ショップ",
+    "shopCode": "shuuemura",
+    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/shuuemura/cabinet/12824584/12825927/14173013/imgrc0144873782.jpg?_ex=300x300",
+    "url": "https://hb.afl.rakuten.co.jp/hgc/g00tl4no.nrqgi194.g00tl4no.nrqgj7ef/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshuuemura%2Fshu30001jp%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
+    "daysOn": 27,
+    "bestRank": 1,
+    "avgRank": 8.1
    },
    {
     "rank": 4,
@@ -61,7 +61,7 @@
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00siy3o.nrqgib6d.g00siy3o.nrqgj046/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsk-ii%2Fset-ftec-holiday2026%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "daysOn": 27,
     "bestRank": 1,
-    "avgRank": 17.7
+    "avgRank": 16.7
    },
    {
     "rank": 5,
@@ -74,9 +74,9 @@
     "shopCode": "norganic",
     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/norganic/cabinet/luckybag_2027/basic/basic_t_p10.jpg?_ex=300x300",
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00t1jgo.nrqgi5ea.g00t1jgo.nrqgjfb0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnorganic%2Fnr-luckybag2022%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
-    "daysOn": 25,
+    "daysOn": 26,
     "bestRank": 1,
-    "avgRank": 5.4
+    "avgRank": 6.0
    },
    {
     "rank": 6,
@@ -91,26 +91,10 @@
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00twl6o.nrqgiffb.g00twl6o.nrqgj250/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flarocheposay%2Fl00332ropenkit%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "daysOn": 25,
     "bestRank": 3,
-    "avgRank": 14.2
+    "avgRank": 13.8
    },
    {
     "rank": 7,
-    "itemCode": "brighte-onlineshop:10000000",
-    "itemName": "【3日20時～イベント開催】＜今なら19,800円相当！＞【公式】 ELEKI LIFT 美顔器 リフトアップ ブライト エレキリフト / Brighte 美顔器 | ems 美容 美容家電 角質汚れ フェイスライン エイジングケア クーポン適応条件あり",
-    "price": 58000,
-    "rating": 4.19,
-    "reviews": 837,
-    "shopName": "【公式】Brighte Store 楽天市場店",
-    "shopCode": "brighte-onlineshop",
-    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/brighte-onlineshop/cabinet/10566429/10575588/10661392/brt-fl170_261128.jpg?_ex=300x300",
-    "url": "https://hb.afl.rakuten.co.jp/hgc/g00uj5xo.nrqgie72.g00uj5xo.nrqgj5cf/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbrighte-onlineshop%2Fbrt-fl170%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
-    "exclude": "法規或安全疑慮",
-    "daysOn": 23,
-    "bestRank": 2,
-    "avgRank": 10.1
-   },
-   {
-    "rank": 8,
     "itemCode": "beautypark2017:10002719",
     "itemName": "【正規販売店/楽天1位】ロアザオイル LOA THE OIL 30ml / 100ml ブランシュ シトラスベール ジャスミンドレ ラテローズ ネロリスモークティー ミスティックウッド ブルークレール ペアブランシュ ノワール フレグランス ヘアオイル ロアオイル LOAオイル アウトバス 送料無料",
     "price": 3520,
@@ -122,7 +106,23 @@
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00sqjgo.nrqgi275.g00sqjgo.nrqgj2df/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbeautypark2017%2Floaoil%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "daysOn": 23,
     "bestRank": 3,
-    "avgRank": 11.8
+    "avgRank": 11.9
+   },
+   {
+    "rank": 8,
+    "itemCode": "brighte-onlineshop:10000000",
+    "itemName": "【3日20時～イベント開催】＜今なら19,800円相当！＞【公式】 ELEKI LIFT 美顔器 リフトアップ ブライト エレキリフト / Brighte 美顔器 | ems 美容 美容家電 角質汚れ フェイスライン エイジングケア クーポン適応条件あり",
+    "price": 58000,
+    "rating": 4.19,
+    "reviews": 837,
+    "shopName": "【公式】Brighte Store 楽天市場店",
+    "shopCode": "brighte-onlineshop",
+    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/brighte-onlineshop/cabinet/10566429/10575588/10661392/brt-fl170_261128.jpg?_ex=300x300",
+    "url": "https://hb.afl.rakuten.co.jp/hgc/g00uj5xo.nrqgie72.g00uj5xo.nrqgj5cf/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbrighte-onlineshop%2Fbrt-fl170%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
+    "exclude": "法規或安全疑慮",
+    "daysOn": 22,
+    "bestRank": 2,
+    "avgRank": 10.5
    },
    {
     "rank": 9,
@@ -135,9 +135,9 @@
     "shopCode": "takami-labo",
     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/takami-labo/cabinet/campaign/2611-bf/r-s009.jpg?_ex=300x300",
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00q04mo.nrqgi68c.g00q04mo.nrqgj598/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftakami-labo%2Fr-s009%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
-    "daysOn": 23,
+    "daysOn": 22,
     "bestRank": 8,
-    "avgRank": 17.0
+    "avgRank": 16.7
    },
    {
     "rank": 10,
@@ -152,7 +152,7 @@
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00r20go.nrqgib73.g00r20go.nrqgje0a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmtgec-beauty%2F1201310101%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "daysOn": 21,
     "bestRank": 9,
-    "avgRank": 16.5
+    "avgRank": 16.8
    },
    {
     "rank": 11,
@@ -183,10 +183,25 @@
     "exclude": "法規或安全疑慮",
     "daysOn": 19,
     "bestRank": 7,
-    "avgRank": 17.3
+    "avgRank": 18.1
    },
    {
     "rank": 13,
+    "itemCode": "mtgec-beauty:10002261",
+    "itemName": "＼ギフトにおすすめ／リファハートコーム アイラ クリスマス プレゼント ヘアコーム くし 前髪用 コーム ハート お祝い ギフト 女性 誕生日 女の子 友達 彼女 妻 高校生 中学生 ブラシ 軽量 おそろい かわいい ヘアブラシ 持ち運び 退職 入学 就職 祝い 3000円",
+    "price": 2970,
+    "rating": 4.51,
+    "reviews": 3396,
+    "shopName": "MTG ONLINESHOP",
+    "shopCode": "mtgec-beauty",
+    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/mtgec-beauty/cabinet/refa/06277055/2026_refa_winter/imgrc0146447735.jpg?_ex=300x300",
+    "url": "https://hb.afl.rakuten.co.jp/hgc/g00r20go.nrqgib73.g00r20go.nrqgje0a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmtgec-beauty%2F1186210101%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
+    "daysOn": 17,
+    "bestRank": 13,
+    "avgRank": 22.1
+   },
+   {
+    "rank": 14,
     "itemCode": "bjc-onlinestore:10000020",
     "itemName": "【公式ストア】 ラッシュアディクト アイラッシュ コンディショニング セラム アドバンス 5ml まつ毛美容液 まつ毛ケア まつげ美容液 まつ毛パーマ Lashaddict 正規品 送料無料",
     "price": 11000,
@@ -197,12 +212,12 @@
     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/bjc-onlinestore/cabinet/item/lashaddict01a/imgrc0114426163.jpg?_ex=300x300",
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00ug4zo.nrqgi765.g00ug4zo.nrqgj0ed/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbjc-onlinestore%2Flashaddict01a%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "exclude": "法規或安全疑慮",
-    "daysOn": 17,
+    "daysOn": 16,
     "bestRank": 8,
-    "avgRank": 15.5
+    "avgRank": 15.4
    },
    {
-    "rank": 14,
+    "rank": 15,
     "itemCode": "rakuten24:11354091",
     "itemName": "レチノパワー リンクルクリーム ba L(22g)【エリクシール(ELIXIR)】[レチノール クリーム しわ対策 しっとり 目もと]",
     "price": 8800,
@@ -212,39 +227,24 @@
     "shopCode": "rakuten24",
     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/685/4909978214685.jpg?_ex=300x300",
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00r136o.nrqgi941.g00r136o.nrqgjce3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4909978214685%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
-    "daysOn": 16,
+    "daysOn": 15,
     "bestRank": 3,
-    "avgRank": 21.8
-   },
-   {
-    "rank": 15,
-    "itemCode": "mtgec-beauty:10002261",
-    "itemName": "＼ギフトにおすすめ／リファハートコーム アイラ クリスマス プレゼント ヘアコーム くし 前髪用 コーム ハート お祝い ギフト 女性 誕生日 女の子 友達 彼女 妻 高校生 中学生 ブラシ 軽量 おそろい かわいい ヘアブラシ 持ち運び 退職 入学 就職 祝い 3000円",
-    "price": 2970,
-    "rating": 4.51,
-    "reviews": 3396,
-    "shopName": "MTG ONLINESHOP",
-    "shopCode": "mtgec-beauty",
-    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/mtgec-beauty/cabinet/refa/06277055/2026_refa_winter/imgrc0146447735.jpg?_ex=300x300",
-    "url": "https://hb.afl.rakuten.co.jp/hgc/g00r20go.nrqgib73.g00r20go.nrqgje0a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmtgec-beauty%2F1186210101%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
-    "daysOn": 16,
-    "bestRank": 13,
-    "avgRank": 22.1
+    "avgRank": 21.2
    },
    {
     "rank": 16,
-    "itemCode": "yunth:10000000",
-    "itemName": "★20％OFFクーポン 26日09:59マデ★【Yunth 公式】生ビタミンC 美白美容液 1ml×28包 医薬部外品 | ユンス ゆんす 導入美容液 ブースター 先行美容液 スキンケア 生美容液 ビタミンC 毛穴ケア シミ対策 美白ケア くすみケア 保湿 敏感肌 無香料 アルコールフリー",
-    "price": 3960,
-    "rating": 4.69,
-    "reviews": 45544,
-    "shopName": "【公式】Yunth Store 楽天市場店",
-    "shopCode": "yunth",
-    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/yunth/cabinet/renamethum/p00/10000000_20off.jpg?_ex=300x300",
-    "url": "https://hb.afl.rakuten.co.jp/hgc/g00u7rbo.nrqgiee5.g00u7rbo.nrqgjff9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyunth%2F10000000%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
+    "itemCode": "sk-ii:10003858",
+    "itemName": "【公式】ピテラベストコレクション2026 ホリデーコレクション ｜SK-2 / SK-II（エスケーツー） 正規品 送料無料 SK2 SKII ピテラ 美容液 スキンケア 誕生日 女性 化粧品 コスメ 妻 誕生日",
+    "price": 14960,
+    "rating": 4.64,
+    "reviews": 28,
+    "shopName": "SK-II 公式ショップ楽天市場店",
+    "shopCode": "sk-ii",
+    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/sk-ii/cabinet/item/thumb/pbc-holiday2026/imgrc0220731925.jpg?_ex=300x300",
+    "url": "https://hb.afl.rakuten.co.jp/hgc/g00siy3o.nrqgib6d.g00siy3o.nrqgj046/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsk-ii%2Fpbc-holiday2026%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "daysOn": 14,
-    "bestRank": 6,
-    "avgRank": 17.3
+    "bestRank": 9,
+    "avgRank": 17.7
    },
    {
     "rank": 17,
@@ -278,36 +278,21 @@
    },
    {
     "rank": 19,
-    "itemCode": "sk-ii:10003858",
-    "itemName": "【公式】ピテラベストコレクション2026 ホリデーコレクション ｜SK-2 / SK-II（エスケーツー） 正規品 送料無料 SK2 SKII ピテラ 美容液 スキンケア 誕生日 女性 化粧品 コスメ 妻 誕生日",
-    "price": 14960,
-    "rating": 4.64,
-    "reviews": 28,
-    "shopName": "SK-II 公式ショップ楽天市場店",
-    "shopCode": "sk-ii",
-    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/sk-ii/cabinet/item/thumb/pbc-holiday2026/imgrc0220731925.jpg?_ex=300x300",
-    "url": "https://hb.afl.rakuten.co.jp/hgc/g00siy3o.nrqgib6d.g00siy3o.nrqgj046/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsk-ii%2Fpbc-holiday2026%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
+    "itemCode": "yunth:10000000",
+    "itemName": "★20％OFFクーポン 26日09:59マデ★【Yunth 公式】生ビタミンC 美白美容液 1ml×28包 医薬部外品 | ユンス ゆんす 導入美容液 ブースター 先行美容液 スキンケア 生美容液 ビタミンC 毛穴ケア シミ対策 美白ケア くすみケア 保湿 敏感肌 無香料 アルコールフリー",
+    "price": 3960,
+    "rating": 4.69,
+    "reviews": 45544,
+    "shopName": "【公式】Yunth Store 楽天市場店",
+    "shopCode": "yunth",
+    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/yunth/cabinet/renamethum/p00/10000000_20off.jpg?_ex=300x300",
+    "url": "https://hb.afl.rakuten.co.jp/hgc/g00u7rbo.nrqgiee5.g00u7rbo.nrqgjff9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyunth%2F10000000%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "daysOn": 13,
-    "bestRank": 9,
-    "avgRank": 17.9
+    "bestRank": 6,
+    "avgRank": 17.8
    },
    {
     "rank": 20,
-    "itemCode": "aurelie-tokyo:10000061",
-    "itemName": "モイスチャーセラムクレンジング【MEGUMI開発】Aurelie (オレリー) クレンジング オイル メイク落とし 化粧落とし リムーバー しっとり 毛穴 洗顔 スキンケア まつエク 毛穴ケア マツエク 毛穴汚れ 植物性幹細胞",
-    "price": 3960,
-    "rating": 4.22,
-    "reviews": 366,
-    "shopName": "Aurelie楽天市場店",
-    "shopCode": "aurelie-tokyo",
-    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/aurelie-tokyo/cabinet/11397195/default/alcl02_v2.jpg?_ex=300x300",
-    "url": "https://hb.afl.rakuten.co.jp/hgc/g00uloqo.nrqgi7fd.g00uloqo.nrqgj04d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Faurelie-tokyo%2Falcl02%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
-    "daysOn": 13,
-    "bestRank": 12,
-    "avgRank": 20.6
-   },
-   {
-    "rank": 21,
     "itemCode": "rakuten24:11386627",
     "itemName": "エリクシール ブライトニング ローション ca つめかえ用(150ml)【エリクシール(ELIXIR)】[保湿化粧水 透明感ケア しっとり使用感]",
     "price": 3300,
@@ -322,22 +307,7 @@
     "avgRank": 20.6
    },
    {
-    "rank": 22,
-    "itemCode": "arianakosume:10000637",
-    "itemName": "【国内正規品】コスメデコルテ フェイスパウダー #80 20g ルース パウダー #00 #01 #02 #03 #04 #05 #06 #07 #101 20g /16g /1.5g 限定ミニサイズ 6g / 7g ルースパウダー フェイ スパウダー COSME DECORTE KOSE リニューアル ギフト包装可能 送料無料",
-    "price": 3585,
-    "rating": 4.69,
-    "reviews": 2164,
-    "shopName": "アリアナ　ショップ",
-    "shopCode": "arianakosume",
-    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/arianakosume/cabinet/main-8/decorte-002-ra-rk.jpg?_ex=300x300",
-    "url": "https://hb.afl.rakuten.co.jp/hgc/g00t269o.nrqgie8a.g00t269o.nrqgj651/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Farianakosume%2F4953923307878-fukubukuro%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
-    "daysOn": 13,
-    "bestRank": 18,
-    "avgRank": 23.5
-   },
-   {
-    "rank": 23,
+    "rank": 21,
     "itemCode": "aestura-japan:10000007",
     "itemName": "＼19日23:59迄★全品20%OFFクーポン／ [楽天総合1位] 保湿クリーム 顔 セラミド 水分 水分クリーム AESTURA 公式 アトバリア 365 クリーム ハイドロクリーム 保湿 フェイスクリーム セラミドクリーム 日焼け 紫外線 乳液 敏感肌 乾燥肌 エストラ",
     "price": 3300,
@@ -352,7 +322,7 @@
     "avgRank": 11.2
    },
    {
-    "rank": 24,
+    "rank": 22,
     "itemCode": "norganic:10000140",
     "itemName": "【マジ得500円OFF】N organic Vie 福袋2027 58%OFF 豪華9点セット 数量限定 楽天限定 [ 化粧水 目元 美容液 クリーム フェイスマスク スキンケア セット 福袋 ギフト 大容量 nオーガニック エヌオーガニック ]",
     "price": 15400,
@@ -365,6 +335,36 @@
     "daysOn": 12,
     "bestRank": 2,
     "avgRank": 17.8
+   },
+   {
+    "rank": 23,
+    "itemCode": "sk-ii:10003757",
+    "itemName": "【公式】SK-II ジェノプティクス CC プライマー(30g/50g)｜SK-2 / SK-II（エスケーツー） 正規品 送料無料 SK2 SKII UVケア スキンケア 下地 誕生日 女性 化粧品 コスメ 妻 誕生日 化粧下地 ベース uv ケア 紫外線対策",
+    "price": 9900,
+    "rating": 4.5,
+    "reviews": 796,
+    "shopName": "SK-II 公式ショップ楽天市場店",
+    "shopCode": "sk-ii",
+    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/sk-ii/cabinet/item/thumb/gccr/2611_gccr_gift.jpg?_ex=300x300",
+    "url": "https://hb.afl.rakuten.co.jp/hgc/g00siy3o.nrqgib6d.g00siy3o.nrqgj046/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsk-ii%2Fgccr%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
+    "daysOn": 12,
+    "bestRank": 9,
+    "avgRank": 18.7
+   },
+   {
+    "rank": 24,
+    "itemCode": "aurelie-tokyo:10000061",
+    "itemName": "モイスチャーセラムクレンジング【MEGUMI開発】Aurelie (オレリー) クレンジング オイル メイク落とし 化粧落とし リムーバー しっとり 毛穴 洗顔 スキンケア まつエク 毛穴ケア マツエク 毛穴汚れ 植物性幹細胞",
+    "price": 3960,
+    "rating": 4.22,
+    "reviews": 366,
+    "shopName": "Aurelie楽天市場店",
+    "shopCode": "aurelie-tokyo",
+    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/aurelie-tokyo/cabinet/11397195/default/alcl02_v2.jpg?_ex=300x300",
+    "url": "https://hb.afl.rakuten.co.jp/hgc/g00uloqo.nrqgi7fd.g00uloqo.nrqgj04d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Faurelie-tokyo%2Falcl02%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
+    "daysOn": 12,
+    "bestRank": 12,
+    "avgRank": 20.4
    },
    {
     "rank": 25,
@@ -384,21 +384,36 @@
    },
    {
     "rank": 26,
-    "itemCode": "attenir:10000250",
-    "itemName": "スキンクリア クレンズ オイル 175mL (4種) 【アテニア 公式】[ クレンジング クレンジングオイル 毛穴 W洗顔不要 オイルクレンジング メイク落とし 化粧落とし スキンケア 角栓 ]",
-    "price": 2200,
-    "rating": 4.75,
-    "reviews": 40544,
-    "shopName": "アテニア公式ショップ　楽天市場店",
-    "shopCode": "attenir",
-    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/attenir/cabinet/thum/166011_main_261112.jpg?_ex=300x300",
-    "url": "https://hb.afl.rakuten.co.jp/hgc/g00tna6o.nrqgiedd.g00tna6o.nrqgj296/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fattenir%2F166011%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
+    "itemCode": "arianakosume:10000637",
+    "itemName": "【国内正規品】コスメデコルテ フェイスパウダー #80 20g ルース パウダー #00 #01 #02 #03 #04 #05 #06 #07 #101 20g /16g /1.5g 限定ミニサイズ 6g / 7g ルースパウダー フェイ スパウダー COSME DECORTE KOSE リニューアル ギフト包装可能 送料無料",
+    "price": 3585,
+    "rating": 4.69,
+    "reviews": 2164,
+    "shopName": "アリアナ　ショップ",
+    "shopCode": "arianakosume",
+    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/arianakosume/cabinet/main-8/decorte-002-ra-rk.jpg?_ex=300x300",
+    "url": "https://hb.afl.rakuten.co.jp/hgc/g00t269o.nrqgie8a.g00t269o.nrqgj651/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Farianakosume%2F4953923307878-fukubukuro%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "daysOn": 12,
-    "bestRank": 16,
-    "avgRank": 25.3
+    "bestRank": 18,
+    "avgRank": 23.2
    },
    {
     "rank": 27,
+    "itemCode": "rakuten24:11310814",
+    "itemName": "【1種類を選べる】ケイト リップモンスター(3.0g)【KATE(ケイト)】[KATE ケイト リップ 口紅 落ちにくい 高発色 保湿]",
+    "price": 1540,
+    "rating": 4.67,
+    "reviews": 817,
+    "shopName": "楽天24",
+    "shopCode": "rakuten24",
+    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/829/405829.jpg?_ex=300x300",
+    "url": "https://hb.afl.rakuten.co.jp/hgc/g00r136o.nrqgi941.g00r136o.nrqgjce3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F405829%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
+    "daysOn": 11,
+    "bestRank": 2,
+    "avgRank": 8.8
+   },
+   {
+    "rank": 28,
     "itemCode": "biohealboh:10000183",
     "itemName": "【BIOHEAL BOH公式】楽天限定販売！3DリフティングL-PDRNクリーム50ml プレミアム シワ フェイスクリーム ナイトクリーム トータルケア 集中ケア スキンケア 保湿 オリーブヤング 韓国コスメ【楽天海外通販】",
     "price": 5600,
@@ -413,50 +428,34 @@
     "avgRank": 12.5
    },
    {
-    "rank": 28,
-    "itemCode": "kobe-beauty-labo:10002820",
-    "itemName": "SALONIA サロニア ペン型美顔器 】ペン型美顔器 美顔器 たるみケア ポスポス リフトアップ 持ち運び 耳 引き上げる コリ 母の日 プレゼント ギフト にもおすすめ",
-    "price": 13200,
-    "rating": 4.52,
-    "reviews": 568,
-    "shopName": "アンド ハビット",
-    "shopCode": "kobe-beauty-labo",
-    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/kobe-beauty-labo/cabinet/1st_thum/sal060.jpg?_ex=300x300",
-    "url": "https://hb.afl.rakuten.co.jp/hgc/g00r23no.nrqgia3c.g00r23no.nrqgj32e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkobe-beauty-labo%2Fsal060%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
-    "exclude": "法規或安全疑慮",
-    "daysOn": 11,
-    "bestRank": 4,
-    "avgRank": 18.0
-   },
-   {
     "rank": 29,
-    "itemCode": "sk-ii:10003757",
-    "itemName": "【公式】SK-II ジェノプティクス CC プライマー(30g/50g)｜SK-2 / SK-II（エスケーツー） 正規品 送料無料 SK2 SKII UVケア スキンケア 下地 誕生日 女性 化粧品 コスメ 妻 誕生日 化粧下地 ベース uv ケア 紫外線対策",
-    "price": 9900,
-    "rating": 4.5,
-    "reviews": 796,
-    "shopName": "SK-II 公式ショップ楽天市場店",
-    "shopCode": "sk-ii",
-    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/sk-ii/cabinet/item/thumb/gccr/2611_gccr_gift.jpg?_ex=300x300",
-    "url": "https://hb.afl.rakuten.co.jp/hgc/g00siy3o.nrqgib6d.g00siy3o.nrqgj046/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsk-ii%2Fgccr%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
+    "itemCode": "loa-official:10000000",
+    "itemName": "【楽天ベスコス受賞】【公式】LOA THE OIL ロア ザ オイル 30ml/100ml ヘアオイル ロアオイル スタイリング剤 ボディオイル アウトバス 洗い流さないトリートメント パフュームオイル 送料無料 メーカー公式 ギフト LOATHEOIL",
+    "price": 3520,
+    "rating": 4.57,
+    "reviews": 740,
+    "shopName": "LOA 公式ショップ",
+    "shopCode": "loa-official",
+    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/loa-official/cabinet/12369844/12369846/imgrc0110971593.jpg?_ex=300x300",
+    "url": "https://hb.afl.rakuten.co.jp/hgc/g00ursto.nrqgi178.g00ursto.nrqgjede/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Floa-official%2Floaoil%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "daysOn": 11,
-    "bestRank": 9,
-    "avgRank": 19.5
+    "bestRank": 17,
+    "avgRank": 21.1
    },
    {
     "rank": 30,
-    "itemCode": "rakuten24:11310814",
-    "itemName": "【1種類を選べる】ケイト リップモンスター(3.0g)【KATE(ケイト)】[KATE ケイト リップ 口紅 落ちにくい 高発色 保湿]",
-    "price": 1540,
-    "rating": 4.67,
-    "reviews": 817,
-    "shopName": "楽天24",
-    "shopCode": "rakuten24",
-    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/829/405829.jpg?_ex=300x300",
-    "url": "https://hb.afl.rakuten.co.jp/hgc/g00r136o.nrqgi941.g00r136o.nrqgjce3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F405829%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
-    "daysOn": 10,
-    "bestRank": 2,
-    "avgRank": 8.9
+    "itemCode": "attenir:10000250",
+    "itemName": "スキンクリア クレンズ オイル 175mL (4種) 【アテニア 公式】[ クレンジング クレンジングオイル 毛穴 W洗顔不要 オイルクレンジング メイク落とし 化粧落とし スキンケア 角栓 ]",
+    "price": 2200,
+    "rating": 4.75,
+    "reviews": 40544,
+    "shopName": "アテニア公式ショップ　楽天市場店",
+    "shopCode": "attenir",
+    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/attenir/cabinet/thum/166011_main_261112.jpg?_ex=300x300",
+    "url": "https://hb.afl.rakuten.co.jp/hgc/g00tna6o.nrqgiedd.g00tna6o.nrqgj296/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fattenir%2F166011%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
+    "daysOn": 11,
+    "bestRank": 16,
+    "avgRank": 25.1
    }
   ],
   "makeup": [
@@ -474,7 +473,7 @@
     "exclude": "法規或安全疑慮",
     "daysOn": 30,
     "bestRank": 2,
-    "avgRank": 5.0
+    "avgRank": 5.1
    },
    {
     "rank": 2,
@@ -490,22 +489,22 @@
     "exclude": "法規或安全疑慮",
     "daysOn": 30,
     "bestRank": 1,
-    "avgRank": 5.5
+    "avgRank": 5.7
    },
    {
     "rank": 3,
-    "itemCode": "arianakosume:10000637",
-    "itemName": "【国内正規品】コスメデコルテ フェイスパウダー #80 20g ルース パウダー #00 #01 #02 #03 #04 #05 #06 #07 #101 20g /16g /1.5g 限定ミニサイズ 6g / 7g ルースパウダー フェイ スパウダー COSME DECORTE KOSE リニューアル ギフト包装可能 送料無料",
-    "price": 3585,
-    "rating": 4.69,
-    "reviews": 2165,
-    "shopName": "アリアナ　ショップ",
-    "shopCode": "arianakosume",
-    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/arianakosume/cabinet/main-8/decorte-002-ra-rk.jpg?_ex=300x300",
-    "url": "https://hb.afl.rakuten.co.jp/hgc/g00t269o.nrqgie8a.g00t269o.nrqgj651/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Farianakosume%2F4953923307878-fukubukuro%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
+    "itemCode": "supernice-store:10000012",
+    "itemName": "★期間限定40％OFFクーポン配布★【SPICARE正規品】SPICARE V3 ファンデーション スピケア 崩れない カバー力 肌に優しい 美肌 保湿 保湿成分配合 ツヤ ハリ感 本体 レフィル パフ付き 15g",
+    "price": 7700,
+    "rating": 4.44,
+    "reviews": 175,
+    "shopName": "SUPER NICE！Store",
+    "shopCode": "supernice-store",
+    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/supernice-store/cabinet/11108856/13233098/thu_40.jpg?_ex=300x300",
+    "url": "https://hb.afl.rakuten.co.jp/hgc/g00uno6o.nrqgi5e3.g00uno6o.nrqgj5ff/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsupernice-store%2Fspicare-v3%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "daysOn": 30,
-    "bestRank": 4,
-    "avgRank": 8.7
+    "bestRank": 1,
+    "avgRank": 6.0
    },
    {
     "rank": 4,
@@ -520,22 +519,22 @@
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00siy3o.nrqgib6d.g00siy3o.nrqgj046/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsk-ii%2Fgccr%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "daysOn": 30,
     "bestRank": 2,
-    "avgRank": 9.1
+    "avgRank": 8.4
    },
    {
     "rank": 5,
-    "itemCode": "supernice-store:10000012",
-    "itemName": "★期間限定40％OFFクーポン配布★【SPICARE正規品】SPICARE V3 ファンデーション スピケア 崩れない カバー力 肌に優しい 美肌 保湿 保湿成分配合 ツヤ ハリ感 本体 レフィル パフ付き 15g",
-    "price": 7700,
-    "rating": 4.44,
-    "reviews": 175,
-    "shopName": "SUPER NICE！Store",
-    "shopCode": "supernice-store",
-    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/supernice-store/cabinet/11108856/13233098/thu_40.jpg?_ex=300x300",
-    "url": "https://hb.afl.rakuten.co.jp/hgc/g00uno6o.nrqgi5e3.g00uno6o.nrqgj5ff/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsupernice-store%2Fspicare-v3%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
-    "daysOn": 29,
-    "bestRank": 1,
-    "avgRank": 6.0
+    "itemCode": "arianakosume:10000637",
+    "itemName": "【国内正規品】コスメデコルテ フェイスパウダー #80 20g ルース パウダー #00 #01 #02 #03 #04 #05 #06 #07 #101 20g /16g /1.5g 限定ミニサイズ 6g / 7g ルースパウダー フェイ スパウダー COSME DECORTE KOSE リニューアル ギフト包装可能 送料無料",
+    "price": 3585,
+    "rating": 4.69,
+    "reviews": 2165,
+    "shopName": "アリアナ　ショップ",
+    "shopCode": "arianakosume",
+    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/arianakosume/cabinet/main-8/decorte-002-ra-rk.jpg?_ex=300x300",
+    "url": "https://hb.afl.rakuten.co.jp/hgc/g00t269o.nrqgie8a.g00t269o.nrqgj651/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Farianakosume%2F4953923307878-fukubukuro%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
+    "daysOn": 30,
+    "bestRank": 4,
+    "avgRank": 8.7
    },
    {
     "rank": 6,
@@ -550,7 +549,7 @@
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00umpto.nrqgib13.g00umpto.nrqgjeb6/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbrandshiseido%2Fsmu0021%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "daysOn": 27,
     "bestRank": 5,
-    "avgRank": 12.6
+    "avgRank": 12.8
    },
    {
     "rank": 7,
@@ -566,7 +565,7 @@
     "exclude": "法規或安全疑慮",
     "daysOn": 27,
     "bestRank": 8,
-    "avgRank": 17.7
+    "avgRank": 18.2
    },
    {
     "rank": 8,
@@ -581,7 +580,7 @@
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00umpto.nrqgib13.g00umpto.nrqgjeb6/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbrandshiseido%2Fsmu0053%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "daysOn": 26,
     "bestRank": 6,
-    "avgRank": 18.0
+    "avgRank": 17.5
    },
    {
     "rank": 9,
@@ -596,7 +595,7 @@
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00qchbo.nrqgi680.g00qchbo.nrqgjdee/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Forigotou%2Fhack-tick2%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "daysOn": 25,
     "bestRank": 5,
-    "avgRank": 13.8
+    "avgRank": 14.2
    },
    {
     "rank": 10,
@@ -611,7 +610,7 @@
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00t0fko.nrqgid08.g00t0fko.nrqgjac9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmaccosmetics%2F88565-1%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "daysOn": 25,
     "bestRank": 3,
-    "avgRank": 15.2
+    "avgRank": 15.3
    },
    {
     "rank": 11,
@@ -627,7 +626,7 @@
     "exclude": "法規或安全疑慮",
     "daysOn": 24,
     "bestRank": 6,
-    "avgRank": 17.0
+    "avgRank": 17.1
    },
    {
     "rank": 12,
@@ -642,22 +641,22 @@
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00ug4zo.nrqgi765.g00ug4zo.nrqgj0ed/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbjc-onlinestore%2Fspicare-v3-03%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "daysOn": 24,
     "bestRank": 8,
-    "avgRank": 18.4
+    "avgRank": 18.9
    },
    {
     "rank": 13,
-    "itemCode": "rakuten24:11095955",
-    "itemName": "マキアージュ ドラマティックスキンセンサーベース NEO(25ml)【マキアージュ(MAQUillAGE)】[化粧下地 SPF50 PA+++ くずれ防止 毛穴補正 乾燥]",
-    "price": 2970,
-    "rating": 4.57,
-    "reviews": 1098,
+    "itemCode": "rakuten24:11310814",
+    "itemName": "【1種類を選べる】ケイト リップモンスター(3.0g)【KATE(ケイト)】[KATE ケイト リップ 口紅 落ちにくい 高発色 保湿]",
+    "price": 1540,
+    "rating": 4.67,
+    "reviews": 817,
     "shopName": "楽天24",
     "shopCode": "rakuten24",
-    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/749/404749.jpg?_ex=300x300",
-    "url": "https://hb.afl.rakuten.co.jp/hgc/g00r136o.nrqgi941.g00r136o.nrqgjce3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F404749%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
+    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/829/405829.jpg?_ex=300x300",
+    "url": "https://hb.afl.rakuten.co.jp/hgc/g00r136o.nrqgi941.g00r136o.nrqgjce3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F405829%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "daysOn": 21,
-    "bestRank": 4,
-    "avgRank": 14.2
+    "bestRank": 1,
+    "avgRank": 8.4
    },
    {
     "rank": 14,
@@ -673,41 +672,25 @@
     "exclude": "法規或安全疑慮",
     "daysOn": 21,
     "bestRank": 7,
-    "avgRank": 19.7
+    "avgRank": 20.2
    },
    {
     "rank": 15,
-    "itemCode": "granbeautyon-line:10000024",
-    "itemName": "＼2,500円OFF／正規品【1位獲得】ラッシュアディクト アイラッシュコンディショニングセラム アドバンス 5ml まつ毛美容液 Lashaddict リーフレット シリアルナンバー QRコード付き",
-    "price": 11000,
-    "rating": 4.53,
-    "reviews": 5102,
-    "shopName": "GRAN BEAUTY WORLD楽天市場店",
-    "shopCode": "granbeautyon-line",
-    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/granbeautyon-line/cabinet/imgrc0182173753.jpg?_ex=300x300",
-    "url": "https://hb.afl.rakuten.co.jp/hgc/g00tg13o.nrqgief2.g00tg13o.nrqgj46f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgranbeautyon-line%2F0012250%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
-    "exclude": "法規或安全疑慮",
-    "daysOn": 21,
-    "bestRank": 9,
-    "avgRank": 22.7
+    "itemCode": "rakuten24:11095955",
+    "itemName": "マキアージュ ドラマティックスキンセンサーベース NEO(25ml)【マキアージュ(MAQUillAGE)】[化粧下地 SPF50 PA+++ くずれ防止 毛穴補正 乾燥]",
+    "price": 2970,
+    "rating": 4.57,
+    "reviews": 1098,
+    "shopName": "楽天24",
+    "shopCode": "rakuten24",
+    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/749/404749.jpg?_ex=300x300",
+    "url": "https://hb.afl.rakuten.co.jp/hgc/g00r136o.nrqgi941.g00r136o.nrqgjce3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F404749%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
+    "daysOn": 20,
+    "bestRank": 4,
+    "avgRank": 13.6
    },
    {
     "rank": 16,
-    "itemCode": "rakuten24:11310814",
-    "itemName": "【1種類を選べる】ケイト リップモンスター(3.0g)【KATE(ケイト)】[KATE ケイト リップ 口紅 落ちにくい 高発色 保湿]",
-    "price": 1540,
-    "rating": 4.67,
-    "reviews": 817,
-    "shopName": "楽天24",
-    "shopCode": "rakuten24",
-    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/829/405829.jpg?_ex=300x300",
-    "url": "https://hb.afl.rakuten.co.jp/hgc/g00r136o.nrqgi941.g00r136o.nrqgjce3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F405829%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
-    "daysOn": 20,
-    "bestRank": 1,
-    "avgRank": 8.8
-   },
-   {
-    "rank": 17,
     "itemCode": "arianakosume:10001906",
     "itemName": "【2倍ポイント・LOT番号あり正規品】V3ファンデーション 本体 リフィル 詰め替え 15g エキサイティング シャイニング ブリリアント インテリジェント スピケア クッションファンデーション セットアップパウダー キキ＆ララ 下地不要 韓国コスメ",
     "price": 3980,
@@ -719,7 +702,23 @@
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00t269o.nrqgie8a.g00t269o.nrqgj651/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Farianakosume%2Fv3-foundation%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "daysOn": 20,
     "bestRank": 5,
-    "avgRank": 14.1
+    "avgRank": 13.8
+   },
+   {
+    "rank": 17,
+    "itemCode": "granbeautyon-line:10000024",
+    "itemName": "＼2,500円OFF／正規品【1位獲得】ラッシュアディクト アイラッシュコンディショニングセラム アドバンス 5ml まつ毛美容液 Lashaddict リーフレット シリアルナンバー QRコード付き",
+    "price": 11000,
+    "rating": 4.53,
+    "reviews": 5102,
+    "shopName": "GRAN BEAUTY WORLD楽天市場店",
+    "shopCode": "granbeautyon-line",
+    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/granbeautyon-line/cabinet/imgrc0182173753.jpg?_ex=300x300",
+    "url": "https://hb.afl.rakuten.co.jp/hgc/g00tg13o.nrqgief2.g00tg13o.nrqgj46f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgranbeautyon-line%2F0012250%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
+    "exclude": "法規或安全疑慮",
+    "daysOn": 20,
+    "bestRank": 9,
+    "avgRank": 23.0
    },
    {
     "rank": 18,
@@ -738,21 +737,6 @@
    },
    {
     "rank": 19,
-    "itemCode": "yayoi-cosme:10007685",
-    "itemName": "＼超トクな4時間開幕!10%OFF+全品Pアップ／【全8色】【資生堂認定ショップ】マキアージュ ドラマティックパウダリー EX (レフィル) 9.3g SPF25 PA+++ [MAQUillAGE ファンデーション パウダーファンデーション]",
-    "price": 2450,
-    "rating": 4.75,
-    "reviews": 4932,
-    "shopName": "コスメティック　やよい",
-    "shopCode": "yayoi-cosme",
-    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/yayoi-cosme/cabinet/08015879/12457389/imgrc0123335901.jpg?_ex=300x300",
-    "url": "https://hb.afl.rakuten.co.jp/hgc/g00t3lio.nrqgic0e.g00t3lio.nrqgj8fd/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyayoi-cosme%2F10369%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
-    "daysOn": 18,
-    "bestRank": 8,
-    "avgRank": 17.1
-   },
-   {
-    "rank": 20,
     "itemCode": "lunasol:10000795",
     "itemName": "【ルナソル公式】ルナソル アイカラーレーションN (1個) | LUNASOL | アイシャドウ メイクアップ 人気 プレゼント 贈り物 ギフト 女性 誕生日 お祝い デパコス カネボウ 定番",
     "price": 7700,
@@ -767,38 +751,37 @@
     "avgRank": 17.5
    },
    {
+    "rank": 20,
+    "itemCode": "yayoi-cosme:10007685",
+    "itemName": "＼超トクな4時間開幕!10%OFF+全品Pアップ／【全8色】【資生堂認定ショップ】マキアージュ ドラマティックパウダリー EX (レフィル) 9.3g SPF25 PA+++ [MAQUillAGE ファンデーション パウダーファンデーション]",
+    "price": 2450,
+    "rating": 4.75,
+    "reviews": 4932,
+    "shopName": "コスメティック　やよい",
+    "shopCode": "yayoi-cosme",
+    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/yayoi-cosme/cabinet/08015879/12457389/imgrc0123335901.jpg?_ex=300x300",
+    "url": "https://hb.afl.rakuten.co.jp/hgc/g00t3lio.nrqgic0e.g00t3lio.nrqgj8fd/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyayoi-cosme%2F10369%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
+    "daysOn": 18,
+    "bestRank": 8,
+    "avgRank": 18.2
+   },
+   {
     "rank": 21,
-    "itemCode": "byurjapan:10000005",
-    "itemName": "＼10%OFFクーポン発行中／＼全方位リニューアル／ セラムフィット フルカバー グロークッション V2クッションファンデ ファンデーション ファンデ カバー力 崩れない 発光 ツヤ肌 毛穴 美白 皮脂 紫外線 崩れにくい 保湿 密着 ツヤ ハイカバー 角質ケア 毛穴ケア 崩れ防止",
-    "price": 3080,
-    "rating": 4.42,
-    "reviews": 3988,
-    "shopName": "ByUR 公式 楽天市場店",
-    "shopCode": "byurjapan",
-    "image": "https://thumbnail.image.rakuten.co.jp/@0_gold/byurjapan/event/2612sspre/a100120-1.jpg?_ex=300x300",
-    "url": "https://hb.afl.rakuten.co.jp/hgc/g00ub5ho.nrqgi9e1.g00ub5ho.nrqgjdc8/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbyurjapan%2Fa100120-1%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
+    "itemCode": "rakuten24:11285303",
+    "itemName": "マキアージュ ドラマティックパウダリー EX レフィル(9.3g)【マキアージュ(MAQUillAGE)】[ファンデーション パウダリー 毛穴カバー]",
+    "price": 3300,
+    "rating": 4.71,
+    "reviews": 479,
+    "shopName": "楽天24",
+    "shopCode": "rakuten24",
+    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/528/405528.jpg?_ex=300x300",
+    "url": "https://hb.afl.rakuten.co.jp/hgc/g00r136o.nrqgi941.g00r136o.nrqgjce3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F405528%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "daysOn": 17,
-    "bestRank": 5,
-    "avgRank": 14.1
+    "bestRank": 6,
+    "avgRank": 22.8
    },
    {
     "rank": 22,
-    "itemCode": "brain-service:10000144",
-    "itemName": "【正規品/安心 追跡可能メール便】フェニックス アイ カールアップ コーティング 8ml/ ザ ブラック 8ml 【2種から選べる】 まつ毛美容液 まつげ オデット アイラッシュ アイコーティング まつ毛 正規品 サロン専売 カールキープ マスカラ",
-    "price": 2880,
-    "rating": 4.62,
-    "reviews": 1520,
-    "shopName": "くらし安心　楽天市場店",
-    "shopCode": "brain-service",
-    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/brain-service/cabinet/product/brain01/imgrc0102780445.jpg?_ex=300x300",
-    "url": "https://hb.afl.rakuten.co.jp/hgc/g00ugq8o.nrqgie7c.g00ugq8o.nrqgj177/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbrain-service%2Fbrain01%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
-    "exclude": "法規或安全疑慮",
-    "daysOn": 17,
-    "bestRank": 10,
-    "avgRank": 21.3
-   },
-   {
-    "rank": 23,
     "itemCode": "supernice-store:10000011",
     "itemName": "★期間限定クーポンで5,500円★【正規品取扱店】【Lashaddict】 まつ毛美容液 ラッシュアディクト アイラッシュ コンディショニング セラム アドバンス アイラッシュセラム まつげ美容液 まつエク まつパ まつ毛 美容成分 ハリ コシ ボリューム ペプチド 5ml",
     "price": 6000,
@@ -812,6 +795,21 @@
     "daysOn": 16,
     "bestRank": 2,
     "avgRank": 12.3
+   },
+   {
+    "rank": 23,
+    "itemCode": "byurjapan:10000005",
+    "itemName": "＼10%OFFクーポン発行中／＼全方位リニューアル／ セラムフィット フルカバー グロークッション V2クッションファンデ ファンデーション ファンデ カバー力 崩れない 発光 ツヤ肌 毛穴 美白 皮脂 紫外線 崩れにくい 保湿 密着 ツヤ ハイカバー 角質ケア 毛穴ケア 崩れ防止",
+    "price": 3080,
+    "rating": 4.42,
+    "reviews": 3988,
+    "shopName": "ByUR 公式 楽天市場店",
+    "shopCode": "byurjapan",
+    "image": "https://thumbnail.image.rakuten.co.jp/@0_gold/byurjapan/event/2612sspre/a100120-1.jpg?_ex=300x300",
+    "url": "https://hb.afl.rakuten.co.jp/hgc/g00ub5ho.nrqgi9e1.g00ub5ho.nrqgjdc8/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbyurjapan%2Fa100120-1%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
+    "daysOn": 16,
+    "bestRank": 5,
+    "avgRank": 13.1
    },
    {
     "rank": 24,
@@ -830,18 +828,19 @@
    },
    {
     "rank": 25,
-    "itemCode": "rakuten24:11285303",
-    "itemName": "マキアージュ ドラマティックパウダリー EX レフィル(9.3g)【マキアージュ(MAQUillAGE)】[ファンデーション パウダリー 毛穴カバー]",
-    "price": 3300,
-    "rating": 4.71,
-    "reviews": 479,
-    "shopName": "楽天24",
-    "shopCode": "rakuten24",
-    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/528/405528.jpg?_ex=300x300",
-    "url": "https://hb.afl.rakuten.co.jp/hgc/g00r136o.nrqgi941.g00r136o.nrqgjce3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F405528%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
+    "itemCode": "brain-service:10000144",
+    "itemName": "【正規品/安心 追跡可能メール便】フェニックス アイ カールアップ コーティング 8ml/ ザ ブラック 8ml 【2種から選べる】 まつ毛美容液 まつげ オデット アイラッシュ アイコーティング まつ毛 正規品 サロン専売 カールキープ マスカラ",
+    "price": 2880,
+    "rating": 4.62,
+    "reviews": 1520,
+    "shopName": "くらし安心　楽天市場店",
+    "shopCode": "brain-service",
+    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/brain-service/cabinet/product/brain01/imgrc0102780445.jpg?_ex=300x300",
+    "url": "https://hb.afl.rakuten.co.jp/hgc/g00ugq8o.nrqgie7c.g00ugq8o.nrqgj177/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbrain-service%2Fbrain01%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
+    "exclude": "法規或安全疑慮",
     "daysOn": 16,
-    "bestRank": 6,
-    "avgRank": 22.6
+    "bestRank": 10,
+    "avgRank": 21.8
    },
    {
     "rank": 26,
@@ -856,7 +855,7 @@
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00u5p1o.nrqgi23f.g00u5p1o.nrqgj180/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fegawakikaku%2F493505903%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "daysOn": 15,
     "bestRank": 16,
-    "avgRank": 25.1
+    "avgRank": 25.6
    },
    {
     "rank": 27,
@@ -890,6 +889,21 @@
    },
    {
     "rank": 29,
+    "itemCode": "brandshiseido:10000172",
+    "itemName": "【SHISEIDO 公式】エッセンス スキンスムース ファンデーション ☆ | SHISEIDO 資生堂 シセイドウ | ファンデーション ファンデ 美容液ファンデ ノイズレス スムース肌 皮脂吸着成分 カバー力",
+    "price": 7590,
+    "rating": 4.59,
+    "reviews": 95,
+    "shopName": "SHISEIDO 公式ショップ",
+    "shopCode": "brandshiseido",
+    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/brandshiseido/cabinet/prd/smu0056/smu0056_2607.jpg?_ex=300x300",
+    "url": "https://hb.afl.rakuten.co.jp/hgc/g00umpto.nrqgib13.g00umpto.nrqgjeb6/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbrandshiseido%2Fsmu0056%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
+    "daysOn": 13,
+    "bestRank": 12,
+    "avgRank": 21.6
+   },
+   {
+    "rank": 30,
     "itemCode": "kobe-beauty-labo:10002511",
     "itemName": "【 WrinkFade 薬用 リンクル ファンデーション ハイカバー】楽天週間1位獲得!送料無料 ゆうパケット対象商品 リンクフェード wrfc 美白 保湿 しわ シミ 毛穴 プレゼント ギフト ナイアシンアミド",
     "price": 5980,
@@ -902,21 +916,6 @@
     "daysOn": 12,
     "bestRank": 1,
     "avgRank": 13.7
-   },
-   {
-    "rank": 30,
-    "itemCode": "esteelauder:10001265",
-    "itemName": "【ポイント10倍｜12/4 20:00-12/11 1:59】ダブル ウェア ステイ イン プレイス メークアップ N ＜SPF10/PA++＞ ESTEE LAUDER | ファンデーション リキッド 崩れない カバー力 毛穴レス リキッドファンデーション 美容 ギフト 2026 化粧品",
-    "price": 7590,
-    "rating": 4.71,
-    "reviews": 980,
-    "shopName": "エスティ ローダー 公式ショップ",
-    "shopCode": "esteelauder",
-    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/esteelauder/cabinet/thumb/261204_ss/dw_003.jpg?_ex=300x300",
-    "url": "https://hb.afl.rakuten.co.jp/hgc/g00sw7io.nrqgic0a.g00sw7io.nrqgj786/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Festeelauder%2Fdw_003%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
-    "daysOn": 12,
-    "bestRank": 6,
-    "avgRank": 17.7
    }
   ],
   "skincare": [
@@ -933,7 +932,7 @@
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00tna6o.nrqgiedd.g00tna6o.nrqgj296/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fattenir%2F166013%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "daysOn": 30,
     "bestRank": 1,
-    "avgRank": 3.0
+    "avgRank": 3.1
    },
    {
     "rank": 2,
@@ -948,7 +947,7 @@
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00tl4no.nrqgi194.g00tl4no.nrqgj7ef/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshuuemura%2Fshu30001jp%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "daysOn": 30,
     "bestRank": 1,
-    "avgRank": 5.7
+    "avgRank": 6.2
    },
    {
     "rank": 3,
@@ -963,7 +962,7 @@
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00q4g8o.nrqgi843.g00q4g8o.nrqgj374/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftvert%2F972273%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "daysOn": 30,
     "bestRank": 1,
-    "avgRank": 8.1
+    "avgRank": 8.2
    },
    {
     "rank": 4,
@@ -978,7 +977,7 @@
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00siy3o.nrqgib6d.g00siy3o.nrqgj046/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsk-ii%2Fset-ftec-holiday2026%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "daysOn": 29,
     "bestRank": 1,
-    "avgRank": 10.6
+    "avgRank": 10.2
    },
    {
     "rank": 5,
@@ -991,9 +990,9 @@
     "shopCode": "attenir",
     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/attenir/cabinet/thum/166011_main_261112.jpg?_ex=300x300",
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00tna6o.nrqgiedd.g00tna6o.nrqgj296/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fattenir%2F166011%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
-    "daysOn": 29,
+    "daysOn": 28,
     "bestRank": 8,
-    "avgRank": 19.2
+    "avgRank": 19.4
    },
    {
     "rank": 6,
@@ -1006,9 +1005,9 @@
     "shopCode": "norganic",
     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/norganic/cabinet/luckybag_2027/basic/basic_t_p10.jpg?_ex=300x300",
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00t1jgo.nrqgi5ea.g00t1jgo.nrqgjfb0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnorganic%2Fnr-luckybag2022%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
-    "daysOn": 26,
+    "daysOn": 27,
     "bestRank": 1,
-    "avgRank": 3.7
+    "avgRank": 4.1
    },
    {
     "rank": 7,
@@ -1023,10 +1022,25 @@
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00r136o.nrqgi941.g00r136o.nrqgjce3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4909978214685%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "daysOn": 26,
     "bestRank": 3,
-    "avgRank": 15.6
+    "avgRank": 16.2
    },
    {
     "rank": 8,
+    "itemCode": "rakuten24:11386627",
+    "itemName": "エリクシール ブライトニング ローション ca つめかえ用(150ml)【エリクシール(ELIXIR)】[保湿化粧水 透明感ケア しっとり使用感]",
+    "price": 3300,
+    "rating": 4.65,
+    "reviews": 505,
+    "shopName": "楽天24",
+    "shopCode": "rakuten24",
+    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/685/406685.jpg?_ex=300x300",
+    "url": "https://hb.afl.rakuten.co.jp/hgc/g00r136o.nrqgi941.g00r136o.nrqgjce3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F406685%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
+    "daysOn": 25,
+    "bestRank": 6,
+    "avgRank": 16.6
+   },
+   {
+    "rank": 9,
     "itemCode": "takami-labo:10000519",
     "itemName": "タカミスキンピール◆送料無料│2本～購入で特典付き◆角質美容水 美容皮膚発想 スキンケア 毛穴 キメ くすみ タカミ スキンピール 角質ケア 美容液 肌荒れ ザラつき 敏感肌 TAKAMI 30mL",
     "price": 5720,
@@ -1036,12 +1050,12 @@
     "shopCode": "takami-labo",
     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/takami-labo/cabinet/campaign/2611-bf/r-s009.jpg?_ex=300x300",
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00q04mo.nrqgi68c.g00q04mo.nrqgj598/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftakami-labo%2Fr-s009%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
-    "daysOn": 25,
+    "daysOn": 24,
     "bestRank": 6,
-    "avgRank": 10.4
+    "avgRank": 10.3
    },
    {
-    "rank": 9,
+    "rank": 10,
     "itemCode": "aestura-japan:10000007",
     "itemName": "＼12/3限定★20%OFFクーポン／ [楽天総合1位] 保湿クリーム 顔 セラミド 水分 水分クリーム AESTURA 公式 アトバリア 365 クリーム ハイドロクリーム 保湿 フェイスクリーム セラミドクリーム 日焼け 紫外線 乳液 敏感肌 乾燥肌 エストラ",
     "price": 3300,
@@ -1053,37 +1067,22 @@
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00ukqio.nrqgia8c.g00ukqio.nrqgje88/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Faestura-japan%2Fatobarrier365cream%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "daysOn": 24,
     "bestRank": 1,
-    "avgRank": 13.5
-   },
-   {
-    "rank": 10,
-    "itemCode": "rakuten24:11386627",
-    "itemName": "エリクシール ブライトニング ローション ca つめかえ用(150ml)【エリクシール(ELIXIR)】[保湿化粧水 透明感ケア しっとり使用感]",
-    "price": 3300,
-    "rating": 4.65,
-    "reviews": 505,
-    "shopName": "楽天24",
-    "shopCode": "rakuten24",
-    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/685/406685.jpg?_ex=300x300",
-    "url": "https://hb.afl.rakuten.co.jp/hgc/g00r136o.nrqgi941.g00r136o.nrqgjce3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F406685%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
-    "daysOn": 24,
-    "bestRank": 6,
-    "avgRank": 16.2
+    "avgRank": 13.6
    },
    {
     "rank": 11,
-    "itemCode": "fancl-shop:10009046",
-    "itemName": "【ポイント10倍 12/4(金) 20:00〜12/11(金) 1:59まで】マイルドクレンジング オイル (増量) クレンジング クレンジングオイル ファンケル 公式 メイク落とし 濡れた手OK マツエクOK ウォータープルーフマスカラ アイメイク 毛穴黒ずみ 角栓 くすみ 敏感肌 乾燥肌]",
-    "price": 1980,
-    "rating": 4.8,
-    "reviews": 15138,
-    "shopName": "FANCL公式ショップ 楽天市場店",
-    "shopCode": "fancl-shop",
-    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/fancl-shop/cabinet/sonota/supersale/ss_20261204/3670-21_p10.jpg?_ex=300x300",
-    "url": "https://hb.afl.rakuten.co.jp/hgc/g00sms5o.nrqgi72f.g00sms5o.nrqgja07/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffancl-shop%2F3670-21%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
+    "itemCode": "sk-ii:10003858",
+    "itemName": "【公式】ピテラベストコレクション2026 ホリデーコレクション ｜SK-2 / SK-II（エスケーツー） 正規品 送料無料 SK2 SKII ピテラ 美容液 スキンケア 誕生日 女性 化粧品 コスメ 妻 誕生日",
+    "price": 14960,
+    "rating": 4.64,
+    "reviews": 28,
+    "shopName": "SK-II 公式ショップ楽天市場店",
+    "shopCode": "sk-ii",
+    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/sk-ii/cabinet/item/thumb/pbc-holiday2026/imgrc0220731925.jpg?_ex=300x300",
+    "url": "https://hb.afl.rakuten.co.jp/hgc/g00siy3o.nrqgib6d.g00siy3o.nrqgj046/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsk-ii%2Fpbc-holiday2026%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "daysOn": 23,
-    "bestRank": 6,
-    "avgRank": 14.8
+    "bestRank": 5,
+    "avgRank": 14.9
    },
    {
     "rank": 12,
@@ -1098,22 +1097,22 @@
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00uloqo.nrqgi7fd.g00uloqo.nrqgj04d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Faurelie-tokyo%2Falcl02%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "daysOn": 23,
     "bestRank": 6,
-    "avgRank": 15.6
+    "avgRank": 16.0
    },
    {
     "rank": 13,
-    "itemCode": "sk-ii:10003858",
-    "itemName": "【公式】ピテラベストコレクション2026 ホリデーコレクション ｜SK-2 / SK-II（エスケーツー） 正規品 送料無料 SK2 SKII ピテラ 美容液 スキンケア 誕生日 女性 化粧品 コスメ 妻 誕生日",
-    "price": 14960,
-    "rating": 4.64,
-    "reviews": 28,
-    "shopName": "SK-II 公式ショップ楽天市場店",
-    "shopCode": "sk-ii",
-    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/sk-ii/cabinet/item/thumb/pbc-holiday2026/imgrc0220731925.jpg?_ex=300x300",
-    "url": "https://hb.afl.rakuten.co.jp/hgc/g00siy3o.nrqgib6d.g00siy3o.nrqgj046/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsk-ii%2Fpbc-holiday2026%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
+    "itemCode": "fancl-shop:10009046",
+    "itemName": "【ポイント10倍 12/4(金) 20:00〜12/11(金) 1:59まで】マイルドクレンジング オイル (増量) クレンジング クレンジングオイル ファンケル 公式 メイク落とし 濡れた手OK マツエクOK ウォータープルーフマスカラ アイメイク 毛穴黒ずみ 角栓 くすみ 敏感肌 乾燥肌]",
+    "price": 1980,
+    "rating": 4.8,
+    "reviews": 15138,
+    "shopName": "FANCL公式ショップ 楽天市場店",
+    "shopCode": "fancl-shop",
+    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/fancl-shop/cabinet/sonota/supersale/ss_20261204/3670-21_p10.jpg?_ex=300x300",
+    "url": "https://hb.afl.rakuten.co.jp/hgc/g00sms5o.nrqgi72f.g00sms5o.nrqgja07/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffancl-shop%2F3670-21%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "daysOn": 22,
-    "bestRank": 5,
-    "avgRank": 15.1
+    "bestRank": 6,
+    "avgRank": 14.6
    },
    {
     "rank": 14,
@@ -1126,27 +1125,12 @@
     "shopCode": "norganic",
     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/norganic/cabinet/luckybag_2027/vie/vie_ht_p10.jpg?_ex=300x300",
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00t1jgo.nrqgi5ea.g00t1jgo.nrqgjfb0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnorganic%2Fnp-luckybag2024%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
-    "daysOn": 21,
+    "daysOn": 22,
     "bestRank": 2,
-    "avgRank": 14.7
+    "avgRank": 15.0
    },
    {
     "rank": 15,
-    "itemCode": "rakuten24:11421132",
-    "itemName": "エリクシール シュペリエル トータルV ファーミングクリーム ca(50g)【エリクシール(ELIXIR)】",
-    "price": 11220,
-    "rating": 4.43,
-    "reviews": 14,
-    "shopName": "楽天24",
-    "shopCode": "rakuten24",
-    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/833/4909978251833.jpg?_ex=300x300",
-    "url": "https://hb.afl.rakuten.co.jp/hgc/g00r136o.nrqgi941.g00r136o.nrqgjce3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4909978251833%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
-    "daysOn": 19,
-    "bestRank": 9,
-    "avgRank": 14.8
-   },
-   {
-    "rank": 16,
     "itemCode": "sk-ii:10003015",
     "itemName": "【公式】ピテラ パワー デュオ/ ピテラ ベスト コレクション トライアルキット/ ピテラ ユース エッセンシャル セット(リニュー エディション) / ピテラインフィニットオーラキット | SK-2 / SK-II（エスケーツー） 正規品 送料無料",
     "price": 12650,
@@ -1158,25 +1142,25 @@
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00siy3o.nrqgib6d.g00siy3o.nrqgj046/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsk-ii%2Fftk%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "daysOn": 19,
     "bestRank": 11,
-    "avgRank": 20.5
+    "avgRank": 20.3
+   },
+   {
+    "rank": 16,
+    "itemCode": "rakuten24:11421132",
+    "itemName": "エリクシール シュペリエル トータルV ファーミングクリーム ca(50g)【エリクシール(ELIXIR)】",
+    "price": 11220,
+    "rating": 4.43,
+    "reviews": 14,
+    "shopName": "楽天24",
+    "shopCode": "rakuten24",
+    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/833/4909978251833.jpg?_ex=300x300",
+    "url": "https://hb.afl.rakuten.co.jp/hgc/g00r136o.nrqgi941.g00r136o.nrqgjce3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4909978251833%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
+    "daysOn": 18,
+    "bestRank": 9,
+    "avgRank": 14.0
    },
    {
     "rank": 17,
-    "itemCode": "yunth:10000000",
-    "itemName": "★12/3 10時～再販開始★【Yunth 公式】生ビタミンC 美白美容液 1ml×28包 医薬部外品 | ユンス ゆんす 導入美容液 ブースター 先行美容液 スキンケア 生美容液 ビタミンC 毛穴ケア シミ対策 美白ケア くすみケア 保湿 敏感肌 無香料 アルコールフリー",
-    "price": 3960,
-    "rating": 4.69,
-    "reviews": 45550,
-    "shopName": "【公式】Yunth Store 楽天市場店",
-    "shopCode": "yunth",
-    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/yunth/cabinet/renamethum/p00/10000000.jpg?_ex=300x300",
-    "url": "https://hb.afl.rakuten.co.jp/hgc/g00u7rbo.nrqgiee5.g00u7rbo.nrqgjff9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyunth%2F10000000%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
-    "daysOn": 17,
-    "bestRank": 5,
-    "avgRank": 12.2
-   },
-   {
-    "rank": 18,
     "itemCode": "rakuten24:11429540",
     "itemName": "リフトモイスト ローション マスク級高保湿 ca(170ml)【エリクシール(ELIXIR)】",
     "price": 3630,
@@ -1191,7 +1175,7 @@
     "avgRank": 21.7
    },
    {
-    "rank": 19,
+    "rank": 18,
     "itemCode": "rakuten24:11354093",
     "itemName": "レチノパワー リンクルクリーム ba L つけかえ用レフィル(22g)【エリクシール(ELIXIR)】[レチノール クリーム しわ対策 しっとり 目もと]",
     "price": 8470,
@@ -1206,7 +1190,37 @@
     "avgRank": 21.7
    },
    {
+    "rank": 19,
+    "itemCode": "yunth:10000000",
+    "itemName": "★12/3 10時～再販開始★【Yunth 公式】生ビタミンC 美白美容液 1ml×28包 医薬部外品 | ユンス ゆんす 導入美容液 ブースター 先行美容液 スキンケア 生美容液 ビタミンC 毛穴ケア シミ対策 美白ケア くすみケア 保湿 敏感肌 無香料 アルコールフリー",
+    "price": 3960,
+    "rating": 4.69,
+    "reviews": 45550,
+    "shopName": "【公式】Yunth Store 楽天市場店",
+    "shopCode": "yunth",
+    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/yunth/cabinet/renamethum/p00/10000000.jpg?_ex=300x300",
+    "url": "https://hb.afl.rakuten.co.jp/hgc/g00u7rbo.nrqgiee5.g00u7rbo.nrqgjff9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyunth%2F10000000%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
+    "daysOn": 16,
+    "bestRank": 5,
+    "avgRank": 12.5
+   },
+   {
     "rank": 20,
+    "itemCode": "doctork-official:10000013",
+    "itemName": "【ポイント10倍｜12/1(火)限定】【楽天ベスコス2026】＼連続1位／ 【ドクターケイ 公式】角質ケア泡洗顔 ABC-Gピールウォッシュ 200mL つめかえ用 190mL ビタミンC 誘導体 レチノール 詰め替え 洗顔 保湿 敏感肌 洗顔フォーム ピーリング スキンケア 女性 ドクターk Dr.K",
+    "price": 3960,
+    "rating": 4.63,
+    "reviews": 2123,
+    "shopName": "ドクターケイ公式 楽天市場店",
+    "shopCode": "doctork-official",
+    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/doctork-official/cabinet/products/apw/apw_00b-r-4.jpg?_ex=300x300",
+    "url": "https://hb.afl.rakuten.co.jp/hgc/g00uk3po.nrqgib9d.g00uk3po.nrqgj2ce/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdoctork-official%2Fdrk-0104%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
+    "daysOn": 15,
+    "bestRank": 18,
+    "avgRank": 21.4
+   },
+   {
+    "rank": 21,
     "itemCode": "tvert:10000307",
     "itemName": "【ポイント5倍★12/1限定】【送料無料】化粧水 グリシルグリシン 6% アゼライン酸誘導体 プレ化粧水 毛穴 テカリ 皮脂 エイジングケア 楽天ベストコスメ2024 2冠受賞 選べる 2タイプ トゥベール トゥヴェール バランシングGAローション",
     "price": 2100,
@@ -1221,7 +1235,7 @@
     "avgRank": 21.9
    },
    {
-    "rank": 21,
+    "rank": 22,
     "itemCode": "sk-ii:10003011",
     "itemName": "【公式】SK-II フェイシャルトリートメントエッセンス75mL、160mL、230mL | SK-2 / SK-II（エスケーツー）正規品 送料無料 潤い 保湿 | ピテラ エッセンス 20代 30代 40代 50代 スキンケア 化粧品 コスメ 女性 彼女 デパコス 高級 化粧水",
     "price": 12650,
@@ -1233,25 +1247,26 @@
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00siy3o.nrqgib6d.g00siy3o.nrqgj046/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsk-ii%2Ffte_230-sgl%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "daysOn": 14,
     "bestRank": 7,
-    "avgRank": 14.9
-   },
-   {
-    "rank": 22,
-    "itemCode": "doctork-official:10000013",
-    "itemName": "【ポイント10倍｜12/1(火)限定】【楽天ベスコス2026】＼連続1位／ 【ドクターケイ 公式】角質ケア泡洗顔 ABC-Gピールウォッシュ 200mL つめかえ用 190mL ビタミンC 誘導体 レチノール 詰め替え 洗顔 保湿 敏感肌 洗顔フォーム ピーリング スキンケア 女性 ドクターk Dr.K",
-    "price": 3960,
-    "rating": 4.63,
-    "reviews": 2123,
-    "shopName": "ドクターケイ公式 楽天市場店",
-    "shopCode": "doctork-official",
-    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/doctork-official/cabinet/products/apw/apw_00b-r-4.jpg?_ex=300x300",
-    "url": "https://hb.afl.rakuten.co.jp/hgc/g00uk3po.nrqgib9d.g00uk3po.nrqgj2ce/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdoctork-official%2Fdrk-0104%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
-    "daysOn": 14,
-    "bestRank": 18,
-    "avgRank": 21.6
+    "avgRank": 13.7
    },
    {
     "rank": 23,
+    "itemCode": "kiso:10000153",
+    "itemName": "＼新成分3種／KISO CARE 高濃度美容原液配合フェイスマスク 個包装 シートマスク フェイスパック PDRN パンテノール マデカ ハイドロキノン ヒト幹細胞 ビタミンC レチノール ガラクトミセス アゼライン酸 ナイアシンアミド ティーツリー シカ 送料無料 福袋",
+    "price": 2770,
+    "rating": 4.69,
+    "reviews": 6286,
+    "shopName": "KISO CARE 公式ショップ",
+    "shopCode": "kiso",
+    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/kiso/cabinet/raku/m2030/00_m2030_pp3.jpg?_ex=300x300",
+    "url": "https://hb.afl.rakuten.co.jp/hgc/g00slmqo.nrqgic6b.g00slmqo.nrqgjd1d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkiso%2Fkiso-m10set%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
+    "exclude": "法規或安全疑慮",
+    "daysOn": 14,
+    "bestRank": 12,
+    "avgRank": 18.5
+   },
+   {
+    "rank": 24,
     "itemCode": "biohealboh:10000183",
     "itemName": "【BIOHEAL BOH公式】楽天限定販売！3DリフティングL-PDRNクリーム50ml プレミアム シワ フェイスクリーム ナイトクリーム トータルケア 集中ケア スキンケア 保湿 オリーブヤング 韓国コスメ【楽天海外通販】",
     "price": 5600,
@@ -1266,38 +1281,7 @@
     "avgRank": 11.0
    },
    {
-    "rank": 24,
-    "itemCode": "kiso:10000153",
-    "itemName": "＼新成分3種／KISO CARE 高濃度美容原液配合フェイスマスク 個包装 シートマスク フェイスパック PDRN パンテノール マデカ ハイドロキノン ヒト幹細胞 ビタミンC レチノール ガラクトミセス アゼライン酸 ナイアシンアミド ティーツリー シカ 送料無料 福袋",
-    "price": 2770,
-    "rating": 4.69,
-    "reviews": 6286,
-    "shopName": "KISO CARE 公式ショップ",
-    "shopCode": "kiso",
-    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/kiso/cabinet/raku/m2030/00_m2030_pp3.jpg?_ex=300x300",
-    "url": "https://hb.afl.rakuten.co.jp/hgc/g00slmqo.nrqgic6b.g00slmqo.nrqgjd1d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkiso%2Fkiso-m10set%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
-    "exclude": "法規或安全疑慮",
-    "daysOn": 13,
-    "bestRank": 12,
-    "avgRank": 18.9
-   },
-   {
     "rank": 25,
-    "itemCode": "almado01:10000465",
-    "itemName": "【公式】 アルマード チェルラーファルコ パーフェクトクリーム 40g 医薬部外品 オールインワン メンズ 卵殻膜 高配合 シワ しみ 男性用 スキンケア 舘ひろし 仲村トオル 愛用 芸能人愛用",
-    "price": 4980,
-    "rating": 4.16,
-    "reviews": 635,
-    "shopName": "アルマード公式ショップ楽天市場店",
-    "shopCode": "almado01",
-    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/almado01/cabinet/10431793/10786840/1119_falco_bescos.jpg?_ex=300x300",
-    "url": "https://hb.afl.rakuten.co.jp/hgc/g00s961o.nrqgi9e7.g00s961o.nrqgjb42/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Falmado01%2F3259%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
-    "daysOn": 11,
-    "bestRank": 8,
-    "avgRank": 15.9
-   },
-   {
-    "rank": 26,
     "itemCode": "sk-ii:10003779",
     "itemName": "【公式】スキンパワー リニュー クリーム / スキンパワー リニュー エアリー クリーム （50g / 80g）| SK-2 / SK-II（エスケーツー） 正規品 送料無料 スキンケア 基礎化粧品 化粧品 コスメ 化粧水",
     "price": 18700,
@@ -1307,12 +1291,12 @@
     "shopCode": "sk-ii",
     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/sk-ii/cabinet/item/thumb/spc-rn/2611_spc-rn.jpg?_ex=300x300",
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00siy3o.nrqgib6d.g00siy3o.nrqgj046/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsk-ii%2Fspc-rn%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
-    "daysOn": 11,
+    "daysOn": 12,
     "bestRank": 5,
-    "avgRank": 17.8
+    "avgRank": 17.3
    },
    {
-    "rank": 27,
+    "rank": 26,
     "itemCode": "brandshiseido:10000124",
     "itemName": "【SHISEIDO 公式】アルティミューン パワライジング セラム | SHISEIDO 資生堂 シセイドウ | 美容液 うるおい 保湿 ホリデー クリスマス",
     "price": 9900,
@@ -1322,27 +1306,12 @@
     "shopCode": "brandshiseido",
     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/brandshiseido/cabinet/prd/utm0005/2612kit/utm0005_kit.jpg?_ex=300x300",
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00umpto.nrqgib13.g00umpto.nrqgjeb6/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbrandshiseido%2Futm0005%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
-    "daysOn": 10,
+    "daysOn": 11,
     "bestRank": 9,
-    "avgRank": 17.4
+    "avgRank": 17.9
    },
    {
-    "rank": 28,
-    "itemCode": "norganic:10000018",
-    "itemName": "【公式】 N organic Basic バランシング ローション ミルク VCエッセンス 単品 セット | 化粧水 乳液 美容液 スキンケア スキンケアセット 化粧品 保湿 乾燥 敏感肌 | nオーガニック エヌオーガニック",
-    "price": 4180,
-    "rating": 4.45,
-    "reviews": 874,
-    "shopName": "エヌオーガニック楽天市場店",
-    "shopCode": "norganic",
-    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/norganic/cabinet/05920040/cf/basic/nr-set-01_2606.jpg?_ex=300x300",
-    "url": "https://hb.afl.rakuten.co.jp/hgc/g00t1jgo.nrqgi5ea.g00t1jgo.nrqgjfb0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnorganic%2Fnr-set-01%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
-    "daysOn": 10,
-    "bestRank": 15,
-    "avgRank": 21.5
-   },
-   {
-    "rank": 29,
+    "rank": 27,
     "itemCode": "larocheposay:10000116",
     "itemName": "ポイント5倍★12/1 00:00-23:59 ワンダフルデー★【公式】シカプラスト リペアクリーム B5+ キット/ BIG［クリーム 保湿クリーム 乾燥 CICAシカ 乾燥肌 敏感肌 花粉 肌荒れ ラロッシュポゼ 正規品 ダーマコスメ］",
     "price": 3190,
@@ -1352,12 +1321,27 @@
     "shopCode": "larocheposay",
     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/larocheposay/cabinet/products/main/10338267/imgrc0134655393.jpg?_ex=300x300",
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00twl6o.nrqgiffb.g00twl6o.nrqgj250/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flarocheposay%2Fl00360%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
-    "daysOn": 10,
+    "daysOn": 11,
     "bestRank": 19,
-    "avgRank": 23.0
+    "avgRank": 23.4
    },
    {
-    "rank": 30,
+    "rank": 28,
+    "itemCode": "almado01:10000465",
+    "itemName": "【公式】 アルマード チェルラーファルコ パーフェクトクリーム 40g 医薬部外品 オールインワン メンズ 卵殻膜 高配合 シワ しみ 男性用 スキンケア 舘ひろし 仲村トオル 愛用 芸能人愛用",
+    "price": 4980,
+    "rating": 4.16,
+    "reviews": 635,
+    "shopName": "アルマード公式ショップ楽天市場店",
+    "shopCode": "almado01",
+    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/almado01/cabinet/10431793/10786840/1119_falco_bescos.jpg?_ex=300x300",
+    "url": "https://hb.afl.rakuten.co.jp/hgc/g00s961o.nrqgi9e7.g00s961o.nrqgjb42/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Falmado01%2F3259%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
+    "daysOn": 10,
+    "bestRank": 8,
+    "avgRank": 15.6
+   },
+   {
+    "rank": 29,
     "itemCode": "luire:10006188",
     "itemName": "【半額！11/26 11:00～12/4 09:59】シートマスク 選べる2点 フェイスパック パック 顔パック マスク シートパック フェイスマスク 大容量 美容 保湿 日本製 女 男 メンズにも ランキング 誕生日 友達 プレゼント [PLuS ／プリュ シートマスク 選べる2点セット] zz 送料無料",
     "price": 1930,
@@ -1367,9 +1351,24 @@
     "shopCode": "luire",
     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/luire/cabinet/plus04/mask2set19_off50.jpg?_ex=300x300",
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00po0zo.nrqgi78b.g00po0zo.nrqgjec0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fluire%2Fmask2%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
-    "daysOn": 9,
+    "daysOn": 10,
     "bestRank": 16,
-    "avgRank": 23.6
+    "avgRank": 24.0
+   },
+   {
+    "rank": 30,
+    "itemCode": "norganic:10000018",
+    "itemName": "【公式】 N organic Basic バランシング ローション ミルク VCエッセンス 単品 セット | 化粧水 乳液 美容液 スキンケア スキンケアセット 化粧品 保湿 乾燥 敏感肌 | nオーガニック エヌオーガニック",
+    "price": 4180,
+    "rating": 4.45,
+    "reviews": 874,
+    "shopName": "エヌオーガニック楽天市場店",
+    "shopCode": "norganic",
+    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/norganic/cabinet/05920040/cf/basic/nr-set-01_2606.jpg?_ex=300x300",
+    "url": "https://hb.afl.rakuten.co.jp/hgc/g00t1jgo.nrqgi5ea.g00t1jgo.nrqgjfb0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnorganic%2Fnr-set-01%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
+    "daysOn": 9,
+    "bestRank": 15,
+    "avgRank": 21.2
    }
   ],
   "hair": [
@@ -1401,7 +1400,7 @@
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00r20go.nrqgib73.g00r20go.nrqgje0a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmtgec-beauty%2F1201310101%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "daysOn": 30,
     "bestRank": 1,
-    "avgRank": 5.9
+    "avgRank": 6.0
    },
    {
     "rank": 3,
@@ -1447,7 +1446,7 @@
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00ursto.nrqgi178.g00ursto.nrqgjede/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Floa-official%2Floaoil%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "daysOn": 30,
     "bestRank": 2,
-    "avgRank": 9.0
+    "avgRank": 8.7
    },
    {
     "rank": 6,
@@ -1462,7 +1461,7 @@
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00ps33o.nrqgifd7.g00ps33o.nrqgj0da/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fangfa%2Fsd_pouch_sp2set%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "daysOn": 30,
     "bestRank": 7,
-    "avgRank": 15.1
+    "avgRank": 15.4
    },
    {
     "rank": 7,
@@ -1477,7 +1476,7 @@
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00u9wao.nrqgiaa0.g00u9wao.nrqgjbe8/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmycosmeticbox%2Frekera%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "daysOn": 30,
     "bestRank": 5,
-    "avgRank": 15.3
+    "avgRank": 15.4
    },
    {
     "rank": 8,
@@ -1492,7 +1491,7 @@
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00tysso.nrqgi709.g00tysso.nrqgj6ae/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fonemakem%2Fjm000000000653%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "daysOn": 28,
     "bestRank": 5,
-    "avgRank": 13.6
+    "avgRank": 13.8
    },
    {
     "rank": 9,
@@ -1507,7 +1506,7 @@
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00r20go.nrqgib73.g00r20go.nrqgje0a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmtgec-beauty%2F1186210101%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "daysOn": 27,
     "bestRank": 2,
-    "avgRank": 8.2
+    "avgRank": 8.1
    },
    {
     "rank": 10,
@@ -1527,6 +1526,21 @@
    },
    {
     "rank": 11,
+    "itemCode": "harushop:10000037",
+    "itemName": "【12/1までP15倍】【haru 公式】ハル｜ haru ハル シャンプー 選べる 3本セット 100% 天然由来 ノンシリコン kurokamiスカルプ アミノ酸 地肌 リンス不要 ダメージ補修 ヘアケア ボリューム オールインワン",
+    "price": 10302,
+    "rating": 4.61,
+    "reviews": 7218,
+    "shopName": "haruオンラインショップ",
+    "shopCode": "harushop",
+    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/harushop/cabinet/lineup/thumb/12153567/smp3set_p15.jpg?_ex=300x300",
+    "url": "https://hb.afl.rakuten.co.jp/hgc/g00rywso.nrqgia52.g00rywso.nrqgj9d7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fharushop%2Fharusshampoo003%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
+    "daysOn": 23,
+    "bestRank": 6,
+    "avgRank": 12.8
+   },
+   {
+    "rank": 12,
     "itemCode": "b-ris-shop:10000035",
     "itemName": "【楽天1位獲得】ビーリス b.ris ラリッチスカルプ 育毛剤 男性用 女性用 女性ホルモン 育毛 発毛促進 育毛剤専用容器 薄毛 抜け毛 頭皮ケア 発毛促進 育毛促進 ハリ コシ スカルプケア スカルプローション 医薬部外品 送料無料",
     "price": 6650,
@@ -1539,22 +1553,7 @@
     "exclude": "法規或安全疑慮",
     "daysOn": 23,
     "bestRank": 4,
-    "avgRank": 15.4
-   },
-   {
-    "rank": 12,
-    "itemCode": "harushop:10000037",
-    "itemName": "【12/1までP15倍】【haru 公式】ハル｜ haru ハル シャンプー 選べる 3本セット 100% 天然由来 ノンシリコン kurokamiスカルプ アミノ酸 地肌 リンス不要 ダメージ補修 ヘアケア ボリューム オールインワン",
-    "price": 10302,
-    "rating": 4.61,
-    "reviews": 7218,
-    "shopName": "haruオンラインショップ",
-    "shopCode": "harushop",
-    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/harushop/cabinet/lineup/thumb/12153567/smp3set_p15.jpg?_ex=300x300",
-    "url": "https://hb.afl.rakuten.co.jp/hgc/g00rywso.nrqgia52.g00rywso.nrqgj9d7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fharushop%2Fharusshampoo003%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
-    "daysOn": 22,
-    "bestRank": 6,
-    "avgRank": 13.0
+    "avgRank": 15.7
    },
    {
     "rank": 13,
@@ -1567,12 +1566,27 @@
     "shopCode": "mtgec-beauty",
     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/mtgec-beauty/cabinet/refa/06277055/2026_refa_winter/imgrc0146447648.jpg?_ex=300x300",
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00r20go.nrqgib73.g00r20go.nrqgje0a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmtgec-beauty%2F5385720101%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
-    "daysOn": 21,
+    "daysOn": 22,
     "bestRank": 5,
-    "avgRank": 12.5
+    "avgRank": 12.2
    },
    {
     "rank": 14,
+    "itemCode": "moroccanoil:10000064",
+    "itemName": "【ブランド公式】＜限定デザイン&トリートメントミスト25ml付き＞モロッカンオイル モロッカンオイルトリートメント 100ml ポンプ付き | 正規品 送料無料 ヘアオイル クリスマスコフレ 洗い流さないトリートメント アウトバストリートメント アルガンオイル MOROCCANOIL",
+    "price": 5500,
+    "rating": 4.71,
+    "reviews": 319,
+    "shopName": "モロッカンオイル公式ショップ",
+    "shopCode": "moroccanoil",
+    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/moroccanoil/cabinet/item-images/imgrc0155791605.jpg?_ex=300x300",
+    "url": "https://hb.afl.rakuten.co.jp/hgc/g00uixzo.nrqgi290.g00uixzo.nrqgj282/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmoroccanoil%2Fmo-ver-0044%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
+    "daysOn": 21,
+    "bestRank": 1,
+    "avgRank": 12.6
+   },
+   {
+    "rank": 15,
     "itemCode": "angfa:10000025",
     "itemName": "[医薬部外品]スカルプD 薬用スカルプシャンプー 350ml 頭皮タイプ別3種+ニオイ・かゆみ/フケにアプローチする合計5種から選べるシャンプー男性シャンプーシェア1位 シャンプー メンズ クールシャンプー 【全額返金保証】",
     "price": 4300,
@@ -1584,10 +1598,10 @@
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00ps33o.nrqgifd7.g00ps33o.nrqgj0da/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fangfa%2F648226%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "daysOn": 21,
     "bestRank": 7,
-    "avgRank": 16.4
+    "avgRank": 16.9
    },
    {
-    "rank": 15,
+    "rank": 16,
     "itemCode": "bijinlabo:10000710",
     "itemName": "【SS期間限定P10倍&限定クーポン配布中】＼白髪に3分／選べる5色【公式】ルプルプ ヘアカラートリートメント白髪染め トリートメント エッセンス ショートヘア約5回分 ノンジアミン 手袋・ヘアキャップ付 ヘアカラー 女性用 男性用 毛染め 低刺激",
     "price": 3630,
@@ -1600,40 +1614,10 @@
     "exclude": "法規或安全疑慮",
     "daysOn": 21,
     "bestRank": 10,
-    "avgRank": 19.8
-   },
-   {
-    "rank": 16,
-    "itemCode": "moroccanoil:10000064",
-    "itemName": "【ブランド公式】＜限定デザイン&トリートメントミスト25ml付き＞モロッカンオイル モロッカンオイルトリートメント 100ml ポンプ付き | 正規品 送料無料 ヘアオイル クリスマスコフレ 洗い流さないトリートメント アウトバストリートメント アルガンオイル MOROCCANOIL",
-    "price": 5500,
-    "rating": 4.71,
-    "reviews": 319,
-    "shopName": "モロッカンオイル公式ショップ",
-    "shopCode": "moroccanoil",
-    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/moroccanoil/cabinet/item-images/imgrc0155791605.jpg?_ex=300x300",
-    "url": "https://hb.afl.rakuten.co.jp/hgc/g00uixzo.nrqgi290.g00uixzo.nrqgj282/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmoroccanoil%2Fmo-ver-0044%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
-    "daysOn": 20,
-    "bestRank": 1,
-    "avgRank": 12.7
+    "avgRank": 19.9
    },
    {
     "rank": 17,
-    "itemCode": "stylife:15348833",
-    "itemName": "track 【公式】trackオイル アールグレイ 90mL トラック ヘアケア スタイリング剤【送料無料】",
-    "price": 4620,
-    "rating": 4.59,
-    "reviews": 56,
-    "shopName": "Rakuten Fashion",
-    "shopCode": "stylife",
-    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/stylife/cabinet/item/424/qh8424-01_1.jpg?_ex=300x300",
-    "url": "https://hb.afl.rakuten.co.jp/hgc/g00rf71o.nrqgif96.g00rf71o.nrqgj47e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fstylife%2Fqh8424%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
-    "daysOn": 17,
-    "bestRank": 2,
-    "avgRank": 16.1
-   },
-   {
-    "rank": 18,
     "itemCode": "kobe-beauty-labo:10002218",
     "itemName": "【 BOTANIST ボタニスト ボタニカル ボディスクラブ 】送料無料 ナイアシンアミド ビタミンC誘導体 角質ケア 保湿 黒ずみケア いい香り 全身用 しっとり 大容量 つるすべ肌 全身用 毛穴ケア ボディミルク ボディソープ",
     "price": 3630,
@@ -1646,6 +1630,21 @@
     "daysOn": 16,
     "bestRank": 5,
     "avgRank": 16.1
+   },
+   {
+    "rank": 18,
+    "itemCode": "stylife:15348833",
+    "itemName": "track 【公式】trackオイル アールグレイ 90mL トラック ヘアケア スタイリング剤【送料無料】",
+    "price": 4620,
+    "rating": 4.59,
+    "reviews": 56,
+    "shopName": "Rakuten Fashion",
+    "shopCode": "stylife",
+    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/stylife/cabinet/item/424/qh8424-01_1.jpg?_ex=300x300",
+    "url": "https://hb.afl.rakuten.co.jp/hgc/g00rf71o.nrqgif96.g00rf71o.nrqgj47e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fstylife%2Fqh8424%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
+    "daysOn": 16,
+    "bestRank": 2,
+    "avgRank": 16.9
    },
    {
     "rank": 19,
@@ -1675,7 +1674,7 @@
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00r20go.nrqgib73.g00r20go.nrqgje0a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmtgec-beauty%2F5144020101%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "daysOn": 16,
     "bestRank": 12,
-    "avgRank": 21.4
+    "avgRank": 21.1
    },
    {
     "rank": 21,
@@ -1724,6 +1723,21 @@
    },
    {
     "rank": 24,
+    "itemCode": "mtgec-beauty:10002242",
+    "itemName": "パサつき ケア シャンプー 【2・3・4点 セット】 リファミルクプロテインシャンプー トリートメント セット アウトバストリートメント プレヘアパック ダメージケア 誕生日 クリスマス プレゼント ギフト 女性 彼女 娘 公式店",
+    "price": 3960,
+    "rating": 4.6,
+    "reviews": 662,
+    "shopName": "MTG ONLINESHOP",
+    "shopCode": "mtgec-beauty",
+    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/mtgec-beauty/cabinet/refa/milk_protein_wh/imgrc0120386559.jpg?_ex=300x300",
+    "url": "https://hb.afl.rakuten.co.jp/hgc/g00r20go.nrqgib73.g00r20go.nrqgje0a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmtgec-beauty%2F1021630102%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
+    "daysOn": 13,
+    "bestRank": 11,
+    "avgRank": 22.1
+   },
+   {
+    "rank": 25,
     "itemCode": "tsurunishi:10000283",
     "itemName": "【期間限定】20%OFFクーポン有！11/26 9:59まで！【公式】オルナオーガニック【楽天ランキング1位】シャンプー & トリートメント 詰め替え セット無添加 ノンシリコン インバスタイプ 400ml&400ml",
     "price": 3320,
@@ -1738,37 +1752,7 @@
     "avgRank": 20.3
    },
    {
-    "rank": 25,
-    "itemCode": "mtgec-beauty:10002242",
-    "itemName": "パサつき ケア シャンプー 【2・3・4点 セット】 リファミルクプロテインシャンプー トリートメント セット アウトバストリートメント プレヘアパック ダメージケア 誕生日 クリスマス プレゼント ギフト 女性 彼女 娘 公式店",
-    "price": 3960,
-    "rating": 4.6,
-    "reviews": 662,
-    "shopName": "MTG ONLINESHOP",
-    "shopCode": "mtgec-beauty",
-    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/mtgec-beauty/cabinet/refa/milk_protein_wh/imgrc0120386559.jpg?_ex=300x300",
-    "url": "https://hb.afl.rakuten.co.jp/hgc/g00r20go.nrqgib73.g00r20go.nrqgje0a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmtgec-beauty%2F1021630102%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
-    "daysOn": 12,
-    "bestRank": 11,
-    "avgRank": 21.8
-   },
-   {
     "rank": 26,
-    "itemCode": "stylife:14991027",
-    "itemName": "track 【公式】trackオイル 90ml トラック ヘアケア スタイリング剤【送料無料】",
-    "price": 4620,
-    "rating": 4.22,
-    "reviews": 649,
-    "shopName": "Rakuten Fashion",
-    "shopCode": "stylife",
-    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/stylife/cabinet/item/471/nv2471-08_1.jpg?_ex=300x300",
-    "url": "https://hb.afl.rakuten.co.jp/hgc/g00rf71o.nrqgif96.g00rf71o.nrqgj47e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fstylife%2Fnv2471%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
-    "daysOn": 12,
-    "bestRank": 14,
-    "avgRank": 23.8
-   },
-   {
-    "rank": 27,
     "itemCode": "tsurunishi:10001261",
     "itemName": "【期間限定】ヘアブラシがおまけ付 & 半額クーポン有！11/19 20:00 ~11/26 09:59まで！シャンプー ＆ トリートメント＆ 詰め替え 4点セット （400ml/400g）シャンプー コンディショナー サロンシャンプー トリートメント シャンプー 美容室専売品 Q+ ( クオリタス )",
     "price": 9560,
@@ -1781,6 +1765,21 @@
     "daysOn": 11,
     "bestRank": 2,
     "avgRank": 9.9
+   },
+   {
+    "rank": 27,
+    "itemCode": "harushop:10000400",
+    "itemName": "【12/1までP15倍】★期間限定★【haru 公式】ハル｜ haru シャンプー ハル シャンプー 3本セット ナイトレシピ 100%天然由来 ノンシリコン アミノ酸 しっとり リンス不要 乾燥 静電気 保湿 潤い ハチミツ ゆず",
+    "price": 10550,
+    "rating": 4.68,
+    "reviews": 326,
+    "shopName": "haruオンラインショップ",
+    "shopCode": "harushop",
+    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/harushop/cabinet/lineup/thumb/12153567/yuzu003_p15.jpg?_ex=300x300",
+    "url": "https://hb.afl.rakuten.co.jp/hgc/g00rywso.nrqgia52.g00rywso.nrqgj9d7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fharushop%2F2409_yuzushampoo003%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
+    "daysOn": 11,
+    "bestRank": 7,
+    "avgRank": 19.8
    },
    {
     "rank": 28,
@@ -1814,18 +1813,18 @@
    },
    {
     "rank": 30,
-    "itemCode": "rise-store:10000248",
-    "itemName": "【11/19 19:59までまとめ買いで最大20％OFFクーポン!】NILE 濃密泡 スカルプシャンプー 本体ボトル300ml 詰め替え用250ml スカルプケア 詰め替え アミノ酸 メンズシャンプー メンズ レディース シャンプー 頭皮ケア ノンシリコン 男性 美容室 人気",
-    "price": 1980,
-    "rating": 4.7,
-    "reviews": 6456,
-    "shopName": "NILE OFFICIAL",
-    "shopCode": "rise-store",
-    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/rise-store/cabinet/item/nile_shampoo/imgrc0118372910.jpg?_ex=300x300",
-    "url": "https://hb.afl.rakuten.co.jp/hgc/g00szmgo.nrqgi227.g00szmgo.nrqgj457/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frise-store%2Fnile_shampoo%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
+    "itemCode": "stylife:14991027",
+    "itemName": "track 【公式】trackオイル 90ml トラック ヘアケア スタイリング剤【送料無料】",
+    "price": 4620,
+    "rating": 4.22,
+    "reviews": 649,
+    "shopName": "Rakuten Fashion",
+    "shopCode": "stylife",
+    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/stylife/cabinet/item/471/nv2471-08_1.jpg?_ex=300x300",
+    "url": "https://hb.afl.rakuten.co.jp/hgc/g00rf71o.nrqgif96.g00rf71o.nrqgj47e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fstylife%2Fnv2471%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "daysOn": 11,
-    "bestRank": 20,
-    "avgRank": 23.7
+    "bestRank": 14,
+    "avgRank": 23.6
    }
   ],
   "device": [
@@ -1842,7 +1841,7 @@
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00r20go.nrqgib73.g00r20go.nrqgje0a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmtgec-beauty%2F3891620108%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "daysOn": 30,
     "bestRank": 1,
-    "avgRank": 3.0
+    "avgRank": 2.9
    },
    {
     "rank": 2,
@@ -1857,7 +1856,7 @@
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00u9wao.nrqgiaa0.g00u9wao.nrqgjbe8/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmycosmeticbox%2Fwrinkle%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "daysOn": 30,
     "bestRank": 2,
-    "avgRank": 4.3
+    "avgRank": 4.2
    },
    {
     "rank": 3,
@@ -1876,6 +1875,21 @@
    },
    {
     "rank": 4,
+    "itemCode": "mycosmeticbox:10000138",
+    "itemName": "【ランキング連続入賞】【1年保証付】kinujo ヘアドライヤーKH301　絹女ドライヤー KINUJO Silk Premium Dryer キヌージョシルクプレミアムドライヤー / KINUJO Hair Dryer Voyage ボヤージュ 大風量 速乾 軽量 ツヤ髪 美髪",
+    "price": 23500,
+    "rating": 4.6,
+    "reviews": 289,
+    "shopName": "MyCosmeticBox",
+    "shopCode": "mycosmeticbox",
+    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/mycosmeticbox/cabinet/11105451/kh4.jpg?_ex=300x300",
+    "url": "https://hb.afl.rakuten.co.jp/hgc/g00u9wao.nrqgiaa0.g00u9wao.nrqgjbe8/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmycosmeticbox%2Felujuda-high%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
+    "daysOn": 29,
+    "bestRank": 2,
+    "avgRank": 11.0
+   },
+   {
+    "rank": 5,
     "itemCode": "kobe-beauty-labo:10000074",
     "itemName": "《公式店》【SALONIA ストレート ヘアアイロン 15mm 24mm 35mm】楽天1位送料無料 1年保証 耐熱ポーチ付き サロニア 人気 おすすめ プレゼント コテ アイロン hk クリスマスプレゼント 女性 slall",
     "price": 2296,
@@ -1885,12 +1899,12 @@
     "shopCode": "kobe-beauty-labo",
     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/kobe-beauty-labo/cabinet/1st_thum/main-salo6.jpg?_ex=300x300",
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00r23no.nrqgia3c.g00r23no.nrqgj32e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkobe-beauty-labo%2Fmain-salo6%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
-    "daysOn": 29,
-    "bestRank": 2,
-    "avgRank": 7.8
+    "daysOn": 28,
+    "bestRank": 3,
+    "avgRank": 8.0
    },
    {
-    "rank": 5,
+    "rank": 6,
     "itemCode": "leapgrow:10000648",
     "itemName": "【公式｜12/1限定 10％OFFクーポン＋ポイント10倍！】新感覚ヘッドスパ 頭皮 ヘッドマッサージ機 固い頭皮に【公式】MYTREX VIDO ヘッドマッサージャー ビドー フェイスケア リフトケア 頭皮ケア ボディケア 電動ブラシ ドライヘッドスパ 横振動 美顔器 美髪",
     "price": 16280,
@@ -1903,22 +1917,7 @@
     "exclude": "法規或安全疑慮",
     "daysOn": 28,
     "bestRank": 2,
-    "avgRank": 10.4
-   },
-   {
-    "rank": 6,
-    "itemCode": "mycosmeticbox:10000138",
-    "itemName": "【ランキング連続入賞】【1年保証付】kinujo ヘアドライヤーKH301　絹女ドライヤー KINUJO Silk Premium Dryer キヌージョシルクプレミアムドライヤー / KINUJO Hair Dryer Voyage ボヤージュ 大風量 速乾 軽量 ツヤ髪 美髪",
-    "price": 23500,
-    "rating": 4.6,
-    "reviews": 289,
-    "shopName": "MyCosmeticBox",
-    "shopCode": "mycosmeticbox",
-    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/mycosmeticbox/cabinet/11105451/kh4.jpg?_ex=300x300",
-    "url": "https://hb.afl.rakuten.co.jp/hgc/g00u9wao.nrqgiaa0.g00u9wao.nrqgjbe8/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmycosmeticbox%2Felujuda-high%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
-    "daysOn": 28,
-    "bestRank": 2,
-    "avgRank": 10.8
+    "avgRank": 10.6
    },
    {
     "rank": 7,
@@ -1933,25 +1932,10 @@
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00r20go.nrqgib73.g00r20go.nrqgje0a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmtgec-beauty%2F5141920108%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "daysOn": 28,
     "bestRank": 5,
-    "avgRank": 14.5
+    "avgRank": 14.7
    },
    {
     "rank": 8,
-    "itemCode": "salonmoon:10000013",
-    "itemName": "「楽天で一番売れた 」 ヘアアイロン ストレートアイロン 15mm 24mm サロンムーン LDK ミラーダブルイオン ヘアアイロン 美容師 おすすめ SALONMOON ヘアーアイロン ストレートアイロン プレゼント",
-    "price": 4790,
-    "rating": 4.68,
-    "reviews": 7498,
-    "shopName": "ヘアアイロン専門店 サロンムーン",
-    "shopCode": "salonmoon",
-    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/salonmoon/cabinet/12522413/imgrc0107765862.jpg?_ex=300x300",
-    "url": "https://hb.afl.rakuten.co.jp/hgc/g00t6tgo.nrqgi944.g00t6tgo.nrqgj01a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsalonmoon%2Fslm-006%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
-    "daysOn": 28,
-    "bestRank": 4,
-    "avgRank": 15.0
-   },
-   {
-    "rank": 9,
     "itemCode": "ulike-store:10000046",
     "itemName": "＼ポイント5倍＋豪華特典／【クーポンで69,800円 → 41,879円+条件達成で合計3,000P！11/30 00:00〜12/4 19:59】＜新発売＞ Ulike 公式 Air 10 Max IPL 光美容器 2026年モデル ユーライク 脱毛器 脱毛 サファイア美容器 冷却機能 USHRモード 顔 ワキ ヒゲ 自宅ケア",
     "price": 69800,
@@ -1964,10 +1948,10 @@
     "exclude": "法規或安全疑慮",
     "daysOn": 27,
     "bestRank": 1,
-    "avgRank": 5.3
+    "avgRank": 4.7
    },
    {
-    "rank": 10,
+    "rank": 9,
     "itemCode": "panasonic-store:10001874",
     "itemName": "【公式店】【新モデル追加】 パナソニック ヘアードライヤー イオニティ選べる4色 　EH-NE8N/NE9N/NE9P 無料ギフトラッピング マイナスイオン UV・摩擦ダメージ 速乾 指通り 小型 コンパクト 軽量 ドライヤー 送料無料 クリスマス",
     "price": 15985,
@@ -1979,10 +1963,10 @@
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00ubhyo.nrqgibf5.g00ubhyo.nrqgjcc0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpanasonic-store%2Feh-ne8n-w%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "daysOn": 27,
     "bestRank": 3,
-    "avgRank": 13.8
+    "avgRank": 13.5
    },
    {
-    "rank": 11,
+    "rank": 10,
     "itemCode": "panasonic-store:10000005",
     "itemName": "【公式店】 パナソニック 2025年度モデル ヘアードライヤー ナノケア EH-NA0K 無料ギフトラッピング 高浸透ナノイー ヘアケア 大風量 速乾 コンパクト 軽量 人気 温度 高級 潤い ツヤ まとまり ダメージケア UVケア 送料無料 クリスマス",
     "price": 34967,
@@ -1997,6 +1981,21 @@
     "avgRank": 14.3
    },
    {
+    "rank": 11,
+    "itemCode": "salonmoon:10000013",
+    "itemName": "「楽天で一番売れた 」 ヘアアイロン ストレートアイロン 15mm 24mm サロンムーン LDK ミラーダブルイオン ヘアアイロン 美容師 おすすめ SALONMOON ヘアーアイロン ストレートアイロン プレゼント",
+    "price": 4790,
+    "rating": 4.68,
+    "reviews": 7498,
+    "shopName": "ヘアアイロン専門店 サロンムーン",
+    "shopCode": "salonmoon",
+    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/salonmoon/cabinet/12522413/imgrc0107765862.jpg?_ex=300x300",
+    "url": "https://hb.afl.rakuten.co.jp/hgc/g00t6tgo.nrqgi944.g00t6tgo.nrqgj01a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsalonmoon%2Fslm-006%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
+    "daysOn": 27,
+    "bestRank": 4,
+    "avgRank": 15.2
+   },
+   {
     "rank": 12,
     "itemCode": "panasonic-store:10002135",
     "itemName": "【公式店】パナソニック ヘアードライヤー ナノケア 選べる4色 EH-NB70 無料ギフトラッピング コンパクト 軽量 高浸透ナノイー 速乾 ツヤ まとまり ダメージケア スカルプ 髪ケア SISI UNITE! 送料無料 クリスマス",
@@ -2007,9 +2006,9 @@
     "shopCode": "panasonic-store",
     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/panasonic-store/cabinet/banner/12923490/eh-nb70_main_000.jpg?_ex=300x300",
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00ubhyo.nrqgibf5.g00ubhyo.nrqgjcc0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpanasonic-store%2Feh-nb70%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
-    "daysOn": 24,
+    "daysOn": 25,
     "bestRank": 7,
-    "avgRank": 14.4
+    "avgRank": 14.2
    },
    {
     "rank": 13,
@@ -2039,7 +2038,7 @@
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00r20go.nrqgib73.g00r20go.nrqgje0a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmtgec-beauty%2F2009320101%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "daysOn": 22,
     "bestRank": 6,
-    "avgRank": 15.0
+    "avgRank": 14.5
    },
    {
     "rank": 15,
@@ -2054,7 +2053,7 @@
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00ufv9o.nrqgia74.g00ufv9o.nrqgj57f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcreatesstore%2Fcurl-pro-2%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "daysOn": 22,
     "bestRank": 9,
-    "avgRank": 17.5
+    "avgRank": 18.0
    },
    {
     "rank": 16,
@@ -2068,9 +2067,9 @@
     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/mrock/cabinet/k/20260825kenon.jpg?_ex=300x300",
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00prkpo.nrqgifd1.g00prkpo.nrqgjfbd/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmrock%2Fke-non%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "exclude": "法規或安全疑慮",
-    "daysOn": 20,
+    "daysOn": 21,
     "bestRank": 5,
-    "avgRank": 11.6
+    "avgRank": 12.1
    },
    {
     "rank": 17,
@@ -2083,9 +2082,9 @@
     "shopCode": "mtgec-beauty",
     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/mtgec-beauty/cabinet/refa/06277055/2026_refa_winter/imgrc0146447685.jpg?_ex=300x300",
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00r20go.nrqgib73.g00r20go.nrqgje0a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmtgec-beauty%2F5439720109%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
-    "daysOn": 20,
+    "daysOn": 19,
     "bestRank": 11,
-    "avgRank": 20.6
+    "avgRank": 20.2
    },
    {
     "rank": 18,
@@ -2101,7 +2100,7 @@
     "exclude": "健康家電",
     "daysOn": 18,
     "bestRank": 14,
-    "avgRank": 21.7
+    "avgRank": 22.4
    },
    {
     "rank": 19,
@@ -2129,28 +2128,12 @@
     "shopCode": "angelique",
     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/angelique/cabinet/createion/sr/sr_pouch_set_v2.jpg?_ex=300x300",
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00psb8o.nrqgi617.g00psb8o.nrqgj0ec/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fangelique%2Fcreate_ioniron_32mm%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
-    "daysOn": 16,
+    "daysOn": 15,
     "bestRank": 5,
-    "avgRank": 18.0
+    "avgRank": 18.5
    },
    {
     "rank": 21,
-    "itemCode": "milicute-himawari:10000007",
-    "itemName": "「クーポンで最安2,775円」「楽天1位 39冠達成！」髭剃り シェーバー 電気シェーバー メンズ ひげそり メンズ シェーバー USB充電式 LED電池残量表示 髭剃り 電動 メンズシェーバー 丸洗い可能 電動ひげそり IPX7防水 ロック機能 トリマー刃付 1年保証 2026",
-    "price": 3275,
-    "rating": 4.37,
-    "reviews": 12254,
-    "shopName": "mili cute　アクア",
-    "shopCode": "milicute-himawari",
-    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/milicute-himawari/cabinet/10096580/xzt-2775-2.jpg?_ex=300x300",
-    "url": "https://hb.afl.rakuten.co.jp/hgc/g00uhmwo.nrqgi7cd.g00uhmwo.nrqgjec7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmilicute-himawari%2F8605-1%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
-    "exclude": "健康家電",
-    "daysOn": 14,
-    "bestRank": 13,
-    "avgRank": 21.0
-   },
-   {
-    "rank": 22,
     "itemCode": "atomya:10001656",
     "itemName": "正規販売店！シリアル番号あり！2025年仕様ラディアント（28mm／35mm）シルクプロアイロン【ストレートアイロン ヘアアイロン ヘアーアイロン アイロン ストレート コテ シルクプレート ダメージ 毛髪 キューティクル 軽減 対策 予防 ラディアントアイロン radiant B-NEXT】",
     "price": 24200,
@@ -2162,7 +2145,23 @@
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00rc6jo.nrqgi30c.g00rc6jo.nrqgj74d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fatomya%2Fy-spi-r28%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "daysOn": 14,
     "bestRank": 10,
-    "avgRank": 21.6
+    "avgRank": 21.4
+   },
+   {
+    "rank": 22,
+    "itemCode": "milicute-himawari:10000007",
+    "itemName": "「クーポンで最安2,775円」「楽天1位 39冠達成！」髭剃り シェーバー 電気シェーバー メンズ ひげそり メンズ シェーバー USB充電式 LED電池残量表示 髭剃り 電動 メンズシェーバー 丸洗い可能 電動ひげそり IPX7防水 ロック機能 トリマー刃付 1年保証 2026",
+    "price": 3275,
+    "rating": 4.37,
+    "reviews": 12254,
+    "shopName": "mili cute　アクア",
+    "shopCode": "milicute-himawari",
+    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/milicute-himawari/cabinet/10096580/xzt-2775-2.jpg?_ex=300x300",
+    "url": "https://hb.afl.rakuten.co.jp/hgc/g00uhmwo.nrqgi7cd.g00uhmwo.nrqgjec7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmilicute-himawari%2F8605-1%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
+    "exclude": "健康家電",
+    "daysOn": 13,
+    "bestRank": 13,
+    "avgRank": 21.0
    },
    {
     "rank": 23,
@@ -2175,9 +2174,9 @@
     "shopCode": "kinujo",
     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/kinujo/cabinet/item/lm225/261029_lm225_01.jpg?_ex=300x300",
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00sa4to.nrqgi78c.g00sa4to.nrqgjb05/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkinujo%2F001%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
-    "daysOn": 12,
+    "daysOn": 13,
     "bestRank": 15,
-    "avgRank": 23.1
+    "avgRank": 23.3
    },
    {
     "rank": 24,
@@ -2190,43 +2189,12 @@
     "shopCode": "bioprogramming",
     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/bioprogramming/cabinet/product/hbrst4d-g/imgrc0069856100.jpg?_ex=300x300",
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00slp9o.nrqgid53.g00slp9o.nrqgj22c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbioprogramming%2Fhbrst4d-g-jp%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
-    "daysOn": 11,
+    "daysOn": 12,
     "bestRank": 13,
-    "avgRank": 19.7
+    "avgRank": 19.4
    },
    {
     "rank": 25,
-    "itemCode": "chouchou-store:10001143",
-    "itemName": "【正規販売店/楽天1位/ヘアオイルとセットでお得！】クレイツ カールプロSR 正規品 26mm 32mm 38mm 45mm 美容師 ヘアケア ギフト プレゼント プロ サロン専売品 痛まない 太め コテ ヘアアイロン 巻き髪 前髪 軽量 持ち運び 1年保証 送料無料",
-    "price": 5779,
-    "rating": 4.6,
-    "reviews": 855,
-    "shopName": "CHOUCHOU 楽天市場店",
-    "shopCode": "chouchou-store",
-    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/chouchou-store/cabinet/create/curlpro-sr/cpsr_lp-2.jpg?_ex=300x300",
-    "url": "https://hb.afl.rakuten.co.jp/hgc/g00tlvio.nrqgi596.g00tlvio.nrqgj8d8/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fchouchou-store%2Fcurlpro-sr-32mm%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
-    "daysOn": 11,
-    "bestRank": 13,
-    "avgRank": 20.6
-   },
-   {
-    "rank": 26,
-    "itemCode": "shopjapan:10005374",
-    "itemName": "【公式】返品保証付 楽ちんヒアリング SK-05正規品 ベージュ ブラック ショップジャパン公式 集音器 耳掛けタイプ 耳掛け式 軽量 充電式 快適 USB充電 敬老の日 母の日 父の日 ギフト プレゼント 贈り物 両親 親",
-    "price": 10890,
-    "rating": 3.93,
-    "reviews": 616,
-    "shopName": "ショップジャパン 楽天市場店",
-    "shopCode": "shopjapan",
-    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/shopjapan/cabinet/rah/main_2606.jpg?_ex=300x300",
-    "url": "https://hb.afl.rakuten.co.jp/hgc/g00ppmmo.nrqgi1d1.g00ppmmo.nrqgjfda/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshopjapan%2Frah20set13860%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
-    "exclude": "健康家電",
-    "daysOn": 10,
-    "bestRank": 7,
-    "avgRank": 16.8
-   },
-   {
-    "rank": 27,
     "itemCode": "kobe-beauty-labo:10002650",
     "itemName": "【SALONIA サロニア スムースシャイン ドライヤー】送料無料低温風 ダメージshb 大風量 sms ◆30日間全額返金保証◆ カラープレゼント ギフト 軽量 軽い トラベル dry25 ヘアアイロン 母の日 プレゼント ギフト 女性 slall",
     "price": 13200,
@@ -2241,22 +2209,22 @@
     "avgRank": 19.2
    },
    {
-    "rank": 28,
-    "itemCode": "marble-inc:10000649",
-    "itemName": "【国内正規品】【1年保証】【レビュー2,000件超】KINUJO PRO ストレートアイロン KP001 LM225 KPS24 サファイア 選べる3機種 ヘアアイロン 絹女プロ キヌージョ サロン専売品",
-    "price": 23980,
-    "rating": 4.68,
-    "reviews": 2232,
-    "shopName": "美容コスメ マーブルストア",
-    "shopCode": "marble-inc",
-    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/marble-inc/cabinet/imgrc0344629484.jpg?_ex=300x300",
-    "url": "https://hb.afl.rakuten.co.jp/hgc/g00u0u1o.nrqgifc6.g00u0u1o.nrqgja7f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmarble-inc%2F2915-001200%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
+    "rank": 26,
+    "itemCode": "chouchou-store:10001143",
+    "itemName": "【正規販売店/楽天1位/ヘアオイルとセットでお得！】クレイツ カールプロSR 正規品 26mm 32mm 38mm 45mm 美容師 ヘアケア ギフト プレゼント プロ サロン専売品 痛まない 太め コテ ヘアアイロン 巻き髪 前髪 軽量 持ち運び 1年保証 送料無料",
+    "price": 5779,
+    "rating": 4.6,
+    "reviews": 855,
+    "shopName": "CHOUCHOU 楽天市場店",
+    "shopCode": "chouchou-store",
+    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/chouchou-store/cabinet/create/curlpro-sr/cpsr_lp-2.jpg?_ex=300x300",
+    "url": "https://hb.afl.rakuten.co.jp/hgc/g00tlvio.nrqgi596.g00tlvio.nrqgj8d8/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fchouchou-store%2Fcurlpro-sr-32mm%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "daysOn": 10,
-    "bestRank": 9,
-    "avgRank": 19.5
+    "bestRank": 13,
+    "avgRank": 19.9
    },
    {
-    "rank": 29,
+    "rank": 27,
     "itemCode": "azusa:10000193",
     "itemName": "クーポンで1点2,751円【楽天1位・美容家監修】 ヘアアイロン ストレート アイロン 立ち上がり18秒 オイル対応 2way 低温 ダメージ低減 6段階温度調節 130℃〜230℃ マイナスイオン コーム付き 耐熱手袋付属 3重髪保護 軽量 ツヤ髪 カラー退色抑制 PSE認証 海外対応",
     "price": 5980,
@@ -2271,19 +2239,50 @@
     "avgRank": 20.0
    },
    {
-    "rank": 30,
-    "itemCode": "kobe-beauty-labo:10002791",
-    "itemName": "≪11/4から神トク 20％OFFクーポン≫【 SALONIA サロニア コードレス ストレートヘアアイロン 】コードレスアイロン ヘアアイロン ストレートアイロン 旅行用品 トラベル ミニ 持ち運び モバイルバッテリー おすすめ ランキング",
-    "price": 6578,
-    "rating": 4.24,
-    "reviews": 180,
-    "shopName": "アンド ハビット",
-    "shopCode": "kobe-beauty-labo",
-    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/kobe-beauty-labo/cabinet/1st_thum/sal024.jpg?_ex=300x300",
-    "url": "https://hb.afl.rakuten.co.jp/hgc/g00r23no.nrqgia3c.g00r23no.nrqgj32e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkobe-beauty-labo%2Fsal024%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
+    "rank": 28,
+    "itemCode": "bodyplus:10001916",
+    "itemName": "【数量限定 背中まで届く専用アーム付き】ハンディガン 小型 背中 首 肩 肩甲骨 腰 足裏 コンパクト 軽量 静音 肩こり むくみ 頭皮 ケア マッサージガン ボディケアガン 筋膜リリースガン クリスマス ギフト プレゼント | ドクターエア エクサガンラグゼ LUXE REG-12",
+    "price": 13750,
+    "rating": 4.65,
+    "reviews": 484,
+    "shopName": "ドクターエア公式 楽天市場店",
+    "shopCode": "bodyplus",
+    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/bodyplus/cabinet/11714819/reg12set_thumb_cp_v2.jpg?_ex=300x300",
+    "url": "https://hb.afl.rakuten.co.jp/hgc/g00qolmo.nrqgi8d2.g00qolmo.nrqgjd96/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbodyplus%2Freg12%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
+    "daysOn": 10,
+    "bestRank": 17,
+    "avgRank": 24.7
+   },
+   {
+    "rank": 29,
+    "itemCode": "mtgec-beauty:10002632",
+    "itemName": "2,000円クーポン 11/25迄【梳かすだけ×火傷しにくいアイロン】リファストレートブローアイロン ReFa STRAIGHT BLOW IRON ストレートブラシ ヒートブラシ ブラシアイロン コームアイロン まとまり テクニック不要 サロン級 時短 ヘアアイロン クリスマス プレゼント ギフト",
+    "price": 23100,
+    "rating": 4.52,
+    "reviews": 110,
+    "shopName": "MTG ONLINESHOP",
+    "shopCode": "mtgec-beauty",
+    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/mtgec-beauty/cabinet/refa/straight_blow_iron/imgrc0137013296.jpg?_ex=300x300",
+    "url": "https://hb.afl.rakuten.co.jp/hgc/g00r20go.nrqgib73.g00r20go.nrqgje0a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmtgec-beauty%2F5545310101%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "daysOn": 9,
-    "bestRank": 5,
-    "avgRank": 10.8
+    "bestRank": 6,
+    "avgRank": 12.3
+   },
+   {
+    "rank": 30,
+    "itemCode": "shopjapan:10005374",
+    "itemName": "【公式】返品保証付 楽ちんヒアリング SK-05正規品 ベージュ ブラック ショップジャパン公式 集音器 耳掛けタイプ 耳掛け式 軽量 充電式 快適 USB充電 敬老の日 母の日 父の日 ギフト プレゼント 贈り物 両親 親",
+    "price": 10890,
+    "rating": 3.93,
+    "reviews": 616,
+    "shopName": "ショップジャパン 楽天市場店",
+    "shopCode": "shopjapan",
+    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/shopjapan/cabinet/rah/main_2606.jpg?_ex=300x300",
+    "url": "https://hb.afl.rakuten.co.jp/hgc/g00ppmmo.nrqgi1d1.g00ppmmo.nrqgjfda/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshopjapan%2Frah20set13860%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
+    "exclude": "健康家電",
+    "daysOn": 9,
+    "bestRank": 10,
+    "avgRank": 17.9
    }
   ],
   "laundry": [
@@ -2300,7 +2299,7 @@
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00r136o.nrqgi941.g00r136o.nrqgjce3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F404889%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "daysOn": 30,
     "bestRank": 1,
-    "avgRank": 3.7
+    "avgRank": 3.8
    },
    {
     "rank": 2,
@@ -2315,7 +2314,7 @@
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00r136o.nrqgi941.g00r136o.nrqgjce3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4901301458117%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "daysOn": 30,
     "bestRank": 1,
-    "avgRank": 4.2
+    "avgRank": 4.0
    },
    {
     "rank": 3,
@@ -2330,7 +2329,7 @@
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00r136o.nrqgi941.g00r136o.nrqgjce3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F404953%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "daysOn": 30,
     "bestRank": 1,
-    "avgRank": 7.9
+    "avgRank": 7.5
    },
    {
     "rank": 4,
@@ -2345,7 +2344,7 @@
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00r136o.nrqgi941.g00r136o.nrqgjce3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F404888%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "daysOn": 29,
     "bestRank": 2,
-    "avgRank": 7.4
+    "avgRank": 6.9
    },
    {
     "rank": 5,
@@ -2360,7 +2359,7 @@
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00r136o.nrqgi941.g00r136o.nrqgjce3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F404954%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "daysOn": 29,
     "bestRank": 3,
-    "avgRank": 10.0
+    "avgRank": 9.3
    },
    {
     "rank": 6,
@@ -2376,7 +2375,7 @@
     "exclude": "洗碗精・清潔劑",
     "daysOn": 29,
     "bestRank": 2,
-    "avgRank": 12.8
+    "avgRank": 12.9
    },
    {
     "rank": 7,
@@ -2390,8 +2389,8 @@
     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/148/4901301458148.jpg?_ex=300x300",
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00r136o.nrqgi941.g00r136o.nrqgjce3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4901301458148%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "daysOn": 28,
-    "bestRank": 5,
-    "avgRank": 11.3
+    "bestRank": 7,
+    "avgRank": 11.8
    },
    {
     "rank": 8,
@@ -2406,7 +2405,7 @@
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00r136o.nrqgi941.g00r136o.nrqgjce3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F405192%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "daysOn": 28,
     "bestRank": 7,
-    "avgRank": 14.7
+    "avgRank": 14.6
    },
    {
     "rank": 9,
@@ -2421,7 +2420,7 @@
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00r136o.nrqgi941.g00r136o.nrqgjce3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F405025%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "daysOn": 26,
     "bestRank": 2,
-    "avgRank": 8.3
+    "avgRank": 9.0
    },
    {
     "rank": 10,
@@ -2437,25 +2436,10 @@
     "exclude": "法規或安全疑慮",
     "daysOn": 26,
     "bestRank": 3,
-    "avgRank": 11.3
+    "avgRank": 10.8
    },
    {
     "rank": 11,
-    "itemCode": "rakuten24:11163655",
-    "itemName": "【1種類を選べる】レノアハピネス 柔軟剤 詰め替え 特大(620ml×8セット)【レノアハピネス】[レノア 液体 大容量]",
-    "price": 5280,
-    "rating": 4.64,
-    "reviews": 753,
-    "shopName": "楽天24",
-    "shopCode": "rakuten24",
-    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/028/405028.jpg?_ex=300x300",
-    "url": "https://hb.afl.rakuten.co.jp/hgc/g00r136o.nrqgi941.g00r136o.nrqgjce3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F405028%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
-    "daysOn": 23,
-    "bestRank": 9,
-    "avgRank": 15.3
-   },
-   {
-    "rank": 12,
     "itemCode": "rakuten24:11279568",
     "itemName": "【1種類を選べる】ボールド 洗濯洗剤 ジェルボール4in1 詰替(2袋セット)【ボールド ジェルボール】",
     "price": 5550,
@@ -2465,9 +2449,24 @@
     "shopCode": "rakuten24",
     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/433/405433.jpg?_ex=300x300",
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00r136o.nrqgi941.g00r136o.nrqgjce3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F405433%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
-    "daysOn": 23,
+    "daysOn": 24,
     "bestRank": 4,
-    "avgRank": 16.7
+    "avgRank": 17.1
+   },
+   {
+    "rank": 12,
+    "itemCode": "rakuten24:11163655",
+    "itemName": "【1種類を選べる】レノアハピネス 柔軟剤 詰め替え 特大(620ml×8セット)【レノアハピネス】[レノア 液体 大容量]",
+    "price": 5280,
+    "rating": 4.64,
+    "reviews": 753,
+    "shopName": "楽天24",
+    "shopCode": "rakuten24",
+    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/028/405028.jpg?_ex=300x300",
+    "url": "https://hb.afl.rakuten.co.jp/hgc/g00r136o.nrqgi941.g00r136o.nrqgjce3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F405028%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
+    "daysOn": 22,
+    "bestRank": 9,
+    "avgRank": 15.2
    },
    {
     "rank": 13,
@@ -2480,9 +2479,9 @@
     "shopCode": "rakuten24",
     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/914/4987176284914.jpg?_ex=300x300",
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00r136o.nrqgi941.g00r136o.nrqgjce3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4987176284914%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
-    "daysOn": 23,
+    "daysOn": 22,
     "bestRank": 1,
-    "avgRank": 17.0
+    "avgRank": 17.7
    },
    {
     "rank": 14,
@@ -2495,7 +2494,7 @@
     "shopCode": "rakuten24",
     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/710/4901301413710.jpg?_ex=300x300",
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00r136o.nrqgi941.g00r136o.nrqgjce3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4901301413710%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
-    "daysOn": 20,
+    "daysOn": 21,
     "bestRank": 8,
     "avgRank": 19.6
    },
@@ -2510,7 +2509,7 @@
     "shopCode": "rakuten24",
     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/862/612862.jpg?_ex=300x300",
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00r136o.nrqgi941.g00r136o.nrqgjce3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F612862%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
-    "daysOn": 19,
+    "daysOn": 20,
     "bestRank": 6,
     "avgRank": 11.6
    },
@@ -2526,9 +2525,9 @@
     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/030/405030.jpg?_ex=300x300",
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00r136o.nrqgi941.g00r136o.nrqgjce3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F405030%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "exclude": "洗碗精・清潔劑",
-    "daysOn": 19,
+    "daysOn": 20,
     "bestRank": 9,
-    "avgRank": 15.5
+    "avgRank": 15.7
    },
    {
     "rank": 17,
@@ -2547,6 +2546,21 @@
    },
    {
     "rank": 18,
+    "itemCode": "kurashi-zakka:10002489",
+    "itemName": "sakuraku 深層HERBAL WHITE 洗濯洗剤 「▼衣類の白さがずっと続く」自然派の洗浄成分 蛍光剤無配合 無リン 無香料 手肌にやさしい「▼汗・皮脂汚れ・においの強力消臭」 「▼洗濯するだけで 洗濯槽のカビ予防」「▼血液汚れこすらず落とす」",
+    "price": 3790,
+    "rating": 4.32,
+    "reviews": 513,
+    "shopName": "くらしの雑貨屋さん",
+    "shopCode": "kurashi-zakka",
+    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/kurashi-zakka/cabinet/item/roomth/sin-001_00_2608fl.jpg?_ex=300x300",
+    "url": "https://hb.afl.rakuten.co.jp/hgc/g00qx1go.nrqgi2ea.g00qx1go.nrqgje85/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkurashi-zakka%2Fsin-001%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
+    "daysOn": 16,
+    "bestRank": 1,
+    "avgRank": 12.2
+   },
+   {
+    "rank": 19,
     "itemCode": "rakutensokuhaimart:10040673",
     "itemName": "アリエール ジェルボール テラジャンボ 洗濯洗剤 詰替 【アリエール ジェルボール】 プロパワー クリーンフレッシュ 77個入 / 微香 83個入 / レギュラー 洗浄消臭 89個入 / 部屋干し用 89個入",
     "price": 1988,
@@ -2558,10 +2572,10 @@
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00ugyno.nrqgiebe.g00ugyno.nrqgjfc4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakutensokuhaimart%2F700047%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "daysOn": 16,
     "bestRank": 6,
-    "avgRank": 12.8
+    "avgRank": 13.5
    },
    {
-    "rank": 19,
+    "rank": 20,
     "itemCode": "rakuten24:11323149",
     "itemName": "【1種類を選べる】アタックZERO パーフェクトスティック(55本入×3袋)【アタックZERO】",
     "price": 4884,
@@ -2576,37 +2590,7 @@
     "avgRank": 20.0
    },
    {
-    "rank": 20,
-    "itemCode": "kurashi-zakka:10002489",
-    "itemName": "sakuraku 深層HERBAL WHITE 洗濯洗剤 「▼衣類の白さがずっと続く」自然派の洗浄成分 蛍光剤無配合 無リン 無香料 手肌にやさしい「▼汗・皮脂汚れ・においの強力消臭」 「▼洗濯するだけで 洗濯槽のカビ予防」「▼血液汚れこすらず落とす」",
-    "price": 3790,
-    "rating": 4.32,
-    "reviews": 513,
-    "shopName": "くらしの雑貨屋さん",
-    "shopCode": "kurashi-zakka",
-    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/kurashi-zakka/cabinet/item/roomth/sin-001_00_2608fl.jpg?_ex=300x300",
-    "url": "https://hb.afl.rakuten.co.jp/hgc/g00qx1go.nrqgi2ea.g00qx1go.nrqgje85/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkurashi-zakka%2Fsin-001%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
-    "daysOn": 15,
-    "bestRank": 1,
-    "avgRank": 13.0
-   },
-   {
     "rank": 21,
-    "itemCode": "rakuten24:11224272",
-    "itemName": "【1種類を選べる】レノア 超消臭 柔軟剤 特大 詰め替え(745ml×6セット)【レノア超消臭】[液体 大容量]",
-    "price": 4748,
-    "rating": 4.7,
-    "reviews": 390,
-    "shopName": "楽天24",
-    "shopCode": "rakuten24",
-    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/171/405171.jpg?_ex=300x300",
-    "url": "https://hb.afl.rakuten.co.jp/hgc/g00r136o.nrqgi941.g00r136o.nrqgjce3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F405171%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
-    "daysOn": 15,
-    "bestRank": 12,
-    "avgRank": 19.9
-   },
-   {
-    "rank": 22,
     "itemCode": "beinfinity:10000039",
     "itemName": "【公式】＼楽天1位 3冠／ ULTRABUSTER ウルトラバスター カビ取り クリーナー 最強 プロ仕様 カビ対策 パッキン 排水溝 風呂 洗面所 キッチン カビ取り剤 カビ取りスプレー カビが取れる 洗剤 梅雨 こすらず落ちる 殺菌 除菌 水まわり カビ ぬめり 黒ずみ",
     "price": 4980,
@@ -2622,23 +2606,22 @@
     "avgRank": 17.0
    },
    {
-    "rank": 23,
-    "itemCode": "hoconico:10000005",
-    "itemName": "【公式】モルクリアプロ カビ取り剤 カビ取りスプレー 超強力 業務用並みの威力！ ゴムパッキン 窓枠 お風呂 壁紙 天井 黒カビ 赤カビ 日本製 99.99%除菌 安全性検証済 プロも使う劇落ちカビ取り剤 / ホテルやクリニックでも活躍！ Mol clear Pro",
-    "price": 6980,
-    "rating": 4.13,
-    "reviews": 231,
-    "shopName": "ホコニコ楽天市場店",
-    "shopCode": "hoconico",
-    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/hoconico/cabinet/09740258/mol/molclear_sm03.jpg?_ex=300x300",
-    "url": "https://hb.afl.rakuten.co.jp/hgc/g00ueqho.nrqgicf9.g00ueqho.nrqgjbc1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhoconico%2Fmolclearpro%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
-    "exclude": "法規或安全疑慮",
+    "rank": 22,
+    "itemCode": "rakuten24:11224272",
+    "itemName": "【1種類を選べる】レノア 超消臭 柔軟剤 特大 詰め替え(745ml×6セット)【レノア超消臭】[液体 大容量]",
+    "price": 4748,
+    "rating": 4.7,
+    "reviews": 390,
+    "shopName": "楽天24",
+    "shopCode": "rakuten24",
+    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/171/405171.jpg?_ex=300x300",
+    "url": "https://hb.afl.rakuten.co.jp/hgc/g00r136o.nrqgi941.g00r136o.nrqgjce3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F405171%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "daysOn": 14,
-    "bestRank": 10,
-    "avgRank": 17.1
+    "bestRank": 12,
+    "avgRank": 19.1
    },
    {
-    "rank": 24,
+    "rank": 23,
     "itemCode": "rakuten24:11148571",
     "itemName": "【1種類を選べる】ハミング 消臭実感 柔軟剤 つめかえ 梱販売用(4袋入)【ハミング】",
     "price": 4969,
@@ -2653,7 +2636,38 @@
     "avgRank": 19.5
    },
    {
+    "rank": 24,
+    "itemCode": "rakuten24:11148575",
+    "itemName": "【1種類を選べる】アタックZERO 洗濯洗剤 ワンハンド 本体(380g×4セット)【アタックZERO】",
+    "price": 2579,
+    "rating": 4.64,
+    "reviews": 779,
+    "shopName": "楽天24",
+    "shopCode": "rakuten24",
+    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/956/404956.jpg?_ex=300x300",
+    "url": "https://hb.afl.rakuten.co.jp/hgc/g00r136o.nrqgi941.g00r136o.nrqgjce3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F404956%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
+    "daysOn": 14,
+    "bestRank": 12,
+    "avgRank": 21.6
+   },
+   {
     "rank": 25,
+    "itemCode": "masam1963:10000020",
+    "itemName": "ピエール ダルジャン ラベンダーの香り 正規品 300g 大掃除 便利グッズ 多目的 洗剤 オーガニック 万能クリーナー 無添加洗剤 お風呂 掃除 グッズ 水垢 クリーナー 鏡うろことり 掃除洗剤 マルチクリーナー 換気扇掃除 ガスコンロ 油 汚れ 落とし キッチン シンク 焦げ落とし",
+    "price": 3300,
+    "rating": 4.22,
+    "reviews": 571,
+    "shopName": "Pierre",
+    "shopCode": "masam1963",
+    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/masam1963/cabinet/09239711/la1c.jpg?_ex=300x300",
+    "url": "https://hb.afl.rakuten.co.jp/hgc/g00tml8o.nrqgi33a.g00tml8o.nrqgj784/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmasam1963%2Fpd-302%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
+    "exclude": "洗碗精・清潔劑",
+    "daysOn": 13,
+    "bestRank": 1,
+    "avgRank": 1.5
+   },
+   {
+    "rank": 26,
     "itemCode": "rakuten24:11279561",
     "itemName": "【1種類を選べる】 アリエール 洗濯洗剤 液体 詰め替え(1950g)【アリエール 液体】",
     "price": 4125,
@@ -2665,10 +2679,26 @@
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00r136o.nrqgi941.g00r136o.nrqgjce3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F405421%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "daysOn": 13,
     "bestRank": 6,
-    "avgRank": 15.1
+    "avgRank": 14.8
    },
    {
-    "rank": 26,
+    "rank": 27,
+    "itemCode": "hoconico:10000005",
+    "itemName": "【公式】モルクリアプロ カビ取り剤 カビ取りスプレー 超強力 業務用並みの威力！ ゴムパッキン 窓枠 お風呂 壁紙 天井 黒カビ 赤カビ 日本製 99.99%除菌 安全性検証済 プロも使う劇落ちカビ取り剤 / ホテルやクリニックでも活躍！ Mol clear Pro",
+    "price": 6980,
+    "rating": 4.13,
+    "reviews": 231,
+    "shopName": "ホコニコ楽天市場店",
+    "shopCode": "hoconico",
+    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/hoconico/cabinet/09740258/mol/molclear_sm03.jpg?_ex=300x300",
+    "url": "https://hb.afl.rakuten.co.jp/hgc/g00ueqho.nrqgicf9.g00ueqho.nrqgjbc1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhoconico%2Fmolclearpro%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
+    "exclude": "法規或安全疑慮",
+    "daysOn": 13,
+    "bestRank": 10,
+    "avgRank": 17.5
+   },
+   {
+    "rank": 28,
     "itemCode": "rakuten24:11223013",
     "itemName": "さらさ 柔軟剤 詰め替え 超特大(1350ml*6袋セット)【さらさ】",
     "price": 8890,
@@ -2683,22 +2713,7 @@
     "avgRank": 21.2
    },
    {
-    "rank": 27,
-    "itemCode": "rakuten24:11148575",
-    "itemName": "【1種類を選べる】アタックZERO 洗濯洗剤 ワンハンド 本体(380g×4セット)【アタックZERO】",
-    "price": 2579,
-    "rating": 4.64,
-    "reviews": 779,
-    "shopName": "楽天24",
-    "shopCode": "rakuten24",
-    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/956/404956.jpg?_ex=300x300",
-    "url": "https://hb.afl.rakuten.co.jp/hgc/g00r136o.nrqgi941.g00r136o.nrqgjce3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F404956%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
-    "daysOn": 13,
-    "bestRank": 12,
-    "avgRank": 21.5
-   },
-   {
-    "rank": 28,
+    "rank": 29,
     "itemCode": "rakuten24:11148566",
     "itemName": "【1種類を選べる】キュキュット 食器用洗剤 つめかえ用 ジャンボサイズ 梱販売用(1250ml×6本入)【キュキュット】",
     "price": 5286,
@@ -2714,36 +2729,20 @@
     "avgRank": 22.3
    },
    {
-    "rank": 29,
-    "itemCode": "masam1963:10000020",
-    "itemName": "ピエール ダルジャン ラベンダーの香り 正規品 300g 大掃除 便利グッズ 多目的 洗剤 オーガニック 万能クリーナー 無添加洗剤 お風呂 掃除 グッズ 水垢 クリーナー 鏡うろことり 掃除洗剤 マルチクリーナー 換気扇掃除 ガスコンロ 油 汚れ 落とし キッチン シンク 焦げ落とし",
-    "price": 3300,
-    "rating": 4.22,
-    "reviews": 571,
-    "shopName": "Pierre",
-    "shopCode": "masam1963",
-    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/masam1963/cabinet/09239711/la1c.jpg?_ex=300x300",
-    "url": "https://hb.afl.rakuten.co.jp/hgc/g00tml8o.nrqgi33a.g00tml8o.nrqgj784/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmasam1963%2Fpd-302%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
-    "exclude": "洗碗精・清潔劑",
-    "daysOn": 12,
-    "bestRank": 1,
-    "avgRank": 1.3
-   },
-   {
     "rank": 30,
-    "itemCode": "kanfudo:10000333",
-    "itemName": "【楽天倉庫発送】正規品 ピエールダルジャン 300g 4種類から選べる フランス製 多目的クリーナー マルチクリーナー 固形洗剤 天然成分",
-    "price": 2980,
-    "rating": 4.0,
-    "reviews": 51,
+    "itemCode": "kanfudo:10000258",
+    "itemName": "【正規品】ピエールダルジャン 300g 全6種 選べる 限定ローズ 限定オリエンタルパフューム フランス製 マルチクリーナー 多目的クリーナー 固形洗剤 天然成分",
+    "price": 2880,
+    "rating": 4.33,
+    "reviews": 94,
     "shopName": "KANFUDO",
     "shopCode": "kanfudo",
-    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/kanfudo/cabinet/12702040/13087856/main_0001.jpg?_ex=300x300",
-    "url": "https://hb.afl.rakuten.co.jp/hgc/g00urpwo.nrqgi14f.g00urpwo.nrqgj52d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkanfudo%2Fkanfudo174-2%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
+    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/kanfudo/cabinet/12702040/13087856/main_01.jpg?_ex=300x300",
+    "url": "https://hb.afl.rakuten.co.jp/hgc/g00urpwo.nrqgi14f.g00urpwo.nrqgj52d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkanfudo%2Fkanfudo174-1%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "exclude": "洗碗精・清潔劑",
-    "daysOn": 12,
-    "bestRank": 8,
-    "avgRank": 15.3
+    "daysOn": 11,
+    "bestRank": 3,
+    "avgRank": 15.9
    }
   ],
   "bath": [
@@ -2761,7 +2760,7 @@
     "exclude": "浴室五金・收納",
     "daysOn": 30,
     "bestRank": 1,
-    "avgRank": 2.4
+    "avgRank": 2.6
    },
    {
     "rank": 2,
@@ -2807,7 +2806,7 @@
     "exclude": "浴室五金・收納",
     "daysOn": 30,
     "bestRank": 1,
-    "avgRank": 4.8
+    "avgRank": 5.0
    },
    {
     "rank": 5,
@@ -2822,7 +2821,7 @@
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00tm6bo.nrqgi20e.g00tm6bo.nrqgjf50/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flibertylife%2F201019-2%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "daysOn": 30,
     "bestRank": 5,
-    "avgRank": 11.2
+    "avgRank": 10.7
    },
    {
     "rank": 6,
@@ -2837,8 +2836,8 @@
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00s7h3o.nrqgi884.g00s7h3o.nrqgj08a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsinkatec%2Fhu_shair_catcher%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "exclude": "浴室五金・收納",
     "daysOn": 30,
-    "bestRank": 8,
-    "avgRank": 15.1
+    "bestRank": 9,
+    "avgRank": 15.5
    },
    {
     "rank": 7,
@@ -2854,7 +2853,7 @@
     "exclude": "浴室五金・收納",
     "daysOn": 29,
     "bestRank": 3,
-    "avgRank": 11.8
+    "avgRank": 11.7
    },
    {
     "rank": 8,
@@ -2869,7 +2868,7 @@
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00tfoyo.nrqgi7c0.g00tfoyo.nrqgj8d2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftora1983%2Fod%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "exclude": "浴室五金・收納",
     "daysOn": 29,
-    "bestRank": 6,
+    "bestRank": 7,
     "avgRank": 12.7
    },
    {
@@ -2886,7 +2885,7 @@
     "exclude": "浴室五金・收納",
     "daysOn": 28,
     "bestRank": 6,
-    "avgRank": 13.7
+    "avgRank": 13.9
    },
    {
     "rank": 10,
@@ -2899,9 +2898,9 @@
     "shopCode": "auc-epsomsalt",
     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/auc-epsomsalt/cabinet/sma_original/86.jpg?_ex=300x300",
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00r4tyo.nrqgib65.g00r4tyo.nrqgj340/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fauc-epsomsalt%2F10000212%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
-    "daysOn": 26,
+    "daysOn": 27,
     "bestRank": 1,
-    "avgRank": 6.3
+    "avgRank": 6.1
    },
    {
     "rank": 11,
@@ -2917,26 +2916,10 @@
     "exclude": "浴室五金・收納",
     "daysOn": 26,
     "bestRank": 9,
-    "avgRank": 18.7
+    "avgRank": 19.0
    },
    {
     "rank": 12,
-    "itemCode": "lekeke:10000143",
-    "itemName": "ソープディスペンサー 自動 泡 液体 ディスペンサー 充電式 ステンレス鋼製 ABS オートディスペンサー ハンドソープディスペンサー ノータッチ 吐出量2段階調整 300ml おしゃれ コンパクト 小型 詰め替え IPX5防水 洗面所 キッチン 1年保証",
-    "price": 2960,
-    "rating": 4.63,
-    "reviews": 3438,
-    "shopName": "Lococo",
-    "shopCode": "lekeke",
-    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/lekeke/cabinet/09135325/09143874/10938095/1-1.jpg?_ex=300x300",
-    "url": "https://hb.afl.rakuten.co.jp/hgc/g00u9cmo.nrqgic45.g00u9cmo.nrqgj42f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flekeke%2Fx20%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
-    "exclude": "浴室五金・收納",
-    "daysOn": 25,
-    "bestRank": 3,
-    "avgRank": 6.2
-   },
-   {
-    "rank": 13,
     "itemCode": "sleepdays:10000013",
     "itemName": "BARTH 中性重炭酸入浴剤 90錠 120錠 バース【公式店】送料無料 | ギフト プレゼント 女性 男性 美肌 重炭酸 炭酸入浴剤 高級 リラックス 温泉 無香料 塩素除去 肩こり 冷え症 薬用 お風呂 保湿 大容量 クリスマス 最強配送",
     "price": 6600,
@@ -2948,7 +2931,23 @@
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00sk3uo.nrqgi1b5.g00sk3uo.nrqgj886/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsleepdays%2F20000003%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "daysOn": 25,
     "bestRank": 4,
-    "avgRank": 15.8
+    "avgRank": 15.1
+   },
+   {
+    "rank": 13,
+    "itemCode": "lekeke:10000143",
+    "itemName": "ソープディスペンサー 自動 泡 液体 ディスペンサー 充電式 ステンレス鋼製 ABS オートディスペンサー ハンドソープディスペンサー ノータッチ 吐出量2段階調整 300ml おしゃれ コンパクト 小型 詰め替え IPX5防水 洗面所 キッチン 1年保証",
+    "price": 2960,
+    "rating": 4.63,
+    "reviews": 3438,
+    "shopName": "Lococo",
+    "shopCode": "lekeke",
+    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/lekeke/cabinet/09135325/09143874/10938095/1-1.jpg?_ex=300x300",
+    "url": "https://hb.afl.rakuten.co.jp/hgc/g00u9cmo.nrqgic45.g00u9cmo.nrqgj42f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flekeke%2Fx20%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
+    "exclude": "浴室五金・收納",
+    "daysOn": 24,
+    "bestRank": 3,
+    "avgRank": 6.2
    },
    {
     "rank": 14,
@@ -2962,9 +2961,9 @@
     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/mk-corporation/cabinet/06071192/rack_l/rack_l_01.jpg?_ex=300x300",
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00t4mko.nrqgib35.g00t4mko.nrqgj1de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmk-corporation%2Frack-big%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "exclude": "浴室五金・收納",
-    "daysOn": 24,
+    "daysOn": 23,
     "bestRank": 11,
-    "avgRank": 20.2
+    "avgRank": 20.1
    },
    {
     "rank": 15,
@@ -2979,25 +2978,10 @@
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00tgejo.nrqgic22.g00tgejo.nrqgjd90/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhappymag%2F2set-epsopia-600%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "daysOn": 22,
     "bestRank": 4,
-    "avgRank": 15.2
+    "avgRank": 15.8
    },
    {
     "rank": 16,
-    "itemCode": "ennshopstore:10000072",
-    "itemName": "【美容師監修＆99%塩素除去】 シャワーヘッド マイクロナノバブル 塩素除去 18億9000万個美容泡 90%節水 シャワーヘッド 水圧 強い水量 6つのモード 手元止水 ミスト 保湿 保温 増圧 シャワーヘッド 節水 毛穴 汚れ除去 美肌美髪 取付簡単 国際汎用基準G1/2",
-    "price": 6090,
-    "rating": 4.51,
-    "reviews": 3451,
-    "shopName": "Rakuhome",
-    "shopCode": "ennshopstore",
-    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/ennshopstore/cabinet/b1hs13/b1hs13_28yi_zt.jpg?_ex=300x300",
-    "url": "https://hb.afl.rakuten.co.jp/hgc/g00ubfso.nrqgia2c.g00ubfso.nrqgj3e5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fennshopstore%2Fb1hs13%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
-    "daysOn": 21,
-    "bestRank": 4,
-    "avgRank": 13.6
-   },
-   {
-    "rank": 17,
     "itemCode": "miraiblue:10000056",
     "itemName": "ミラブルEx シャワーヘッド 本体 正規品 公式 プレゼント",
     "price": 38500,
@@ -3009,7 +2993,22 @@
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00ukq8o.nrqgi33c.g00ukq8o.nrqgjbd0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmiraiblue%2Fj00000235%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "daysOn": 21,
     "bestRank": 6,
-    "avgRank": 19.5
+    "avgRank": 18.9
+   },
+   {
+    "rank": 17,
+    "itemCode": "ennshopstore:10000072",
+    "itemName": "【美容師監修＆99%塩素除去】 シャワーヘッド マイクロナノバブル 塩素除去 18億9000万個美容泡 90%節水 シャワーヘッド 水圧 強い水量 6つのモード 手元止水 ミスト 保湿 保温 増圧 シャワーヘッド 節水 毛穴 汚れ除去 美肌美髪 取付簡単 国際汎用基準G1/2",
+    "price": 6090,
+    "rating": 4.51,
+    "reviews": 3451,
+    "shopName": "Rakuhome",
+    "shopCode": "ennshopstore",
+    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/ennshopstore/cabinet/b1hs13/b1hs13_28yi_zt.jpg?_ex=300x300",
+    "url": "https://hb.afl.rakuten.co.jp/hgc/g00ubfso.nrqgia2c.g00ubfso.nrqgj3e5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fennshopstore%2Fb1hs13%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
+    "daysOn": 20,
+    "bestRank": 4,
+    "avgRank": 13.1
    },
    {
     "rank": 18,
@@ -3024,7 +3023,7 @@
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00qpfro.nrqgib4f.g00qpfro.nrqgj659/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fganentonya%2Fbathsalt-pink-wakeari-0302%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "daysOn": 19,
     "bestRank": 10,
-    "avgRank": 20.6
+    "avgRank": 21.5
    },
    {
     "rank": 19,
@@ -3040,7 +3039,7 @@
     "exclude": "浴室五金・收納",
     "daysOn": 18,
     "bestRank": 14,
-    "avgRank": 21.4
+    "avgRank": 21.7
    },
    {
     "rank": 20,
@@ -3072,10 +3071,25 @@
     "exclude": "浴室五金・收納",
     "daysOn": 17,
     "bestRank": 14,
-    "avgRank": 22.8
+    "avgRank": 23.3
    },
    {
     "rank": 22,
+    "itemCode": "koyama-p:10012324",
+    "itemName": "【お好きな香り3点】クナイプ バスソルト 850g×3個",
+    "price": 6480,
+    "rating": 4.78,
+    "reviews": 860,
+    "shopName": "ヘルスケア　コヤマ",
+    "shopCode": "koyama-p",
+    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/koyama-p/cabinet/seiatsu/2/osukinakaori16.jpg?_ex=300x300",
+    "url": "https://hb.afl.rakuten.co.jp/hgc/g00pzczo.nrqgi2ab.g00pzczo.nrqgj030/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkoyama-p%2F4580294set4%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
+    "daysOn": 16,
+    "bestRank": 13,
+    "avgRank": 18.9
+   },
+   {
+    "rank": 23,
     "itemCode": "ears:10002617",
     "itemName": "アズマジック 浴室用ソフトブラシ 風呂掃除 浴室 掃除用 クリーニング BT763　本倉庫",
     "price": 3580,
@@ -3089,21 +3103,6 @@
     "daysOn": 15,
     "bestRank": 3,
     "avgRank": 14.9
-   },
-   {
-    "rank": 23,
-    "itemCode": "koyama-p:10012324",
-    "itemName": "【お好きな香り3点】クナイプ バスソルト 850g×3個",
-    "price": 6480,
-    "rating": 4.78,
-    "reviews": 860,
-    "shopName": "ヘルスケア　コヤマ",
-    "shopCode": "koyama-p",
-    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/koyama-p/cabinet/seiatsu/2/osukinakaori16.jpg?_ex=300x300",
-    "url": "https://hb.afl.rakuten.co.jp/hgc/g00pzczo.nrqgi2ab.g00pzczo.nrqgj030/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkoyama-p%2F4580294set4%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
-    "daysOn": 15,
-    "bestRank": 13,
-    "avgRank": 18.6
    },
    {
     "rank": 24,
@@ -3138,37 +3137,21 @@
    },
    {
     "rank": 26,
-    "itemCode": "japan-star:10000008",
-    "itemName": "【ナノバブル数12億個以上】ナノフェミラスプラス シャワーヘッド 上位モデル 【公式ストア】 ジャパンスター JAPAN STAR 日本製 東大阪 水流切替 ナノバブル 塩素除去 マイクロナノバブル 頭皮ケア 美肌 洗浄 節水節約 お風呂掃除 軽量設計 【楽天ランキング1位獲得】",
-    "price": 14900,
-    "rating": 4.44,
-    "reviews": 1296,
-    "shopName": "JAPANSTAR",
-    "shopCode": "japan-star",
-    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/japan-star/cabinet/08394583/nf2507_s01j.jpg?_ex=300x300",
-    "url": "https://hb.afl.rakuten.co.jp/hgc/g00u31qo.nrqgiaff.g00u31qo.nrqgj621/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjapan-star%2Fnano_femiras_plus%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
+    "itemCode": "ganentonya:10000166",
+    "itemName": "【値下げ】国産 エプソムソルト【10kg/100回分/1回40円】入浴剤 レビュー数が人気の証！マグネシウム風呂 最上級グレード100% 計量スプーン付き【送料無料】保湿 プレゼント ギフト（自然派入浴剤 バスソルト メーカー直営店 アースコンシャス）",
+    "price": 3980,
+    "rating": 4.67,
+    "reviews": 5755,
+    "shopName": "アースコンシャス楽天市場店",
+    "shopCode": "ganentonya",
+    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/ganentonya/cabinet/00973047/epsomsalt/bs-710-2.jpg?_ex=300x300",
+    "url": "https://hb.afl.rakuten.co.jp/hgc/g00qpfro.nrqgib4f.g00qpfro.nrqgj659/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fganentonya%2Fsl-370%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "daysOn": 13,
-    "bestRank": 14,
-    "avgRank": 19.4
+    "bestRank": 15,
+    "avgRank": 21.2
    },
    {
     "rank": 27,
-    "itemCode": "livingut:10209620",
-    "itemName": "風呂ふた シャッター Ag抗菌 日本製 奥行65～80cm 幅80～160cm （ 風呂蓋 風呂フタ 風呂 ふた シャッタータイプ 抗菌 防カビ シャッター式 お風呂のふた 保温 軽量 75×140 L14 75×150 L15 75×160 L16 ）",
-    "price": 2780,
-    "rating": 4.65,
-    "reviews": 377,
-    "shopName": "リビングート　楽天市場店",
-    "shopCode": "livingut",
-    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/livingut/cabinet/maker_mie2/uni445414.jpg?_ex=300x300",
-    "url": "https://hb.afl.rakuten.co.jp/hgc/g00q728o.nrqgi7da.g00q728o.nrqgj7d3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flivingut%2Funi445414%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
-    "exclude": "浴室五金・收納",
-    "daysOn": 13,
-    "bestRank": 8,
-    "avgRank": 19.5
-   },
-   {
-    "rank": 28,
     "itemCode": "auc-risecreation:10004961",
     "itemName": "【20%OFF★12/2 23:59迄】 最大1年保証 オート ソープディスペンサー 自動 泡 充電式 ステンレス 陶器 ガラス ハンドソープ ボトル 大容量 液体 詰め替えボトル ポンプ式 手動 かわいい 北欧風 キッチン シンプル 高級",
     "price": 2980,
@@ -3184,19 +3167,35 @@
     "avgRank": 18.8
    },
    {
-    "rank": 29,
-    "itemCode": "ganentonya:10000166",
-    "itemName": "【値下げ】国産 エプソムソルト【10kg/100回分/1回40円】入浴剤 レビュー数が人気の証！マグネシウム風呂 最上級グレード100% 計量スプーン付き【送料無料】保湿 プレゼント ギフト（自然派入浴剤 バスソルト メーカー直営店 アースコンシャス）",
-    "price": 3980,
-    "rating": 4.67,
-    "reviews": 5755,
-    "shopName": "アースコンシャス楽天市場店",
-    "shopCode": "ganentonya",
-    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/ganentonya/cabinet/00973047/epsomsalt/bs-710-2.jpg?_ex=300x300",
-    "url": "https://hb.afl.rakuten.co.jp/hgc/g00qpfro.nrqgib4f.g00qpfro.nrqgj659/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fganentonya%2Fsl-370%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
+    "rank": 28,
+    "itemCode": "japan-star:10000008",
+    "itemName": "【ナノバブル数12億個以上】ナノフェミラスプラス シャワーヘッド 上位モデル 【公式ストア】 ジャパンスター JAPAN STAR 日本製 東大阪 水流切替 ナノバブル 塩素除去 マイクロナノバブル 頭皮ケア 美肌 洗浄 節水節約 お風呂掃除 軽量設計 【楽天ランキング1位獲得】",
+    "price": 14900,
+    "rating": 4.44,
+    "reviews": 1296,
+    "shopName": "JAPANSTAR",
+    "shopCode": "japan-star",
+    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/japan-star/cabinet/08394583/nf2507_s01j.jpg?_ex=300x300",
+    "url": "https://hb.afl.rakuten.co.jp/hgc/g00u31qo.nrqgiaff.g00u31qo.nrqgj621/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjapan-star%2Fnano_femiras_plus%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
     "daysOn": 12,
-    "bestRank": 15,
-    "avgRank": 21.3
+    "bestRank": 14,
+    "avgRank": 19.6
+   },
+   {
+    "rank": 29,
+    "itemCode": "livingut:10209620",
+    "itemName": "風呂ふた シャッター Ag抗菌 日本製 奥行65～80cm 幅80～160cm （ 風呂蓋 風呂フタ 風呂 ふた シャッタータイプ 抗菌 防カビ シャッター式 お風呂のふた 保温 軽量 75×140 L14 75×150 L15 75×160 L16 ）",
+    "price": 2780,
+    "rating": 4.65,
+    "reviews": 377,
+    "shopName": "リビングート　楽天市場店",
+    "shopCode": "livingut",
+    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/livingut/cabinet/maker_mie2/uni445414.jpg?_ex=300x300",
+    "url": "https://hb.afl.rakuten.co.jp/hgc/g00q728o.nrqgi7da.g00q728o.nrqgj7d3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flivingut%2Funi445414%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
+    "exclude": "浴室五金・收納",
+    "daysOn": 12,
+    "bestRank": 8,
+    "avgRank": 20.3
    },
    {
     "rank": 30,
