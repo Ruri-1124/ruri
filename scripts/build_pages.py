@@ -238,6 +238,7 @@ def main():
             f.write(articles_html(arts))
         urls.append(("articles/", "weekly", "0.7"))
         urls += [(f"articles/{a['slug']}/", "monthly", "0.7") for a in arts]
+    if os.path.isfile(os.path.join(ROOT, "about", "index.html")): urls.append(("about/", "monthly", "0.5"))
     urls += [("privacy.html", "yearly", "0.2")]
     with open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8") as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n')

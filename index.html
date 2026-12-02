@@ -487,6 +487,11 @@
   .dnote img { position: absolute; left: 10px; top: 50%; transform: translateY(-50%); width: 46px; height: 46px; }
   .dnote b { display: block; font-family: var(--latin); font-style: italic; font-weight: 400; color: var(--ruri); font-size: 13px; }
   /* 功能列 */
+  .boot { display: grid; justify-items: center; gap: 10px; padding: 18vh 0 30vh; color: var(--muted); font-size: 14px; }
+  .boot img { animation: bootb 1.2s ease-in-out infinite; }
+  .boot span { width: 120px; height: 4px; border-radius: 4px; background: linear-gradient(90deg, var(--line) 0 30%, #B05C6B 30% 60%, var(--line) 60%); background-size: 200% 100%; animation: bootl 1.1s linear infinite; }
+  @keyframes bootb { 50% { transform: translateY(-6px); } }
+  @keyframes bootl { to { background-position: -200% 0; } }
   .dfeats { display: flex; align-items: flex-start; justify-content: center; gap: clamp(18px, 5vw, 64px); padding: 26px 0 8px; }
   .dfeats a, .dfeats button { border: 0; background: none; cursor: pointer; text-decoration: none; color: #6A5554; text-align: center; font-size: 14px; display: grid; justify-items: center; gap: 2px; font: inherit; }
   .dfeats > * { display: grid; align-content: start; justify-items: center; line-height: 1.5; padding: 0; }
@@ -657,14 +662,14 @@
 <div class="shade" id="dshade" hidden></div>
 <aside class="drawer" id="drawer" aria-label="分類選單" hidden></aside>
 
-<main class="wrap" id="view" aria-live="polite"></main>
+<main class="wrap" id="view" aria-live="polite"><div class="boot"><img src="logo-bird.png" alt="" width="72" height="72"><p>今天的日韓熱賣整理中⋯</p><span></span></div></main>
 
 <footer>
   <div class="wrap">
     <div class="fb" id="fb"><b>這個網站對你有幫助嗎？</b><button type="button" class="chip" data-fb="good">👍 有幫助</button><button type="button" class="chip" data-fb="bad">👎 不太好用</button></div>
     排行資料來自日本樂天市場，每天台灣時間早上 6 點左右自動更新；上榜過的商品會保留在資料庫裡。價格為日本售價，台幣以 1 日圓 ≈ 0.21 台幣估算。
     膚質與需求標籤由商品說明的關鍵字自動判斷，僅供參考。「在蝦皮搜尋」、「台灣樂天找找」會帶你到該平台的搜尋結果，台灣不一定有販售，請確認賣家與商品內容後再購買。
-    本站使用 Google Analytics 匿名統計瀏覽人數與點擊次數。用 Google 帳號登入是自由選擇的，登入後只用來同步你的收藏，詳見<a href="privacy.html">隱私權說明</a>。<br>各分類排行一覽：<a href="rankings/">排行一覽</a>・<a href="japan-makeup/">日本彩妝</a>・<a href="japan-skincare/">日本保養</a>・<a href="japan-hair/">日本髮品</a>・<a href="japan-body/">身體・沐浴</a>・<a href="japan-daily/">日用品</a>・<a href="japan-beauty-devices/">美容家電</a>・<a href="korea-beauty/">韓國美妝</a>・<a href="beauty-awards/">美妝大賞</a>・<a href="creators/">達人推薦</a>・<a href="articles/">文章</a>。本站含蝦皮、樂天、Olive Young 聯盟連結，透過連結購買，本站可能獲得分潤。本站內容為商品資訊整理，不代表療效。
+    本站使用 Google Analytics 匿名統計瀏覽人數與點擊次數。用 Google 帳號登入是自由選擇的，登入後只用來同步你的收藏，詳見<a href="privacy.html">隱私權說明</a>。<br>各分類排行一覽：<a href="rankings/">排行一覽</a>・<a href="japan-makeup/">日本彩妝</a>・<a href="japan-skincare/">日本保養</a>・<a href="japan-hair/">日本髮品</a>・<a href="japan-body/">身體・沐浴</a>・<a href="japan-daily/">日用品</a>・<a href="japan-beauty-devices/">美容家電</a>・<a href="korea-beauty/">韓國美妝</a>・<a href="beauty-awards/">美妝大賞</a>・<a href="creators/">達人推薦</a>・<a href="articles/">文章</a>・<a href="about/">關於 ruri</a>。本站含蝦皮、樂天、Olive Young 聯盟連結，透過連結購買，本站可能獲得分潤。本站內容為商品資訊整理，不代表療效。
     <br><br><b>免責聲明</b>：本站只整理公開的排行與商品資訊，不販售任何商品，也不是任何品牌或購物平台的官方網站。商品的販售、運送、退換貨與售後服務由各購物平台與賣家負責。DOKODEMO 等日本直送商品屬於海外購物，需依台灣進口與關稅相關規定，也可能無法在台灣退換貨。購買前請確認商品的規格、電壓、成分與適用對象，使用時請依包裝標示與說明書；有疾病、懷孕、過敏體質或其他疑慮時，請先諮詢醫師或專業人員。因購買或使用第三方商品所生的問題，請洽販售平台、賣家或品牌處理。
   </div>
 </footer>
@@ -1210,19 +1215,21 @@
   });
 
   async function loadData() {
-    const get = p => fetch(p, { cache: "no-store" }).then(r => r.ok ? r.json() : null).catch(() => null);
-    const [latest, month, labels, creators, oy, details, archive, experts, exFound] = await Promise.all([
+    // 加速（2026-12-02）：所有資料同時下載；用 no-cache（沒更新的檔案瀏覽器直接用快取，只問一下伺服器有沒有新版）；
+    // 最大的 types.json（品項排行）不等它，先把網站畫出來，下載完再補上
+    const get = p => fetch(p, { cache: "no-cache" }).then(r => r.ok ? r.json() : null).catch(() => null);
+    TYPES_P = get("data/types.json");
+    const [latest, month, labels, creators, oy, details, archive, experts, exFound, yt, twr, dkd, aw, awFound, shops, krItems, oyBrands, feat, arts] = await Promise.all([
       get("data/latest.json"), get("data/month.json"), get("data/labels.json"), get("data/creators.json"),
       get("data/oliveyoung.json"), get("data/details.json"), get("data/products.json"),
-      get("data/experts.json"), get("data/experts_items.json")
+      get("data/experts.json"), get("data/experts_items.json"),
+      get("data/youtube.json"), get("data/tw_rakuten.json"), get("data/dokodemo.json"), get("data/awards.json"),
+      get("data/awards_items.json"), get("data/shops.json"), get("data/kr_items.json"), get("data/oy_brands.json"),
+      get("data/feature.json"), get("data/articles.json")
     ]);
-    YT = await get("data/youtube.json") || YT;
-    TWR = await get("data/tw_rakuten.json") || TWR;
-    DKD = await get("data/dokodemo.json") || DKD;
-    AWARDS = await get("data/awards.json") || AWARDS;
-    const [types, awFound, shops, krItems, oyBrands] = await Promise.all([get("data/types.json"), get("data/awards_items.json"), get("data/shops.json"), get("data/kr_items.json"), get("data/oy_brands.json")]);
-    FEATURE = await get("data/feature.json");
-    ARTICLES = ((await get("data/articles.json")) || {}).articles || [];
+    YT = yt || YT; TWR = twr || TWR; DKD = dkd || DKD; AWARDS = aw || AWARDS;
+    FEATURE = feat;
+    ARTICLES = (arts || {}).articles || [];
     OYB = (oyBrands && oyBrands.brands) || [];
     const EXRAW = { experts, exFound };
     if (!latest) throw new Error("no data");
@@ -1236,14 +1243,6 @@
         const group = Object.keys(a.groups).find(g => g !== "beauty") || Object.keys(a.groups)[0];
         ARCHIVE[code] = { ...toItem({ ...a.item, itemCode: code, rank: null }, group), history: a };
       }
-    }
-    // 品項排行：每個品項自己的樂天排行（腮紅排行、化妝水排行⋯），商品數比較多
-    for (const [key, t] of Object.entries((types && types.types) || {})) {
-      const tdef = ITYPES.find(x => x.key === key);
-      const tgroup = { "彩妝": "makeup", "保養": "skincare", "髮品": "hair", "美容家電": "device", "日用品": "laundry", "身體": "bath" }[tdef && tdef.cat];
-      TYPE_ITEMS[key] = (t.items || []).map(r => { const p = toItem(r, (r.root === "beauty" || !CAT[r.root]) && tgroup ? tgroup : r.root); p.typeRank = r.gone ? null : r.rank; if (r.gone) { p.typeGone = true; p.rank = 1000 + (r.rank || 0); } if (!(LABELS[r.itemCode] || {}).type) setType(p, key, r.itemName); return p; })
-        .filter(p => !p.exclude);
-      TYPE_ITEMS[key].forEach(p => { if (!BY_CODE[p.id]) BY_CODE[p.id] = p; });
     }
     // 韓國美妝補充商品：日本樂天上「韓国コスメ」各品項評價最多的商品（只出現在韓國美妝區）
     for (const [key, t] of Object.entries((krItems && krItems.types) || {})) {
@@ -1281,6 +1280,19 @@
       return awItem(a, found);
     });
     AW_ITEMS.forEach(p => { if (p.linked) AW_BY_CODE[p.linked] = p.award.awards; });
+  }
+  // 品項排行（types.json，檔案最大，網站畫出來之後才載入）
+  function applyTypes(types) {
+      // 品項排行：每個品項自己的樂天排行（腮紅排行、化妝水排行⋯），商品數比較多
+      for (const [key, t] of Object.entries((types && types.types) || {})) {
+        const tdef = ITYPES.find(x => x.key === key);
+        const tgroup = { "彩妝": "makeup", "保養": "skincare", "髮品": "hair", "美容家電": "device", "日用品": "laundry", "身體": "bath" }[tdef && tdef.cat];
+        TYPE_ITEMS[key] = (t.items || []).map(r => { const p = toItem(r, (r.root === "beauty" || !CAT[r.root]) && tgroup ? tgroup : r.root); p.typeRank = r.gone ? null : r.rank; if (r.gone) { p.typeGone = true; p.rank = 1000 + (r.rank || 0); } if (!(LABELS[r.itemCode] || {}).type) setType(p, key, r.itemName); return p; })
+          .filter(p => !p.exclude);
+        TYPE_ITEMS[key].forEach(p => { if (!BY_CODE[p.id]) BY_CODE[p.id] = p; });
+      }
+    for (const id of Object.keys(FAVS)) { const now = BY_CODE[id] || ARCHIVE[id]; if (now) FAVS[id] = stripFav(now); }
+    saveFavs();
   }
   function stripFav(p) { const { history, creator, ...rest } = p; return rest; }
   const isGone = p => !p.isOY && !p.isEx && !p.isAw && !BY_CODE[p.id];
@@ -1720,7 +1732,7 @@
     return `<section class="pagehead"><div><h1>${page.title}</h1><p>${page.desc}</p></div><div class="info">${badge || ""}${info ? `<span>${info}</span>` : ""}</div></section>` + (page.key === "skincare" ? quizBanner("5 題找出膚質，幫你從排行裡挑卸妝到防曬一整套") : "");
   }
   // 排行趨勢標籤：跟 7 天前比（data/history），再看商品資料庫的上榜天數
-  let FEATURE = null, WEEK = null, weekLoading = false, ARTICLES = [];
+  let FEATURE = null, WEEK = null, weekLoading = false, ARTICLES = [], TYPES_P = Promise.resolve(null), TYPES_READY = false;
   function loadWeek() {
     if (WEEK || weekLoading || !LATEST_DAY) return; weekLoading = true;
     const d0 = new Date(LATEST_DAY + "T00:00:00Z");
@@ -2248,7 +2260,7 @@
     { key: "bodycare", label: "身體・沐浴", cat: "身體" }, { key: "daily", label: "日用品", cat: "日用品" }, { key: "device", label: "美容家電", cat: "美容家電" },
     { sep: true },
     { key: "awards", label: "🏆 年度熱門" }, { key: "month", label: "本月熱門" }, { key: "oy", label: "韓國美妝", also: ["kr-makeup", "kr-skincare", "kr-hair", "kr-injp"] },
-    { key: "creators", label: "達人推薦" }, { key: "shops", label: "Hands・無印" }, { href: "articles/", label: "📝 美妝文章" }
+    { key: "creators", label: "達人推薦" }, { key: "shops", label: "Hands・無印" }, { href: "articles/", label: "📝 美妝文章" }, { href: "about/", label: "🐥 關於 ruri" }
   ];
   const CAT_DESC = { "彩妝": "底妝、眼妝、唇彩，日本樂天每天的真實排行", "保養": "卸妝、化妝水、精華、面膜、防曬", "身體": "身體乳、護手霜、沐浴乳、體香、泡澡", "髮品": "洗潤髮、護髮油、造型、頭皮與梳子", "日用品": "洗衣精、柔軟精、牙刷牙膏、雨傘、水壺、環保袋", "美容家電": "吹風機、離子夾、捲髮器" };
   // 某個大分類底下有哪些品項、各有幾件商品（日本商品：分類排行＋品項排行）
@@ -2265,7 +2277,7 @@
     document.getElementById("drawer").innerHTML = `<div class="drawer-head">商品分類<button type="button" id="drawerClose" aria-label="關閉">×</button></div>
       ${NAV.filter(n => n.cat).map(n => `<details class="dgroup"><summary>${esc(n.label)}</summary><div class="dlinks">
         <a class="allc" href="#${n.key}">看${esc(n.label)}全部排行 ›</a>${typeIndex(n.cat).map(({ t, ps }) => `<a href="#${n.key}/${t.key}">${esc(t.label)}</a>`).join("")}</div></details>`).join("")}
-      <div class="dfeat">${NAV.filter(n => n.key && !n.cat).map(n => `<a href="#${n.key}">${esc(n.label)}</a>`).join("")}<a href="#quiz">✎ 膚質小測驗</a><a href="#all">🛍️ 全部商品</a><a href="#fav">♥ 我的最愛</a><a href="articles/">📝 美妝文章</a><a href="rankings/">📊 各分類排行一覽</a></div>`;
+      <div class="dfeat">${NAV.filter(n => n.key && !n.cat).map(n => `<a href="#${n.key}">${esc(n.label)}</a>`).join("")}<a href="#quiz">✎ 膚質小測驗</a><a href="#all">🛍️ 全部商品</a><a href="#fav">♥ 我的最愛</a><a href="articles/">📝 美妝文章</a><a href="rankings/">📊 各分類排行一覽</a><a href="about/">🐥 關於 ruri</a></div>`;
     window.megaHtml = cat => {
       const n = NAV.find(x => x.cat === cat);
       return `<div class="wrap megain"><div><h3>${esc(n.label)}</h3><p>${esc(CAT_DESC[cat] || "")}</p><a class="all" href="#${n.key}">看${esc(n.label)}全部排行 ›</a></div>
@@ -2416,7 +2428,10 @@
   try { if (localStorage.getItem("ruri_fb")) document.getElementById("fb").hidden = true; } catch (err) {}
 
   updateFavCount();
-  loadData().then(() => { buildNav(); fromHash(); }).catch(err => {
+  loadData().then(() => {
+    buildNav(); fromHash();
+    TYPES_P.then(t => { if (!t) return; applyTypes(t); TYPES_READY = true; render(); });
+  }).catch(err => {
     console.error(err);
     document.getElementById("view").innerHTML = '<div class="empty" style="margin-top:24px">資料載入失敗，請稍後重新整理頁面。</div>';
   });
