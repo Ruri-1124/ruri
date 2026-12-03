@@ -1,6 +1,6 @@
 {
  "_說明": "排行前面商品的 YouTube 評測影片（每天最多更新 20 件、每件 14 天重查一次）。",
- "updated": "2026-12-03T01:35+08:00",
+ "updated": "2026-12-04T05:40+08:00",
  "items": {
   "rakuten24:11405676": {
    "date": "2026-11-19",
@@ -2912,6 +2912,213 @@
      "where": "台灣",
      "thumb": "https://i.ytimg.com/vi/sjv5kLAMEEs/mqdefault.jpg",
      "views": 6676
+    }
+   ]
+  },
+  "tsurunishi:10001343": {
+   "date": "2026-12-04",
+   "q": [
+    "ヘアウォーター リペアトリートメント レビュー"
+   ],
+   "videos": []
+  },
+  "tsurunishi:10001342": {
+   "date": "2026-12-04",
+   "q": [
+    "ローズブーケ スムース レビュー"
+   ],
+   "videos": []
+  },
+  "kobe-beauty-labo:10002843": {
+   "date": "2026-12-04",
+   "q": [
+    "ダメージケア ボンディングケア レビュー"
+   ],
+   "videos": []
+  },
+  "shopqueen:10000537": {
+   "date": "2026-12-04",
+   "q": [
+    "エリクシール デーケアレボリューション レビュー"
+   ],
+   "videos": [
+    {
+     "id": "MnDRd1H29No",
+     "title": "【毛穴落ちしない？】エリクシールとコスデコCC、10時間後もキレイ？2026年新作ノーファンデ下地",
+     "channel": "minimaru cosme",
+     "date": "2026-03-24",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/MnDRd1H29No/mqdefault.jpg",
+     "views": 111435
+    },
+    {
+     "id": "7pqoWlBu9LY",
+     "title": "【新色】エリクシールのUV乳液レビュー",
+     "channel": "cosmemory「コスメモリー」",
+     "date": "2026-04-02",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/7pqoWlBu9LY/mqdefault.jpg",
+     "views": 102049
+    },
+    {
+     "id": "sfJ3InBvN9k",
+     "title": "【エリクシール】トーンアップとの比較あり！2025新作下地デーケアレボリューションを無加工レビュー！口コミは本当？ツヤは？化粧持ちは？乾燥する？目にしみる？ブライトニングもノーマルも全部やります！",
+     "channel": "ヤナギヤちゃんねる /最新コスメを美肌加工なしで紹介【柳屋化粧品専門店】",
+     "date": "2025-04-12",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/sfJ3InBvN9k/mqdefault.jpg",
+     "views": 24806
+    }
+   ]
+  },
+  "origotou:10000454": {
+   "date": "2026-12-04",
+   "q": [
+    "HACKTICK 心得",
+    "HACKTICK スティック レビュー"
+   ],
+   "videos": [
+    {
+     "id": "a8nwSz5rX3o",
+     "title": "【話題のスティックファンデ】購入検証★北の工房HACKTICK！インスタ広告の気になる商品",
+     "channel": "SACHI沙智ちゃんねる",
+     "date": "2025-02-07",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/a8nwSz5rX3o/mqdefault.jpg",
+     "views": 226707
+    }
+   ]
+  },
+  "yayoi-cosme:10014729": {
+   "date": "2026-12-04",
+   "q": [
+    "エリクシール シュペリエル レビュー"
+   ],
+   "videos": [
+    {
+     "id": "49dI9de2zc8",
+     "title": "【正直言います】57歳バイヤーのエリクシールのリアル解説",
+     "channel": "ピンクバイヤー【58歳コスメバイヤー】",
+     "date": "2025-12-24",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/49dI9de2zc8/mqdefault.jpg",
+     "views": 467641
+    },
+    {
+     "id": "vFM33kk0HTI",
+     "title": "【もはやデパコス超え】新生エリクシールの完全進化が凄い！！単独トラネキサム酸＆全種アルコールフリー化！謎多き『コラジェネシス』も紐解くとヤバかった…。",
+     "channel": "かずのすけ",
+     "date": "2025-08-26",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/vFM33kk0HTI/mqdefault.jpg",
+     "views": 332489
+    },
+    {
+     "id": "epDQSD7IzBA",
+     "title": "【検証結果を正直レビュー】大人気エリクシールの化粧水をガチで使い続けた結果と今こそ言える本音をぶっちゃけてご紹介するぞ",
+     "channel": "美容ノゆうや",
+     "date": "2026-09-20",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/epDQSD7IzBA/mqdefault.jpg",
+     "views": 328519
+    }
+   ]
+  },
+  "yunth:10000122": {
+   "date": "2026-12-04",
+   "q": [
+    "Yunth 心得",
+    "Yunth ユンス レビュー"
+   ],
+   "videos": [
+    {
+     "id": "FPSOWmukEhc",
+     "title": "平常的面膜 vs Yunth，大阪旅行實際比給你看",
+     "channel": "樂樂的麵包與保養",
+     "date": "2026-11-07",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/FPSOWmukEhc/mqdefault.jpg",
+     "views": 93175
+    },
+    {
+     "id": "k9i-SABvEKI",
+     "title": "「到底買了幾包？」同事發現我化妝包裡的Yunth🤫",
+     "channel": "薇薇的保養筆記",
+     "date": "2026-11-06",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/k9i-SABvEKI/mqdefault.jpg",
+     "views": 76882
+    },
+    {
+     "id": "uB2DchsfMVk",
+     "title": "原來松本清就買得到Yunth面膜！美容液多快9倍，我的日本必買清單常客🔥",
+     "channel": "覓雅 Mia",
+     "date": "2026-10-09",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/uB2DchsfMVk/mqdefault.jpg",
+     "views": 58703
+    }
+   ]
+  },
+  "panasonic-store:10001874": {
+   "date": "2026-12-04",
+   "q": [
+    "EH-NE8N 心得",
+    "EH-NE8N パナソニック レビュー"
+   ],
+   "videos": [
+    {
+     "id": "iZKy54eNW7g",
+     "title": "パナソニックのドライヤーの中で圧倒的軽量コンパクト！イオニティの2025年最新モデルEH-NE8N！#イオニティ #ヘアドライヤー #パナソニック",
+     "channel": "ピチエコチャンネル",
+     "date": "2025-12-07",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/iZKy54eNW7g/mqdefault.jpg",
+     "views": 70348
+    },
+    {
+     "id": "SXmxK2ItP54",
+     "title": "ナノケアEH-NB70とイオニティEH-NE8Nを使い比べ｜ほぼ同じ大きさ・風量で、違ったのは乾いた後の手触り",
+     "channel": "ピチエコチャンネル",
+     "date": "2026-11-13",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/SXmxK2ItP54/mqdefault.jpg",
+     "views": 12775
+    }
+   ]
+  },
+  "angelique:10016960": {
+   "date": "2026-12-04",
+   "q": [
+    "クレイツ イオンカールプロ レビュー"
+   ],
+   "videos": [
+    {
+     "id": "vJN8MQg9tCI",
+     "title": "【クレイツ＆リファ】原宿美容師が本気でオススメしたいコテを徹底レビュー【おすすめカールアイロン】",
+     "channel": "八島美容室",
+     "date": "2021-01-14",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/vJN8MQg9tCI/mqdefault.jpg",
+     "views": 294602
+    },
+    {
+     "id": "ennsNGhBBeM",
+     "title": "クレイツのヘアアイロン最強♡🤍´-#美容師 #美容室 #美容 #ヘアケア #ヘアアイロン",
+     "channel": "新宿美容師ケイタ,keita's hair",
+     "date": "2025-05-30",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/ennsNGhBBeM/mqdefault.jpg",
+     "views": 136797
+    },
+    {
+     "id": "M6ItnFVdjAw",
+     "title": "【クレイツ】コテを全比較！選び方、おすすめを全部使ってきた美容師が解説します",
+     "channel": "ヘアーチルドレン",
+     "date": "2022-08-22",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/M6ItnFVdjAw/mqdefault.jpg",
+     "views": 121690
     }
    ]
   }
