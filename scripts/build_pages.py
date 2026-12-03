@@ -71,8 +71,15 @@ def patch_static(path, cur):
     if not os.path.isfile(path): return
     t = open(path, encoding="utf-8").read()
     t2 = re.sub(r'<header[^>]*>.*?</header>', lambda m: site_header(cur), t, count=1, flags=re.S)
-    if "header.sh{" not in t2: t2 = t2.replace("</style>", NAV_CSS + "</style>", 1)
-    else: t2 = re.sub(r'header\.sh\{.*?(?=</style>)', lambda m: NAV_CSS, t2, count=1, flags=re.S)
+    nav = "/*nav*/" + NAV_CSS + "/*/nav*/"
+    if "/*nav*/" in t2:  # 有標記：只換標記中間
+        t2 = re.sub(r'/\*nav\*/.*?/\*/nav\*/', lambda m: nav, t2, count=1, flags=re.S)
+    elif NAV_CSS in t2:  # 跟現在一樣的頁首樣式：加上標記就好
+        t2 = t2.replace(NAV_CSS, nav, 1)
+    elif "header.sh{" not in t2:
+        t2 = t2.replace("</style>", nav + "</style>", 1)
+    else:  # 舊頁面：頁首樣式放在最後面
+        t2 = re.sub(r'header\.sh\{.*?(?=</style>)', lambda m: nav, t2, count=1, flags=re.S)
     if t2 != t: open(path, "w", encoding="utf-8").write(t2)
 
 

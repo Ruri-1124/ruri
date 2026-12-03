@@ -2,6 +2,22 @@
   "_說明": "文章列表。新文章放最上面：slug 是 articles/ 底下的資料夾名，cover 是橫式封面圖（1200×630）",
   "articles": [
     {
+      "slug": "olive-young-sheet-mask-compare",
+      "title": "韓國 Olive Young 人氣面膜比較：Torriden、BIODANCE、MEDIHEAL、Abib、numbuzin",
+      "desc": "Olive Young 暢銷面膜 5 款一次比較：Torriden DIVE-IN、BIODANCE 水凝膠面膜、MEDIHEAL、Abib、numbuzin，附價格、片數、敷多久和 @cosme 心得整理。",
+      "date": "2026-12-03",
+      "cover": "articles/olive-young-sheet-mask-compare/cover.jpg",
+      "tag": "比較"
+    },
+    {
+      "slug": "japan-sunscreen-5",
+      "title": "日本人氣防曬 5 選：理膚寶水、安耐曬、NIVEA、SK-II 怎麼挑？",
+      "desc": "日本樂天防曬排行前段挑 5 款：理膚寶水 UVIDEA XL 飾底防曬乳、ANESSA 安耐曬乳液和凝膠、NIVEA 防曬凝膠、SK-II 防曬霜，從約 NT$190 到專櫃款，附 SPF、用法和 @cosme 心得整理。",
+      "date": "2026-12-03",
+      "cover": "articles/japan-sunscreen-5/cover.jpg",
+      "tag": "人氣排行"
+    },
+    {
       "slug": "japan-cleansing-oil-compare",
       "title": "日本人氣卸妝油比較：Attenir、FANCL、ORBIS、植村秀差在哪？",
       "desc": "日本樂天卸妝排行前段的 4 款卸妝油一次比較：Attenir、FANCL MCO速淨卸粧油、ORBIS、植村秀，附價格、容量、用法和 @cosme 心得整理。",
