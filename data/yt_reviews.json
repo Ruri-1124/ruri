@@ -1,6 +1,6 @@
 {
  "_說明": "排行前面商品的 YouTube 評測影片（每天最多更新 20 件、每件 14 天重查一次）。",
- "updated": "2026-12-04T05:40+08:00",
+ "updated": "2026-12-05T11:53+08:00",
  "items": {
   "rakuten24:11405676": {
    "date": "2026-11-19",
@@ -328,12 +328,40 @@
    ]
   },
   "yunth:10000000": {
-   "date": "2026-11-21",
+   "date": "2026-12-05",
    "q": [
-    "Yunth P30 心得",
-    "Yunth P30 レビュー"
+    "Yunth 心得",
+    "Yunth ビタミン レビュー"
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "y527qOskYRk",
+     "title": "Yunth×BTS・V メイキング映像",
+     "channel": "Emo!miu Channel",
+     "date": "2025-11-04",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/y527qOskYRk/mqdefault.jpg",
+     "views": 165833
+    },
+    {
+     "id": "FPSOWmukEhc",
+     "title": "平常的面膜 vs Yunth，大阪旅行實際比給你看",
+     "channel": "樂樂的麵包與保養",
+     "date": "2026-11-07",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/FPSOWmukEhc/mqdefault.jpg",
+     "views": 93173
+    },
+    {
+     "id": "k9i-SABvEKI",
+     "title": "「到底買了幾包？」同事發現我化妝包裡的Yunth🤫",
+     "channel": "薇薇的保養筆記",
+     "date": "2026-11-06",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/k9i-SABvEKI/mqdefault.jpg",
+     "views": 76891
+    }
+   ]
   },
   "lancome:10000136": {
    "date": "2026-11-21",
@@ -670,7 +698,7 @@
    ]
   },
   "mtgec-beauty:10002261": {
-   "date": "2026-11-21",
+   "date": "2026-12-05",
    "q": [
     "リファハートコーム アイラ レビュー"
    ],
@@ -682,25 +710,25 @@
      "date": "2025-11-09",
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/PG4xt3n6vjQ/mqdefault.jpg",
-     "views": 99419
+     "views": 106065
     },
     {
-     "id": "j5pGaFkYJWo",
-     "title": "リファハートコームアイラの注意点とリファのヘラブラシとの違いを紹介！ #リファハートコームアイラ #リファヘアブラシ #リファコーム",
+     "id": "rnInc7kNAWY",
+     "title": "売り切れ・完売続出で話題のリファハートコームアイラの特徴は？！リファのコームとブラシの違いを詳しく紹介！",
      "channel": "ピチエコチャンネル",
-     "date": "2024-09-05",
+     "date": "2024-09-02",
      "where": "日本",
-     "thumb": "https://i.ytimg.com/vi/j5pGaFkYJWo/mqdefault.jpg",
-     "views": 64247
+     "thumb": "https://i.ytimg.com/vi/rnInc7kNAWY/mqdefault.jpg",
+     "views": 20224
     },
     {
-     "id": "zjUXD-dL4Ic",
-     "title": "リファハートコームアイラのどの色がおすすめ？全6種類のカラーの違いを一挙に比較！",
+     "id": "CY3CL9mH8dA",
+     "title": "リファハートコームアイラの通常モデルとクロムはどっちを選ぶべき？",
      "channel": "ピチエコチャンネル",
-     "date": "2025-01-15",
+     "date": "2026-09-04",
      "where": "日本",
-     "thumb": "https://i.ytimg.com/vi/zjUXD-dL4Ic/mqdefault.jpg",
-     "views": 14783
+     "thumb": "https://i.ytimg.com/vi/CY3CL9mH8dA/mqdefault.jpg",
+     "views": 20113
     }
    ]
   },
@@ -3119,6 +3147,443 @@
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/M6ItnFVdjAw/mqdefault.jpg",
      "views": 121690
+    }
+   ]
+  },
+  "s-heart-s:10000089": {
+   "date": "2026-12-05",
+   "q": [
+    "スカルプブラシ トリートメントブラシ レビュー"
+   ],
+   "videos": [
+    {
+     "id": "mTgf54xUNGM",
+     "title": "【永久保存版】58歳愛用 スカルプブラシ正しい使い方",
+     "channel": "ピンクバイヤー【58歳コスメバイヤー】",
+     "date": "2026-05-23",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/mTgf54xUNGM/mqdefault.jpg",
+     "views": 15193
+    }
+   ]
+  },
+  "biohealboh:10000209": {
+   "date": "2026-12-05",
+   "q": [
+    "BIOHEAL BOH Sonkyou's 心得",
+    "BIOHEAL BOH Sonkyou's レビュー"
+   ],
+   "videos": []
+  },
+  "fwee:10000052": {
+   "date": "2026-12-05",
+   "q": [
+    "ROOM 心得",
+    "ROOM メイク レビュー"
+   ],
+   "videos": [
+    {
+     "id": "sF71-_J7z8E",
+     "title": "【Room Tour】睽違已久的Room Tour他來啦🤩房間大公開👀✨國中生的書房長怎樣🤔自己佈置的溫馨小空間❗️喵Miya",
+     "channel": "喵Miya",
+     "date": "2023-08-27",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/sF71-_J7z8E/mqdefault.jpg",
+     "views": 330247
+    },
+    {
+     "id": "BHH-CciaJF0",
+     "title": "[🇰🇷room tour]老公買的奇特家品一大堆+開箱我的秘密房間!!裡面的收藏加起來能買一架車了(?)半全租保證金要多少?",
+     "channel": "K.A.T.",
+     "date": "2025-08-29",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/BHH-CciaJF0/mqdefault.jpg",
+     "views": 142058
+    },
+    {
+     "id": "9h1JjAyWYXQ",
+     "title": "開箱我在大學的租屋處！｜room tour",
+     "channel": "Naomi",
+     "date": "2026-06-27",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/9h1JjAyWYXQ/mqdefault.jpg",
+     "views": 123018
+    }
+   ]
+  },
+  "suisosum-shop:10000217": {
+   "date": "2026-12-05",
+   "q": [
+    "シートマスク パック レビュー"
+   ],
+   "videos": [
+    {
+     "id": "Bqj2Vf1-BoE",
+     "title": "【超正直レビュー🔥】厳選のシートマスクを12品を徹底解説！大人肌がパッと明るくぷるぷるに✨くすみ・乾燥・敏感肌に！プロのヘアメイク・長井かおりが本気で選びました😆💕実際にマスクをつけながら解説します！",
+     "channel": "長井かおり | おしゃべりメイクBOX",
+     "date": "2026-09-23",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/Bqj2Vf1-BoE/mqdefault.jpg",
+     "views": 112850
+    },
+    {
+     "id": "V_n8eRWQgaQ",
+     "title": "【翌朝感動】凄すぎた 激推し！韓国シートマスク９種徹底レビュー！",
+     "channel": "UI",
+     "date": "2025-03-10",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/V_n8eRWQgaQ/mqdefault.jpg",
+     "views": 73709
+    },
+    {
+     "id": "NCPxexfH8gA",
+     "title": "【シートマスク危険ですよ】『サリチル酸』入ってませんか？毎日やるのはやめましょう。",
+     "channel": "まさな先生【医師×薬剤師】",
+     "date": "2025-07-05",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/NCPxexfH8gA/mqdefault.jpg",
+     "views": 72518
+    }
+   ]
+  },
+  "dalba:10000591": {
+   "date": "2026-12-05",
+   "q": [
+    "d'Alba 心得",
+    "d'Alba スキンケアセット レビュー"
+   ],
+   "videos": []
+  },
+  "suisosum-shop:10000305": {
+   "date": "2026-12-05",
+   "q": [
+    "ヘアケアセット ヘアウォーター レビュー"
+   ],
+   "videos": []
+  },
+  "d-ray:10000001": {
+   "date": "2026-12-05",
+   "q": [
+    "フィルター ミネラル レビュー"
+   ],
+   "videos": [
+    {
+     "id": "j5nvdrVf9_A",
+     "title": "【浄水器】1年間使った浄水フィルターカートリッジの汚れチェック！埼玉県川口市🇯🇵水道管が老朽化してる？？ 赤サビが少し気になりますね#メンテナンス #汚れ #水道 #作業",
+     "channel": "ベラスアクアTV",
+     "date": "2023-12-26",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/j5nvdrVf9_A/mqdefault.jpg",
+     "views": 2571387
+    },
+    {
+     "id": "fz0SD8CsDuI",
+     "title": "BRITAにしてから水道水が美味しいけどフィルター交換はちょっと面倒",
+     "channel": "I am a housewife",
+     "date": "2022-04-05",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/fz0SD8CsDuI/mqdefault.jpg",
+     "views": 947755
+    }
+   ]
+  },
+  "elogit:10000361": {
+   "date": "2026-12-05",
+   "q": [
+    "BATON 心得",
+    "BATON タイムセール レビュー"
+   ],
+   "videos": [
+    {
+     "id": "Dk_1kAna1T4",
+     "title": "Olight S1R Baton II半年EDC心得｜男人EDC",
+     "channel": "Eric Duan",
+     "date": "2022-01-23",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/Dk_1kAna1T4/mqdefault.jpg",
+     "views": 13780
+    },
+    {
+     "id": "PdWiHkFTNsA",
+     "title": "加強不加價？更新我最愛的EDC迷你手電筒｜Olight Baton 4｜Perun 3 mini｜男人EDC",
+     "channel": "Eric Duan",
+     "date": "2026-11-11",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/PdWiHkFTNsA/mqdefault.jpg",
+     "views": 11320
+    },
+    {
+     "id": "Hx4zpbBekKU",
+     "title": "このサイズでこの明るさは脅威！2000ルーメンの爆光フラッシュライト！Olight Baton Pro！",
+     "channel": "japal Ex【じゃぱる Ex】",
+     "date": "2020-04-17",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/Hx4zpbBekKU/mqdefault.jpg",
+     "views": 12978
+    }
+   ]
+  },
+  "kobe-beauty-labo:10002511": {
+   "date": "2026-12-05",
+   "q": [
+    "wrfc 心得",
+    "パケット リンクフェード レビュー"
+   ],
+   "videos": []
+  },
+  "d-ray:10000007": {
+   "date": "2026-12-05",
+   "q": [
+    "D-RAY 心得",
+    "D-RAY ミネラル レビュー"
+   ],
+   "videos": []
+  },
+  "aestura-japan:10000007": {
+   "date": "2026-12-05",
+   "q": [
+    "AESTURA 心得",
+    "AESTURA アトバリア レビュー"
+   ],
+   "videos": [
+    {
+     "id": "qqkN87_Ke8A",
+     "title": "メガ割で毎回購入する「AESTURA アトバリア365」を正直レビュー！ #スキンケア #美容 #乾燥ケア",
+     "channel": "正直レビューの美容アカウント💄",
+     "date": "2026-06-03",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/qqkN87_Ke8A/mqdefault.jpg",
+     "views": 251064
+    },
+    {
+     "id": "vKYfsN9qQbE",
+     "title": "No案件！メガ割購入オススメ✨韓国の敏感肌スキンケアAESTURA(エストラ)の注目クリーム2種比較✨#qoo10メガ割",
+     "channel": "【mimi | 美容家】40代の体当たり厳選美容",
+     "date": "2025-08-31",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/vKYfsN9qQbE/mqdefault.jpg",
+     "views": 27521
+    }
+   ]
+  },
+  "anuajapan:10000466": {
+   "date": "2026-12-05",
+   "q": [
+    "Anua 心得",
+    "Anua ベスコス レビュー"
+   ],
+   "videos": [
+    {
+     "id": "hZJQ3uPX3Fc",
+     "title": "Anua vs rejuall pdrn cream #PDRN #ANUA #viralskincare #KBeauty #skincareproducts",
+     "channel": "Jojo.kbeauty",
+     "date": "2026-04-13",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/hZJQ3uPX3Fc/mqdefault.jpg",
+     "views": 57209
+    },
+    {
+     "id": "BWf09o-Zyec",
+     "title": "【本社突撃】Anuaに直接よく聞かれる質問を聞いてきました",
+     "channel": "なぎ | スキンケア研究室",
+     "date": "2025-11-23",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/BWf09o-Zyec/mqdefault.jpg",
+     "views": 5035
+    },
+    {
+     "id": "YC87tNgilJw",
+     "title": "韓國超火的噴霧好用嗎？ANUA PDRN mist review",
+     "channel": "YUNA LAND 유나랜드",
+     "date": "2025-12-29",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/YC87tNgilJw/mqdefault.jpg",
+     "views": 3413
+    }
+   ]
+  },
+  "abibofficial:10000594": {
+   "date": "2026-12-05",
+   "q": [
+    "Abib 心得",
+    "Abib シートマスクデイリーピック レビュー"
+   ],
+   "videos": [
+    {
+     "id": "SV0x_6DDxVg",
+     "title": "Abib Collagen Eye Patch | Abib #abibeyepatch #kbeauty #eyepatches #skincare #affordableprice #beauty",
+     "channel": "skintobeautyy",
+     "date": "2024-11-29",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/SV0x_6DDxVg/mqdefault.jpg",
+     "views": 36012
+    },
+    {
+     "id": "7CG0bwMOD8Y",
+     "title": "Abib 魚腥草舒緩去角質護理棉片 #韓國oliveyoung #韓國 #面膜 #棉片 #保養品 #oliveyoung #韓國面膜 #韓國代購 #韓國棉片",
+     "channel": "Bying",
+     "date": "2024-08-23",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/7CG0bwMOD8Y/mqdefault.jpg",
+     "views": 17960
+    },
+    {
+     "id": "9n2eNVJOJHU",
+     "title": "PDRN Retinal Eye Patches from ​⁠Abib  ✨ #koreanskincare #eyepatches #pdrn #retinal #kbeauty",
+     "channel": "beauty4ssma",
+     "date": "2026-02-05",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/9n2eNVJOJHU/mqdefault.jpg",
+     "views": 7825
+    }
+   ]
+  },
+  "yunth:10000137": {
+   "date": "2026-12-05",
+   "q": [
+    "Yunth Pure 心得",
+    "Yunth ピュアマスク レビュー"
+   ],
+   "videos": [
+    {
+     "id": "-UqkW_KOCMI",
+     "title": "生パック気になりすぎて買ってみて検証しました🫡💕もっちもちのじゅわじゅわ、これ新体験すぎ！#Yunth #生パック #ユンス #生VCシートマスク #pr",
+     "channel": "エマ",
+     "date": "2026-04-09",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/-UqkW_KOCMI/mqdefault.jpg",
+     "views": 4385741
+    },
+    {
+     "id": "VAp9BJhMHL8",
+     "title": "もっちもちじゅわじゅわの生感がえぐい生パックがやばすぎた🫠#Yunth #生パック #ユンス #生VCシートマスク #pr",
+     "channel": "なぎさ🫧",
+     "date": "2026-04-09",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/VAp9BJhMHL8/mqdefault.jpg",
+     "views": 4187628
+    },
+    {
+     "id": "7ZKESKCKPJg",
+     "title": "生パックって初めて聞いた！もっちもちのじゅわじゅわで新体験すぎた🫠🤲#生パック #生ZAシートマスク #Yunth #ユンス #pr",
+     "channel": "もえか",
+     "date": "2026-04-09",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/7ZKESKCKPJg/mqdefault.jpg",
+     "views": 4025732
+    }
+   ]
+  },
+  "suisosum-shop:10000210": {
+   "date": "2026-12-05",
+   "q": [
+    "アッシュアンド オーガニック レビュー"
+   ],
+   "videos": []
+  },
+  "kobe-beauty-labo:10002862": {
+   "date": "2026-12-05",
+   "q": [
+    "アンプレム ケラチン レビュー"
+   ],
+   "videos": [
+    {
+     "id": "wbz2xNHlh8c",
+     "title": "【あまりにも桁外れ】ケラチン＆シルクPPT極限濃度シャンプー『アンプレム』登場！I-ne従来比&quot;6800倍&quot;以上はさすがにやり過ぎ【これで2,000円以下】",
+     "channel": "かずのすけ",
+     "date": "2026-08-25",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/wbz2xNHlh8c/mqdefault.jpg",
+     "views": 214061
+    },
+    {
+     "id": "dmArN8OqKko",
+     "title": "【最高傑作】アンプレム ケラチンショットを美容師が使ってみた結果［ボタニスト］［Amprem］［ドラッグストアシャンプー］",
+     "channel": "SafeBeau渡邉 -10年後の髪と頭皮を守る美容師-",
+     "date": "2026-09-23",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/dmArN8OqKko/mqdefault.jpg",
+     "views": 27914
+    },
+    {
+     "id": "0Hb5H4hmfqc",
+     "title": "アンプレムを検証　#美容師 #ヘアケア #検証 #アンプレム #髪質改善",
+     "channel": "たなおじさんのシャンプー研究所。",
+     "date": "2026-10-03",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/0Hb5H4hmfqc/mqdefault.jpg",
+     "views": 8638
+    }
+   ]
+  },
+  "ya-man:10002612": {
+   "date": "2026-12-05",
+   "q": [
+    "コードレス ホワイト レビュー"
+   ],
+   "videos": [
+    {
+     "id": "g56_3gb4KWo",
+     "title": "コードレス前髪アイロンが優秀すぎました🤦🏻‍♀️‼️",
+     "channel": "かぽちゃんねる",
+     "date": "2025-04-02",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/g56_3gb4KWo/mqdefault.jpg",
+     "views": 2581247
+    },
+    {
+     "id": "DFPcgE3YTEA",
+     "title": "【新時代の幕開け】コードレス掃除機 2026 おすすめ【5社比較：ダイソン、日立、パナソニック、シャープ、シャーク】",
+     "channel": "シャチパンの家電比較",
+     "date": "2025-12-28",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/DFPcgE3YTEA/mqdefault.jpg",
+     "views": 335078
+    },
+    {
+     "id": "UTPxB_CnsEU",
+     "title": "【徹底比較】シャークのコードレス掃除機最新機種３つ！おすすめポイントを比較しながらまとめてご紹介！【2025年最新家電】",
+     "channel": "市川の最新家電チャンネル",
+     "date": "2025-09-20",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/UTPxB_CnsEU/mqdefault.jpg",
+     "views": 169398
+    }
+   ]
+  },
+  "mtgec-beauty:10002127": {
+   "date": "2026-12-05",
+   "q": [
+    "ReFa 心得",
+    "ReFa リファ レビュー"
+   ],
+   "videos": [
+    {
+     "id": "EYpm3soRsyw",
+     "title": "日本好好買 Refa買到爆",
+     "channel": "克里斯小姐Chris",
+     "date": "2025-11-27",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/EYpm3soRsyw/mqdefault.jpg",
+     "views": 20620
+    },
+    {
+     "id": "YsN6F3YnpS4",
+     "title": "【媽咪最推薦】日本 Refa Beautech 新款智能吹風機",
+     "channel": "媽咪最推薦",
+     "date": "2025-07-21",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/YsN6F3YnpS4/mqdefault.jpg",
+     "views": 13042
+    },
+    {
+     "id": "ov3rySPoP6s",
+     "title": "ReFa FINE BUBBLE U 微細氣泡淨膚蓮蓬頭",
+     "channel": "MTG Taiwan",
+     "date": "2024-12-24",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/ov3rySPoP6s/mqdefault.jpg",
+     "views": 9211
     }
    ]
   }

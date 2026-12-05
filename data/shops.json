@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T05:39+08:00",
+ "updated": "2026-12-05T11:52+08:00",
  "shops": {
   "hands": {
    "name": "Hands",
@@ -116,6 +116,18 @@
     },
     {
      "rank": 10,
+     "itemCode": "hands-net:12184411",
+     "itemName": "バランローズ（VALANROSE）　KURO　クリームシャンプー　ナチュラルブラック　400g",
+     "price": 5808,
+     "rating": 4.0,
+     "reviews": 3,
+     "shopName": "ハンズ(HANDS)楽天市場店",
+     "shopCode": "hands-net",
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/hands-net/cabinet/94/03/4560253331994-1.jpg?_ex=300x300",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00r7cro.nrqgi7e5.g00r7cro.nrqgjbde/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhands-net%2F4560253331994%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhands-net%2Fi%2F12184411%2F&rafcid=wsc_i_is_f22df348-caf1-434d-9f6b-56c437324d01"
+    },
+    {
+     "rank": 11,
      "itemCode": "hands-net:11088124",
      "itemName": "泡工房　ハンディ50ml　半透明",
      "price": 540,
@@ -127,7 +139,7 @@
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00r7cro.nrqgi7e5.g00r7cro.nrqgjbde/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhands-net%2F4547164000041%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhands-net%2Fi%2F11088124%2F&rafcid=wsc_i_is_f22df348-caf1-434d-9f6b-56c437324d01"
     },
     {
-     "rank": 11,
+     "rank": 12,
      "itemCode": "hands-net:10980668",
      "itemName": "松山油脂　Mマーク　ラベンダーせっけん　100g",
      "price": 352,
@@ -139,7 +151,7 @@
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00r7cro.nrqgi7e5.g00r7cro.nrqgjbde/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhands-net%2F4954540126224%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhands-net%2Fi%2F10980668%2F&rafcid=wsc_i_is_f22df348-caf1-434d-9f6b-56c437324d01"
     },
     {
-     "rank": 12,
+     "rank": 13,
      "itemCode": "hands-net:11129563",
      "itemName": "泡工房　泡工房レギュラー　350ml　透明",
      "price": 935,
@@ -151,7 +163,7 @@
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00r7cro.nrqgi7e5.g00r7cro.nrqgjbde/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhands-net%2F4547164001383%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhands-net%2Fi%2F11129563%2F&rafcid=wsc_i_is_f22df348-caf1-434d-9f6b-56c437324d01"
     },
     {
-     "rank": 13,
+     "rank": 14,
      "itemCode": "hands-net:11108317",
      "itemName": "ヤーマン　プロ・業務用　ハンドクリーム　ゆずの香り",
      "price": 1320,
@@ -163,7 +175,7 @@
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00r7cro.nrqgi7e5.g00r7cro.nrqgjbde/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhands-net%2F4518753110809%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhands-net%2Fi%2F11108317%2F&rafcid=wsc_i_is_f22df348-caf1-434d-9f6b-56c437324d01"
     },
     {
-     "rank": 14,
+     "rank": 15,
      "itemCode": "hands-net:11138304",
      "itemName": "石澤研究所　植物生まれのオレンジ　地肌クレンジングN",
      "price": 1650,
@@ -175,7 +187,7 @@
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00r7cro.nrqgi7e5.g00r7cro.nrqgjbde/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhands-net%2F4992440034508%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhands-net%2Fi%2F11138304%2F&rafcid=wsc_i_is_f22df348-caf1-434d-9f6b-56c437324d01"
     },
     {
-     "rank": 15,
+     "rank": 16,
      "itemCode": "hands-net:10980666",
      "itemName": "松山油脂　Mマーク　ローズマリーせっけん　100g",
      "price": 352,
@@ -187,7 +199,7 @@
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00r7cro.nrqgi7e5.g00r7cro.nrqgjbde/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhands-net%2F4954540126200%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhands-net%2Fi%2F10980666%2F&rafcid=wsc_i_is_f22df348-caf1-434d-9f6b-56c437324d01"
     },
     {
-     "rank": 16,
+     "rank": 17,
      "itemCode": "hands-net:10965651",
      "itemName": "ヤーマン　プロ・業務用　ハンドクリーム　60g",
      "price": 1320,
@@ -197,18 +209,6 @@
      "shopCode": "hands-net",
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/hands-net/cabinet/15/00/4518753050815-1.jpg?_ex=300x300",
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00r7cro.nrqgi7e5.g00r7cro.nrqgjbde/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhands-net%2F4518753050815%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhands-net%2Fi%2F10965651%2F&rafcid=wsc_i_is_f22df348-caf1-434d-9f6b-56c437324d01"
-    },
-    {
-     "rank": 17,
-     "itemCode": "hands-net:12184411",
-     "itemName": "バランローズ（VALANROSE）　KURO　クリームシャンプー　ナチュラルブラック　400g",
-     "price": 5808,
-     "rating": 4.0,
-     "reviews": 2,
-     "shopName": "ハンズ(HANDS)楽天市場店",
-     "shopCode": "hands-net",
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/hands-net/cabinet/94/03/4560253331994-1.jpg?_ex=300x300",
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00r7cro.nrqgi7e5.g00r7cro.nrqgjbde/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhands-net%2F4560253331994%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhands-net%2Fi%2F12184411%2F&rafcid=wsc_i_is_f22df348-caf1-434d-9f6b-56c437324d01"
     },
     {
      "rank": 18,
@@ -344,15 +344,15 @@
     },
     {
      "rank": 29,
-     "itemCode": "hands-net:11092780",
-     "itemName": "CFB　ビューティエマルジョン　PSM-502　150ml",
-     "price": 3300,
+     "itemCode": "hands-net:12156248",
+     "itemName": "ハンズオリジナル　muqna（ムクナ）　化粧水　さっぱり　400mL",
+     "price": 1480,
      "rating": 4.0,
      "reviews": 2,
      "shopName": "ハンズ(HANDS)楽天市場店",
      "shopCode": "hands-net",
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/hands-net/cabinet/26/02/4571392195026-1.jpg?_ex=300x300",
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00r7cro.nrqgi7e5.g00r7cro.nrqgjbde/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhands-net%2F4571392195026%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhands-net%2Fi%2F11092780%2F&rafcid=wsc_i_is_f22df348-caf1-434d-9f6b-56c437324d01"
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/hands-net/cabinet/05/01/4549917232105-1.jpg?_ex=300x300",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00r7cro.nrqgi7e5.g00r7cro.nrqgjbde/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhands-net%2F4549917232105%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhands-net%2Fi%2F12156248%2F&rafcid=wsc_i_is_f22df348-caf1-434d-9f6b-56c437324d01"
     }
    ]
   },
@@ -402,8 +402,8 @@
      "itemCode": "mujirushi-ryohin:10009698",
      "itemName": "発酵導入美容液（大容量）・100mL【無印良品 公式】",
      "price": 3490,
-     "rating": 4.78,
-     "reviews": 69,
+     "rating": 4.79,
+     "reviews": 70,
      "shopName": "無印良品",
      "shopCode": "mujirushi-ryohin",
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/mujirushi-ryohin/cabinet/item50/4550584935930.jpg?_ex=300x300",
