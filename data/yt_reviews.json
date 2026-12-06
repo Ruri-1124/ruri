@@ -1,6 +1,6 @@
 {
  "_說明": "排行前面商品的 YouTube 評測影片（每天最多更新 20 件、每件 14 天重查一次）。",
- "updated": "2026-12-05T11:53+08:00",
+ "updated": "2026-12-06T11:23+08:00",
  "items": {
   "rakuten24:11405676": {
    "date": "2026-11-19",
@@ -838,57 +838,19 @@
    "videos": []
   },
   "mtgec-beauty:10002142": {
-   "date": "2026-11-22",
+   "date": "2026-12-06",
    "q": [
     "STRAIGHT IRON 心得",
     "STRAIGHT リファ レビュー"
    ],
-   "videos": [
-    {
-     "id": "TQHhAW7pnqg",
-     "title": "ReFa STRAIGHT BLOW IRON | リファストレートブローアイロン",
-     "channel": "ReFa [ リファ公式 ]",
-     "date": "2026-04-15",
-     "where": "日本",
-     "thumb": "https://i.ytimg.com/vi/TQHhAW7pnqg/mqdefault.jpg",
-     "views": 1076864
-    }
-   ]
+   "videos": []
   },
   "mtgec-beauty:10002330": {
-   "date": "2026-11-22",
+   "date": "2026-12-06",
    "q": [
-    "リファ ビューテック レビュー"
+    "モデル コンパクト レビュー"
    ],
-   "videos": [
-    {
-     "id": "skQ1oL0EJ78",
-     "title": "リファの人気小型軽量速乾ドライヤーがさらに進化！リファビューテックドライヤーS＋！#リファドライヤーS＋ #速乾 #折り畳み",
-     "channel": "ピチエコチャンネル",
-     "date": "2025-02-05",
-     "where": "日本",
-     "thumb": "https://i.ytimg.com/vi/skQ1oL0EJ78/mqdefault.jpg",
-     "views": 186208
-    },
-    {
-     "id": "bIoGtxGFNeM",
-     "title": "ReFa BEAUTECH DRYER SE｜リファビューテック ドライヤー SE",
-     "channel": "ReFa [ リファ公式 ]",
-     "date": "2025-09-30",
-     "where": "日本",
-     "thumb": "https://i.ytimg.com/vi/bIoGtxGFNeM/mqdefault.jpg",
-     "views": 67222
-    },
-    {
-     "id": "9ugEs7hkHG8",
-     "title": "【ReFa新作ドライヤー】ReFaの最新モデルを本音レビュー！☝🏻🌿｜性能・使い心地・全シリーズの特徴を徹底的に解説！📣#refa #リファ #ドライヤー ",
-     "channel": "miki takami",
-     "date": "2025-11-12",
-     "where": "日本",
-     "thumb": "https://i.ytimg.com/vi/9ugEs7hkHG8/mqdefault.jpg",
-     "views": 49813
-    }
-   ]
+   "videos": []
   },
   "mycosmeticbox:10000390": {
    "date": "2026-11-22",
@@ -954,12 +916,21 @@
    ]
   },
   "kobe-beauty-labo:10000074": {
-   "date": "2026-11-22",
+   "date": "2026-12-06",
    "q": [
     "slall 心得",
     "サロニア クリスマスプレゼント レビュー"
    ],
    "videos": [
+    {
+     "id": "LFO4vE4oHwo",
+     "title": "あなたはどのコームを選ぶ？皆んなに代わってコーム比較してみたよ✨💕 #refa #リファ #ラブクロム #salonia  #サロニア #アンドアス #コーム #櫛 #くし #ヘアケア #美髪 #検証",
+     "channel": "LIPS編集部公式",
+     "date": "2026-03-28",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/LFO4vE4oHwo/mqdefault.jpg",
+     "views": 404819
+    },
     {
      "id": "OLZtiJBpUig",
      "title": "サロニアから多機能コードレスストレートヘアアイロンが登場！前髪アレンジとスマホ充電の両方で活躍！ #コードレスヘアアイロン #サロニア #小型携帯ヘアアイロン",
@@ -967,7 +938,7 @@
      "date": "2025-10-29",
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/OLZtiJBpUig/mqdefault.jpg",
-     "views": 56217
+     "views": 57826
     },
     {
      "id": "kTakd0rVbu8",
@@ -976,16 +947,7 @@
      "date": "2026-01-01",
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/kTakd0rVbu8/mqdefault.jpg",
-     "views": 44420
-    },
-    {
-     "id": "_gzYLNjypuw",
-     "title": "旅行やお出かけに最適！万能コードレスアイロン💫#SALONIA #サロニア #ヘアアイロン#コードレスアイロン #コードレスヘアアイロン #前髪 #横髪 #ヘアアレンジ #ヘアセット #お直し",
-     "channel": "SALONIA (サロニア)",
-     "date": "2025-10-20",
-     "where": "日本",
-     "thumb": "https://i.ytimg.com/vi/_gzYLNjypuw/mqdefault.jpg",
-     "views": 23602
+     "views": 47233
     }
    ]
   },
@@ -1228,20 +1190,20 @@
    ]
   },
   "lekeke:10000143": {
-   "date": "2026-11-22",
+   "date": "2026-12-06",
    "q": [
     "ABS 心得",
     "ABS オートディスペンサー レビュー"
    ],
    "videos": [
     {
-     "id": "WaFPEJTKm5s",
-     "title": "[IN測試] 都會型ABS車款集評 - SYM 全新迪爵 x 活力 x Z1 attila x VEGA",
+     "id": "0xv5HnsD2M0",
+     "title": "麥擱歐北共！ ABS &amp; CBS 迷思破解！",
      "channel": "Bike IN 機車資訊網",
-     "date": "2020-02-21",
+     "date": "2020-09-29",
      "where": "台灣",
-     "thumb": "https://i.ytimg.com/vi/WaFPEJTKm5s/mqdefault.jpg",
-     "views": 365340
+     "thumb": "https://i.ytimg.com/vi/0xv5HnsD2M0/mqdefault.jpg",
+     "views": 470215
     },
     {
      "id": "MQXFMDFzSkE",
@@ -1250,7 +1212,7 @@
      "date": "2026-02-21",
      "where": "台灣",
      "thumb": "https://i.ytimg.com/vi/MQXFMDFzSkE/mqdefault.jpg",
-     "views": 167517
+     "views": 171442
     },
     {
      "id": "4gFkArt3ykw",
@@ -1259,7 +1221,7 @@
      "date": "2025-10-27",
      "where": "台灣",
      "thumb": "https://i.ytimg.com/vi/4gFkArt3ykw/mqdefault.jpg",
-     "views": 161451
+     "views": 161572
     }
    ]
   },
@@ -3584,6 +3546,371 @@
      "where": "台灣",
      "thumb": "https://i.ytimg.com/vi/ov3rySPoP6s/mqdefault.jpg",
      "views": 9211
+    }
+   ]
+  },
+  "anuajapan:10000435": {
+   "date": "2026-12-06",
+   "q": [
+    "ROOM 心得",
+    "ROOM ベスコス レビュー"
+   ],
+   "videos": [
+    {
+     "id": "sF71-_J7z8E",
+     "title": "【Room Tour】睽違已久的Room Tour他來啦🤩房間大公開👀✨國中生的書房長怎樣🤔自己佈置的溫馨小空間❗️喵Miya",
+     "channel": "喵Miya",
+     "date": "2023-08-27",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/sF71-_J7z8E/mqdefault.jpg",
+     "views": 330323
+    },
+    {
+     "id": "BHH-CciaJF0",
+     "title": "[🇰🇷room tour]老公買的奇特家品一大堆+開箱我的秘密房間!!裡面的收藏加起來能買一架車了(?)半全租保證金要多少?",
+     "channel": "K.A.T.",
+     "date": "2025-08-29",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/BHH-CciaJF0/mqdefault.jpg",
+     "views": 142082
+    },
+    {
+     "id": "9h1JjAyWYXQ",
+     "title": "開箱我在大學的租屋處！｜room tour",
+     "channel": "Naomi",
+     "date": "2026-06-27",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/9h1JjAyWYXQ/mqdefault.jpg",
+     "views": 123074
+    }
+   ]
+  },
+  "tirtir:10000184": {
+   "date": "2026-12-06",
+   "q": [
+    "TIRTIR 心得",
+    "TIRTIR マスクフィットクッションシリーズ レビュー"
+   ],
+   "videos": [
+    {
+     "id": "eAPeYyxKllI",
+     "title": "半小時就脫妝的氣墊：TIR TIR氣墊粉餅 妝效超美！遮瑕很厲害👍 #tirtir #氣墊粉餅 #shorts",
+     "channel": "Ashley艾嘻哩",
+     "date": "2024-06-15",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/eAPeYyxKllI/mqdefault.jpg",
+     "views": 141791
+    },
+    {
+     "id": "E3_jANjTvg4",
+     "title": "日本人氣!!! 🏆@cosme排行榜 TIRTIR持久氣墊比較 | 哪一顆最適合台灣人? 有一顆悲劇到懷疑人生?!🤦‍♀️ | 粗聲雙胞 SA &amp; SAM",
+     "channel": "粗聲雙胞 SA & SAM",
+     "date": "2023-06-27",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/E3_jANjTvg4/mqdefault.jpg",
+     "views": 82458
+    },
+    {
+     "id": "t413O0bB-BQ",
+     "title": "TIRTIR超人氣氣墊開箱，五款不同妝效！哪一顆最好看？快來看～",
+     "channel": "小凱老師美妝頻道",
+     "date": "2025-11-11",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/t413O0bB-BQ/mqdefault.jpg",
+     "views": 59743
+    }
+   ]
+  },
+  "skin1004-official:10000249": {
+   "date": "2026-12-06",
+   "q": [
+    "センテラ デイリーケアセット レビュー"
+   ],
+   "videos": []
+  },
+  "tirtir:10001074": {
+   "date": "2026-12-06",
+   "q": [
+    "ウィンターベースメイクセット ティンティッドクッション レビュー"
+   ],
+   "videos": []
+  },
+  "tirtir:10000476": {
+   "date": "2026-12-06",
+   "q": [
+    "TIRTIR 心得",
+    "TIRTIR マスクフィットトーンアップシリーズ レビュー"
+   ],
+   "videos": [
+    {
+     "id": "eAPeYyxKllI",
+     "title": "半小時就脫妝的氣墊：TIR TIR氣墊粉餅 妝效超美！遮瑕很厲害👍 #tirtir #氣墊粉餅 #shorts",
+     "channel": "Ashley艾嘻哩",
+     "date": "2024-06-15",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/eAPeYyxKllI/mqdefault.jpg",
+     "views": 141791
+    },
+    {
+     "id": "E3_jANjTvg4",
+     "title": "日本人氣!!! 🏆@cosme排行榜 TIRTIR持久氣墊比較 | 哪一顆最適合台灣人? 有一顆悲劇到懷疑人生?!🤦‍♀️ | 粗聲雙胞 SA &amp; SAM",
+     "channel": "粗聲雙胞 SA & SAM",
+     "date": "2023-06-27",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/E3_jANjTvg4/mqdefault.jpg",
+     "views": 82458
+    },
+    {
+     "id": "t413O0bB-BQ",
+     "title": "TIRTIR超人氣氣墊開箱，五款不同妝效！哪一顆最好看？快來看～",
+     "channel": "小凱老師美妝頻道",
+     "date": "2025-11-11",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/t413O0bB-BQ/mqdefault.jpg",
+     "views": 59740
+    }
+   ]
+  },
+  "bisket:10000117": {
+   "date": "2026-12-06",
+   "q": [
+    "ビタミン リンシープラス レビュー"
+   ],
+   "videos": [
+    {
+     "id": "Y6ZDf-L9-1w",
+     "title": "【毛穴】ビタミン足りてる？🥺🌀 #shorts #スキンケア",
+     "channel": "Mimi Beauty",
+     "date": "2024-01-18",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/Y6ZDf-L9-1w/mqdefault.jpg",
+     "views": 146921
+    }
+   ]
+  },
+  "rise-store:10000387": {
+   "date": "2026-12-06",
+   "q": [
+    "NILE 心得",
+    "NILE ダメージケア レビュー"
+   ],
+   "videos": [
+    {
+     "id": "DcNxJ4hS08U",
+     "title": "埃及尼羅河郵輪，五天四夜多少錢？值得來體驗嗎？【2025埃及之旅ep4】埃及旅遊攻略・盧克索・阿斯旺・亞斯文・阿布辛貝・遊輪旅遊體驗・埃及自由行・埃及美食Egypt Nile River Cruise",
+     "channel": "G先生的日本旅居生活vlog",
+     "date": "2025-02-14",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/DcNxJ4hS08U/mqdefault.jpg",
+     "views": 570960
+    },
+    {
+     "id": "oOvlP_-0Iaw",
+     "title": "【亞斯文】尼羅河豪華遊輪之旅！包吃包住包神廟不到！一個晚上不到2000台幣！ Nile Cruise from Aswan to Luxor! Eng Sub",
+     "channel": "融融歷險記Ben's Adventure",
+     "date": "2022-11-12",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/oOvlP_-0Iaw/mqdefault.jpg",
+     "views": 444529
+    },
+    {
+     "id": "PTzKobR1Kqg",
+     "title": "開箱埃及尼羅河郵輪！26,000台幣值得嗎？遭遇此趟埃及最大騙局！！小心路克索騙子！Nile River Cruise【4K】｜內內",
+     "channel": "內內 Nene",
+     "date": "2024-03-17",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/PTzKobR1Kqg/mqdefault.jpg",
+     "views": 306273
+    }
+   ]
+  },
+  "rise-store:10000480": {
+   "date": "2026-12-06",
+   "q": [
+    "NILE 心得",
+    "NILE ダメージケア レビュー"
+   ],
+   "videos": [
+    {
+     "id": "t8aweVNs31A",
+     "title": "[電影預告]《尼羅河謀殺案》(Death On The Nile) 香港版首回預告  (中文字幕）",
+     "channel": "20th Century Studios HK",
+     "date": "2020-08-19",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/t8aweVNs31A/mqdefault.jpg",
+     "views": 4606
+    },
+    {
+     "id": "CzM-_HBAvO4",
+     "title": "[電影預告] 《尼羅河謀殺案》(Death on the Nile) 香港電影預告 (中文字幕)",
+     "channel": "20th Century Studios HK",
+     "date": "2021-12-22",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/CzM-_HBAvO4/mqdefault.jpg",
+     "views": 4570
+    },
+    {
+     "id": "ZEZCZ-Ii8BQ",
+     "title": "Nileナイル濃密泡スカルプシャンプーの徹底解説っ！#シャンプー #市販シャンプー",
+     "channel": "labyness株式会社　西尾隆介と愉快な仲間達",
+     "date": "2023-10-18",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/ZEZCZ-Ii8BQ/mqdefault.jpg",
+     "views": 102990
+    }
+   ]
+  },
+  "tsurunishi:10000283": {
+   "date": "2026-12-06",
+   "q": [
+    "オルナオーガニック ノンシリコン レビュー"
+   ],
+   "videos": [
+    {
+     "id": "IDUeH9RP5qs",
+     "title": "Amazonベストセラー楽天1位のオーガニックシャンプーを美容師が徹底レビューします！【オルナオーガニック】",
+     "channel": "あなたの髪を美しくするチャンネル",
+     "date": "2021-07-09",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/IDUeH9RP5qs/mqdefault.jpg",
+     "views": 31677
+    }
+   ]
+  },
+  "rise-store:10000248": {
+   "date": "2026-12-06",
+   "q": [
+    "NILE 心得",
+    "NILE スカルプシャンプー レビュー"
+   ],
+   "videos": [
+    {
+     "id": "DcNxJ4hS08U",
+     "title": "埃及尼羅河郵輪，五天四夜多少錢？值得來體驗嗎？【2025埃及之旅ep4】埃及旅遊攻略・盧克索・阿斯旺・亞斯文・阿布辛貝・遊輪旅遊體驗・埃及自由行・埃及美食Egypt Nile River Cruise",
+     "channel": "G先生的日本旅居生活vlog",
+     "date": "2025-02-14",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/DcNxJ4hS08U/mqdefault.jpg",
+     "views": 570961
+    },
+    {
+     "id": "oOvlP_-0Iaw",
+     "title": "【亞斯文】尼羅河豪華遊輪之旅！包吃包住包神廟不到！一個晚上不到2000台幣！ Nile Cruise from Aswan to Luxor! Eng Sub",
+     "channel": "融融歷險記Ben's Adventure",
+     "date": "2022-11-12",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/oOvlP_-0Iaw/mqdefault.jpg",
+     "views": 444529
+    },
+    {
+     "id": "PTzKobR1Kqg",
+     "title": "開箱埃及尼羅河郵輪！26,000台幣值得嗎？遭遇此趟埃及最大騙局！！小心路克索騙子！Nile River Cruise【4K】｜內內",
+     "channel": "內內 Nene",
+     "date": "2024-03-17",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/PTzKobR1Kqg/mqdefault.jpg",
+     "views": 306273
+    }
+   ]
+  },
+  "exception5251:10000489": {
+   "date": "2026-12-06",
+   "q": [
+    "SNS o-00007 心得",
+    "SNS o-00007 レビュー"
+   ],
+   "videos": []
+  },
+  "eunicedress:10001921": {
+   "date": "2026-12-06",
+   "q": [
+    "UV-C 心得",
+    "UV-C スピード レビュー"
+   ],
+   "videos": []
+  },
+  "azusa:10000193": {
+   "date": "2026-12-06",
+   "q": [
+    "ストレート ダメージ レビュー"
+   ],
+   "videos": [
+    {
+     "id": "sIGdy6q5zvc",
+     "title": "ダイソンのエアストレート✨やっとゲットしたああああ!!!!!!!!!",
+     "channel": "やみちゃんねる。",
+     "date": "2024-08-19",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/sIGdy6q5zvc/mqdefault.jpg",
+     "views": 3865841
+    },
+    {
+     "id": "HvHDmnmr53Y",
+     "title": "梳かすだけでストレートヘアになるブラシって本当〜？！？！",
+     "channel": "コスメヲタちゃんねるサラ",
+     "date": "2026-06-20",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/HvHDmnmr53Y/mqdefault.jpg",
+     "views": 1623431
+    },
+    {
+     "id": "ktlbcW4JR8E",
+     "title": "くせ毛さん&amp;うねりやすい方必見⚠️真っ直ぐになるストレートアイロン9種類比較",
+     "channel": "水越みさと",
+     "date": "2025-07-22",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/ktlbcW4JR8E/mqdefault.jpg",
+     "views": 1132733
+    }
+   ]
+  },
+  "azusa:10000180": {
+   "date": "2026-12-06",
+   "q": [
+    "モード ダメージ レビュー"
+   ],
+   "videos": [
+    {
+     "id": "J5ZkOZDy9VU",
+     "title": "SEKIRO 8周目ハードモード全ボスノーダメージ NG+7 Hard Mode All Bosses No Damage",
+     "channel": "YUU",
+     "date": "2019-04-21",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/J5ZkOZDy9VU/mqdefault.jpg",
+     "views": 5141309
+    },
+    {
+     "id": "6LGq2OaDTVw",
+     "title": "【1800億ダメージ】遂に追加されたエンドレスモードを無限に強くなる爆発ビルドで地雷大活躍する【Deep Rock Galactic: Survivor - Heavy Duty Expansion】",
+     "channel": "Hultutigamer",
+     "date": "2026-05-01",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/6LGq2OaDTVw/mqdefault.jpg",
+     "views": 9832
+    }
+   ]
+  },
+  "suisosum-shop:10000200": {
+   "date": "2026-12-06",
+   "q": [
+    "アッシュアンド ラベンダー レビュー"
+   ],
+   "videos": []
+  },
+  "e-kit:10042872": {
+   "date": "2026-12-06",
+   "q": [
+    "オートソープディスペンサー ハンドソープ レビュー"
+   ],
+   "videos": [
+    {
+     "id": "CSMXBRQms7g",
+     "title": "1万円高級オートソープディスペンサー【正直レビュー】使い心地は？デメリットは？",
+     "channel": "MEGURI  〜Smile Life〜",
+     "date": "2021-05-03",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/CSMXBRQms7g/mqdefault.jpg",
+     "views": 37385
     }
    ]
   }
