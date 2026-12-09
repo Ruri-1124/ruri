@@ -1,6 +1,6 @@
 {
  "_說明": "排行前面商品的 YouTube 評測影片（每天最多更新 20 件、每件 14 天重查一次）。",
- "updated": "2026-12-08T00:31+08:00",
+ "updated": "2026-12-09T14:53+08:00",
  "items": {
   "rakuten24:11405676": {
    "date": "2026-11-19",
@@ -1319,9 +1319,9 @@
    "videos": []
   },
   "tsurunishi:10001332": {
-   "date": "2026-11-24",
+   "date": "2026-12-09",
    "q": [
-    "オルナオーガニックトータルケア リペアトリートメント レビュー"
+    "オルナオーガニック トータルケア レビュー"
    ],
    "videos": []
   },
@@ -1396,10 +1396,10 @@
    ]
   },
   "mycosmeticbox:10000138": {
-   "date": "2026-11-24",
+   "date": "2026-12-09",
    "q": [
-    "BLACKFRIDAY kinujo 心得",
-    "BLACKFRIDAY kinujo レビュー"
+    "KH301 kinujo 心得",
+    "KH301 kinujo レビュー"
    ],
    "videos": []
   },
@@ -4041,6 +4041,113 @@
    "date": "2026-12-08",
    "q": [
     "クオリタス シルキーイオン レビュー"
+   ],
+   "videos": []
+  },
+  "tsurunishi:10001261": {
+   "date": "2026-12-09",
+   "q": [
+    "コンディショナー サロンシャンプー レビュー"
+   ],
+   "videos": []
+  },
+  "asiabnc:10000397": {
+   "date": "2026-12-09",
+   "q": [
+    "ROOM marie 心得",
+    "ROOM コラボ レビュー"
+   ],
+   "videos": []
+  },
+  "velus:10000119": {
+   "date": "2026-12-09",
+   "q": [
+    "PILIEMO 心得",
+    "PILIEMO ブースター レビュー"
+   ],
+   "videos": []
+  },
+  "angfa:10009846": {
+   "date": "2026-12-09",
+   "q": [
+    "アンド クレアージュ レビュー"
+   ],
+   "videos": []
+  },
+  "kobe-beauty-labo:10002650": {
+   "date": "2026-12-09",
+   "q": [
+    "ダメージ カラープレゼント レビュー"
+   ],
+   "videos": [
+    {
+     "id": "MbuJczyfcfk",
+     "title": "【ヘアケア徹底比較】人気シャンプー&amp;トリートメントを実際に使い続けて11種類レビュー！おすすめは？ダメージケアは？【サロン専売品/美容室専売品ver】",
+     "channel": "水越みさと",
+     "date": "2025-03-22",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/MbuJczyfcfk/mqdefault.jpg",
+     "views": 367079
+    }
+   ]
+  },
+  "r-kojima:11672851": {
+   "date": "2026-12-09",
+   "q": [
+    "PHILIPS 心得",
+    "PHILIPS フィリップス レビュー"
+   ],
+   "videos": [
+    {
+     "id": "rLEW2ziO0vA",
+     "title": "盼了三年...終於換了新咖啡機！PHILIPS全自動咖啡機開箱「Men&#39;s Game玩物誌」",
+     "channel": "Men's Game 玩物誌",
+     "date": "2025-03-15",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/rLEW2ziO0vA/mqdefault.jpg",
+     "views": 155503
+    },
+    {
+     "id": "DIiEUPHtSu0",
+     "title": "Philips baristina 這台ㄧ滑極萃義式咖啡機真的是太好用，太炫了啦！",
+     "channel": "Jazz Papa",
+     "date": "2026-06-10",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/DIiEUPHtSu0/mqdefault.jpg",
+     "views": 132611
+    },
+    {
+     "id": "Bc_RlCSHXQg",
+     "title": "[琮哥開箱]PHILIPS飛利浦金小萬開箱介紹實際使用心得，順便教你超簡易滷焢肉，HD2195智慧萬用鍋 #非業配",
+     "channel": "琮哥",
+     "date": "2024-02-26",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/Bc_RlCSHXQg/mqdefault.jpg",
+     "views": 60844
+    }
+   ]
+  },
+  "askrtech:10000946": {
+   "date": "2026-12-09",
+   "q": [
+    "モード ミスト レビュー"
+   ],
+   "videos": [
+    {
+     "id": "AsK9WIm1EVE",
+     "title": "〔TOTO〕コンフォートウエーブシャワー 3モード（ミスト）機能動画",
+     "channel": "TOTO株式会社 / TOTO LTD.",
+     "date": "2024-06-06",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/AsK9WIm1EVE/mqdefault.jpg",
+     "views": 11796
+    }
+   ]
+  },
+  "suisosum-shop:10000048": {
+   "date": "2026-12-09",
+   "q": [
+    "アッシュアンド ナノバブル レビュー"
    ],
    "videos": []
   }
