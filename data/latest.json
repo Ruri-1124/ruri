@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T14:46+08:00",
+ "updated": "2026-12-10T02:30+08:00",
  "groups": {
   "beauty": [
    {
@@ -1569,6 +1569,19 @@
     "shopCode": "salonmoon",
     "image": "https://thumbnail.image.rakuten.co.jp/@0_gold/salonmoon/slm106/flick/slm106_108_f_00_ra_ss.jpg?_ex=300x300",
     "url": "https://hb.afl.rakuten.co.jp/hgc/g00t6tgo.nrqgi944.g00t6tgo.nrqgj01a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsalonmoon%2Fslm-006%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01"
+   },
+   {
+    "rank": 22,
+    "itemCode": "ebest:12821085",
+    "itemName": "パナソニック Panasonic ES-L650U-K メンズシェーバー ラムダッシュ プロ6 6枚刃 洗浄機なし ESL650UK",
+    "price": 46956,
+    "rating": 4.0,
+    "reviews": 1,
+    "shopName": "イーベストPC・家電館",
+    "shopCode": "ebest",
+    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/ebest/cabinet/444/4549980852385.jpg?_ex=300x300",
+    "url": "https://hb.afl.rakuten.co.jp/hgc/g00pksho.nrqgifb8.g00pksho.nrqgj4e0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Febest%2F4549980852385%2F&rafcid=wsc_i_ra_f22df348-caf1-434d-9f6b-56c437324d01",
+    "exclude": "健康家電"
    },
    {
     "rank": 21,
