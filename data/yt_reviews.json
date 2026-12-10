@@ -1,6 +1,6 @@
 {
  "_說明": "排行前面商品的 YouTube 評測影片（每天最多更新 20 件、每件 14 天重查一次）。",
- "updated": "2026-12-10T02:38+08:00",
+ "updated": "2026-12-11T04:26+08:00",
  "items": {
   "rakuten24:11405676": {
    "date": "2026-11-19",
@@ -1627,7 +1627,7 @@
    ]
   },
   "byurjapan:10000005": {
-   "date": "2026-11-27",
+   "date": "2026-12-11",
    "q": [
     "セラムフィット フルカバー レビュー"
    ],
@@ -1639,7 +1639,7 @@
      "date": "2023-09-07",
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/a73G2fMBq6M/mqdefault.jpg",
-     "views": 150986
+     "views": 152826
     },
     {
      "id": "xeUcJ4CNiEY",
@@ -1648,7 +1648,7 @@
      "date": "2023-09-08",
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/xeUcJ4CNiEY/mqdefault.jpg",
-     "views": 42438
+     "views": 42485
     }
    ]
   },
@@ -1739,7 +1739,7 @@
    ]
   },
   "suisosum-shop:10000001": {
-   "date": "2026-11-27",
+   "date": "2026-12-11",
    "q": [
     "アッシュアンド ナノバブル レビュー"
    ],
@@ -4146,6 +4146,230 @@
   },
   "suisosum-shop:10000048": {
    "date": "2026-12-09",
+   "q": [
+    "アッシュアンド ナノバブル レビュー"
+   ],
+   "videos": []
+  },
+  "tsurunishi:10001040": {
+   "date": "2026-12-11",
+   "q": [
+    "オルナオーガニック モイスチャー レビュー"
+   ],
+   "videos": [
+    {
+     "id": "IDUeH9RP5qs",
+     "title": "Amazonベストセラー楽天1位のオーガニックシャンプーを美容師が徹底レビューします！【オルナオーガニック】",
+     "channel": "あなたの髪を美しくするチャンネル",
+     "date": "2021-07-09",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/IDUeH9RP5qs/mqdefault.jpg",
+     "views": 31798
+    }
+   ]
+  },
+  "tsurunishi:10001212": {
+   "date": "2026-12-11",
+   "q": [
+    "オルナオーガニック ボトル レビュー"
+   ],
+   "videos": [
+    {
+     "id": "IDUeH9RP5qs",
+     "title": "Amazonベストセラー楽天1位のオーガニックシャンプーを美容師が徹底レビューします！【オルナオーガニック】",
+     "channel": "あなたの髪を美しくするチャンネル",
+     "date": "2021-07-09",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/IDUeH9RP5qs/mqdefault.jpg",
+     "views": 31798
+    }
+   ]
+  },
+  "veramoreofficial:10000023": {
+   "date": "2026-12-11",
+   "q": [
+    "PHA 心得",
+    "PHA コラボセット レビュー"
+   ],
+   "videos": [
+    {
+     "id": "-_8d3f05N6I",
+     "title": "[SOME BY MI] AHA BHA PHA 30 Days Miracle Toner",
+     "channel": "STYLE KOREAN",
+     "date": "2018-06-19",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/-_8d3f05N6I/mqdefault.jpg",
+     "views": 215741
+    }
+   ]
+  },
+  "anuajapan:10000405": {
+   "date": "2026-12-11",
+   "q": [
+    "ANUA OFF+ 心得",
+    "ANUA OFF+ レビュー"
+   ],
+   "videos": [
+    {
+     "id": "TA2q7qTOSH4",
+     "title": "【Anuaメガ割BOX】今年最後のQoo10メガ割で狙うべきBOXはこれ！Anua企画BOXを1~3軍に振り分け！#スキンケア #qoo10 #メガ割 #メガ割BOX #anua",
+     "channel": "美容オタクのダン",
+     "date": "2026-11-16",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/TA2q7qTOSH4/mqdefault.jpg",
+     "views": 79998
+    },
+    {
+     "id": "IFe88-_cdQU",
+     "title": "【Anua企画BOX】夏のQoo10メガ割で狙うべきAnuaの企画BOXを全種類ガチ格付け！みんなはどれ買う？ #スキンケア #qoo10 #メガ割 #アヌア #anua",
+     "channel": "美容オタクのダン",
+     "date": "2026-05-26",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/IFe88-_cdQU/mqdefault.jpg",
+     "views": 58474
+    },
+    {
+     "id": "xEmSTDs2QfA",
+     "title": "【自腹レビュー】Anuaアゼライン酸15％美容液2週間使って分かったことや注意点⚠️",
+     "channel": "美肌革命ビニール肌おもち",
+     "date": "2024-10-25",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/xEmSTDs2QfA/mqdefault.jpg",
+     "views": 20790
+    }
+   ]
+  },
+  "kobe-beauty-labo:10002812": {
+   "date": "2026-12-11",
+   "q": [
+    "YOLU yoru 心得",
+    "YOLU yoru レビュー"
+   ],
+   "videos": []
+  },
+  "dalba:10000426": {
+   "date": "2026-12-11",
+   "q": [
+    "d'Alba 心得",
+    "d'Alba プランピング レビュー"
+   ],
+   "videos": []
+  },
+  "suntorywellness:10000443": {
+   "date": "2026-12-11",
+   "q": [
+    "VARON 心得",
+    "VARON オールインワンセラム レビュー"
+   ],
+   "videos": [
+    {
+     "id": "CWjlomsqDZc",
+     "title": "🌟男人的臉，也值得專屬對待！風靡日本的All in One男性臉部保養品【VARON汎倫日本銀光瓶】",
+     "channel": "同學來了",
+     "date": "2025-08-12",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/CWjlomsqDZc/mqdefault.jpg",
+     "views": 4658449
+    },
+    {
+     "id": "ZgHLj7Y25QU",
+     "title": "【2026 男生升級推薦】為什麼我也開始保養了？投資自己：型男養成計畫| 謝秉鈞Attila.VARON汎倫 紳仕多效活顏精華 |",
+     "channel": "開箱找秉鈞",
+     "date": "2026-01-16",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/ZgHLj7Y25QU/mqdefault.jpg",
+     "views": 34328
+    },
+    {
+     "id": "7wmI-I2XLCM",
+     "title": "サントリー「金のヴァロン」を正直レビュー！VARONマスターズブレンドは何が違う？",
+     "channel": "ハダミス",
+     "date": "2025-03-22",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/7wmI-I2XLCM/mqdefault.jpg",
+     "views": 11994
+    }
+   ]
+  },
+  "suisosum-shop:10000330": {
+   "date": "2026-12-11",
+   "q": [
+    "パック シートマスク レビュー"
+   ],
+   "videos": [
+    {
+     "id": "ntx924XtMPA",
+     "title": "【保存版】スキンケアスペシャリストが解説‼️どれ買えばいい？🫣クリアターンのパック7種類徹底比較📝NO案件🛍️#スキンケア#大学生 #美容#パック#コスメ",
+     "channel": "りんかのお部屋 【Rinka】",
+     "date": "2025-08-19",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/ntx924XtMPA/mqdefault.jpg",
+     "views": 956528
+    },
+    {
+     "id": "phP7zZO7l1A",
+     "title": "メラノCCパック使い切りレビュー🍋",
+     "channel": "Meg | 41歳の生き方",
+     "date": "2025-03-02",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/phP7zZO7l1A/mqdefault.jpg",
+     "views": 167223
+    },
+    {
+     "id": "LX4Yqs1QcSo",
+     "title": "【有益】色々使ってみてやっとたどり着いた！肌がきれいになる！最高で最強のフェイスマスク・フェイスパック・シートマスク【ガルちゃん】",
+     "channel": "ガルちゃん美容ラボ【ガルちゃんまとめ】",
+     "date": "2024-09-14",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/LX4Yqs1QcSo/mqdefault.jpg",
+     "views": 71028
+    }
+   ]
+  },
+  "velus:10000030": {
+   "date": "2026-12-11",
+   "q": [
+    "food 心得",
+    "food ニキビ レビュー"
+   ],
+   "videos": [
+    {
+     "id": "SejU1ykEjGA",
+     "title": "月瘦七公斤消脂餐 #減脂 #減脂料理 #減脂肪 #減脂增肌 #蛋白質 #馬鈴薯 #food #簡單食譜",
+     "channel": "綠綠愛煮",
+     "date": "2025-03-22",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/SejU1ykEjGA/mqdefault.jpg",
+     "views": 1572682
+    }
+   ]
+  },
+  "suisosum-shop:10000237": {
+   "date": "2026-12-11",
+   "q": [
+    "アッシュアンド オーガニック レビュー"
+   ],
+   "videos": []
+  },
+  "tsurunishi:10001031": {
+   "date": "2026-12-11",
+   "q": [
+    "オルナオーガニック スカルプ レビュー"
+   ],
+   "videos": [
+    {
+     "id": "IDUeH9RP5qs",
+     "title": "Amazonベストセラー楽天1位のオーガニックシャンプーを美容師が徹底レビューします！【オルナオーガニック】",
+     "channel": "あなたの髪を美しくするチャンネル",
+     "date": "2021-07-09",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/IDUeH9RP5qs/mqdefault.jpg",
+     "views": 31798
+    }
+   ]
+  },
+  "suisosum-shop:10000049": {
+   "date": "2026-12-11",
    "q": [
     "アッシュアンド ナノバブル レビュー"
    ],
