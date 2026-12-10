@@ -1491,13 +1491,44 @@
     const t = ((LABELS[p.id] || {}).brand || p.brand || "") + " " + (p.jp || p.name || "");
     return OYB.find(b => b.match.some(m => t.toLowerCase().includes(m.toLowerCase())));
   }
+  // Olive Young 全球站只認英文：用「品牌＋英文品項」搜尋，例如「TIRTIR Cushion」，比只搜品牌更容易找到那件商品
+  // （中文字搜尋會沒有結果，所以品項一律用英文）
+  const OY_TYPE_EN = { concealer: "Concealer", powder: "Powder", cheek: "Blush", highlight: "Highlighter", eye: "Eyeshadow", liner: "Liner", mascara: "Mascara", lash: "Lash", brow: "Brow", lip: "Lip",
+    cleansing: "Cleansing", wash: "Cleanser", pad: "Pad", toner: "Toner", serum: "Serum", emulsion: "Cream", mask: "Mask", sunscreen: "Sun", body: "Body", shampoo: "Shampoo", hairoil: "Hair", styling: "Hair", scalp: "Scalp" };
+  // 以下都是 2026-12-10 在 Olive Young 全球站實測的結果
+  // Olive Young 上的品牌寫法不一樣
+  const OY_ALIAS = { "ma:nyo": "manyo", "Dr.Althea": "Dr. Althea", "LADOR": "La'dor", "LUVSCENT": "LUV SCENT" };
+  // 「品牌＋品項」搜不到，但品牌有賣 → 只搜品牌
+  const OY_NOHIT = new Set(["ABOUT TONE Blush", "Abib Body", "ByUR Blush", "ByUR Mask", "CLIO Pad", "Demaf Toner", "ETUDE Blush", "ETUDE Eyeshadow", "ETUDE Scalp",
+    "FORENCOS Concealer", "JENNIE Body", "MISSHA Brow", "MISSHA Cushion", "MISSHA Eyeshadow", "NATURE REPUBLIC Body", "VDL Concealer", "VDL Eyeshadow", "VERAMORE Mask",
+    "aprilskin Pad", "d'Alba Cushion", "dasique Eyeshadow", "espoir BB Cream", "medicube Scalp", "milktouch Primer", "rom&nd Eyeshadow", "tfit BB Cream", "the SAEM Body",
+    "Dr. Althea Cleansing", "Dr. Althea Concealer", "Dr. Althea Cream", "La'dor Hair", "LUV SCENT Body", "manyo Sun", "manyo Toner"]);
+  // Olive Young 全球站沒有賣的品牌（搜不到，或被自動改成別的品牌）→ 不放 Olive Young 按鈕，改用蝦皮／日本樂天
+  const OY_NONE = new Set(["23years old", "D-RAY", "d-ray", "DEBEAUS", "FlowerKnows", "JUICE TO CLEANSE", "KOCOSTAR", "KINUI", "LAVIEN", "LOCO Beaute", "MJCARE", "MOTON",
+    "NINCHI GLITTER", "OPTATUM", "PHROSYNE", "Peach Blossom", "ROSE PDRN", "SPICARE", "TALITHA KOUM WHITE", "TAMBURINS", "TOPFACE", "berrisom", "cosmura", "mileda", "noera",
+    "DERMAL", "Makeup Set", "glow", "make", "meme"]);
+  const OY_NONE_Q = new Set(["meme Eyeshadow"]);
+  function oyTypeWord(p) {
+    const j = p.jp || "";
+    if (p.itype === "foundation") return /クッション|cushion/i.test(j) ? "Cushion" : "Foundation";
+    if (p.itype === "primer") return /BB/i.test(j) ? "BB Cream" : /CC/i.test(j) ? "CC Cream" : "Primer";
+    return OY_TYPE_EN[p.itype] || "";
+  }
   function oyFindLink(p) {
     const b = oyBrand(p);
-    if (b) return { name: b.name, url: b.link || b.search };
-    const br = String((LABELS[p.id] || {}).brand || p.isEx || p.isAw ? p.brand : knownBrand(p.jp || "", p.shop || "")).replace(/[（(].*?[)）]/g, "").replace(/[\u3040-\u30ff\u4e00-\u9fff]/g, "").trim();   // 認得出的品牌才拿去搜尋
-    if (br && !p.krSearch) return { name: br, url: "https://global.oliveyoung.com/tw/search/results?query=" + encodeURIComponent(br) };
-    const kw = p.itype && p.itype !== "other" ? typeLabel(p.itype).split("・")[0] : "";   // 認不出品牌：改用品項搜尋，例如「面膜」
-    return kw ? { name: kw, url: "https://global.oliveyoung.com/tw/search/results?query=" + encodeURIComponent(kw) } : null;
+    let br = b ? b.name : String((LABELS[p.id] || {}).brand || p.isEx || p.isAw ? p.brand : knownBrand(p.jp || "", p.shop || "")).split(/[／/]/)[0].replace(/[（(].*?[)）]/g, "").replace(/[\u3040-\u30ff\u4e00-\u9fff\uac00-\ud7af]/g, "").trim();   // 認得出的品牌才拿去搜尋
+    if (!b && p.krSearch) br = "";
+    if (OY_NONE.has(br)) return null;
+    br = OY_ALIAS[br] || br;
+    const w = oyTypeWord(p), zh = p.itype && p.itype !== "other" ? typeLabel(p.itype).split("・")[0] : "";
+    let q = [br, w].filter(Boolean).join(" ");
+    if (OY_NONE_Q.has(q)) return null;
+    if (br && (!w || OY_NOHIT.has(q))) q = br;
+    if (!q) return null;
+    const zh2 = w === "Cushion" ? "氣墊" : zh;
+    const name = br ? (q === br ? br : br + " " + zh2) : zh2;
+    const label = br ? "去 Olive Young 找 " + name : "看 Olive Young 的" + name;   // 認不出品牌：只能帶到同品項的商品列表
+    return { name, label, q, url: "https://global.oliveyoung.com/tw/search/results?query=" + encodeURIComponent(q) };
   }
   function buyButtons(p, inline, compact) {
     if ((LABELS[p.id] || {}).noTW) return `<div class="rate">台灣不能當化粧品販售，本站不提供購買連結</div>`;
@@ -1508,7 +1539,7 @@
       const alts2 = [shopee ? ["在蝦皮搜尋", shopee] : null, tw ? [twBrand(p) ? "台灣樂天找 " + twBrand(p).name : "台灣樂天找找", tw] : null, p.url ? ["日本樂天（可能不寄台灣）", p.url] : null].filter(Boolean);
       // Olive Young 只能幫「商品頁」產生分潤連結，品牌搜尋頁不行，所以提醒讀者結帳時輸入優惠代碼（代碼也會算分潤）
       const codeTip = OY.code ? `<div class="codetip">結帳輸入代碼 <b>${esc(OY.code)}</b> 享 5% 折扣</div>` : "";
-      const m = a("buy oy", oyf.url, "去 Olive Young 找 " + esc(oyf.name)) + codeTip;
+      const m = a("buy oy", oyf.url, esc(oyf.label)) + codeTip;
       if (inline) return m + alts2.map(([t, h]) => a("buy ghost", h, t)).join("");
       if (compact) return m;
       return m + (alts2.length ? `<div class="alts">${alts2.map(([t, h]) => a("alt", h, t)).join("")}</div>` : "");
