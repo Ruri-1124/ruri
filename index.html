@@ -1210,7 +1210,7 @@
   const oyItem = (o, i) => {
     const cat = ["面膜", "防曬"].includes(o.cat) ? "保養" : o.cat;
     return { id: "oy:" + o.brand + ":" + o.name, isOY: true, hot: !!o.hot, brand: o.brand, name: o.name, desc: o.desc || "", cat, country: "韓國", tags: o.tags || [], skin: o.skin || [],
-      why: o.why, url: o.url, img: o.img, priceText: oyPrice(o), rank: i + 1, rating: 0, reviews: 0, price: 0, itype: o.type || itemType(cat, o.desc || "", "") };
+      why: o.why, url: o.url, oyPlain: !!o.needLink, img: o.img, priceText: oyPrice(o), rank: i + 1, rating: 0, reviews: 0, price: 0, itype: o.type || itemType(cat, o.desc || "", "") };
   };
 
   // 達人推薦的商品：圖片、價格、連結來自自動更新程式在樂天搜尋到的結果（找不到就沒有圖片）
@@ -1497,7 +1497,7 @@
     cleansing: "Cleansing", wash: "Cleanser", pad: "Pad", toner: "Toner", serum: "Serum", emulsion: "Cream", mask: "Mask", sunscreen: "Sun", body: "Body", shampoo: "Shampoo", hairoil: "Hair", styling: "Hair", scalp: "Scalp" };
   // 以下都是 2026-12-10 在 Olive Young 全球站實測的結果
   // Olive Young 上的品牌寫法不一樣
-  const OY_ALIAS = { "ma:nyo": "manyo", "Dr.Althea": "Dr. Althea", "LADOR": "La'dor", "LUVSCENT": "LUV SCENT" };
+  const OY_ALIAS = { "ma:nyo": "manyo", "Dr.Althea": "Dr. Althea", "ABOUT_TONE": "ABOUT TONE", "LADOR": "La'dor", "LUVSCENT": "LUV SCENT" };
   // 「品牌＋品項」搜不到，但品牌有賣 → 只搜品牌
   const OY_NOHIT = new Set(["ABOUT TONE Blush", "Abib Body", "ByUR Blush", "ByUR Mask", "CLIO Pad", "Demaf Toner", "ETUDE Blush", "ETUDE Eyeshadow", "ETUDE Scalp",
     "FORENCOS Concealer", "JENNIE Body", "MISSHA Brow", "MISSHA Cushion", "MISSHA Eyeshadow", "NATURE REPUBLIC Body", "VDL Concealer", "VDL Eyeshadow", "VERAMORE Mask",
@@ -1544,8 +1544,12 @@
       if (compact) return m;
       return m + (alts2.length ? `<div class="alts">${alts2.map(([t, h]) => a("alt", h, t)).join("")}</div>` : "");
     }
-    const main = p.isOY ? a("buy oy", p.url, "去 Olive Young") : (shopee ? a("buy shopee", shopee, "在蝦皮搜尋") : (p.url ? a("buy", p.url, "去日本樂天看看") : ""));
+    const main = p.isOY ? a("buy oy", p.url, "去 Olive Young") + (p.oyPlain && OY.code ? `<div class="codetip">結帳輸入代碼 <b>${esc(OY.code)}</b> 享 5% 折扣</div>` : "") : (shopee ? a("buy shopee", shopee, "在蝦皮搜尋") : (p.url ? a("buy", p.url, "去日本樂天看看") : ""));
+    // Olive Young 商品可能下架：另外放「在 Olive Young 搜尋同品牌同品項」當備用
+    const oyAlt = p.isOY ? (() => { const br = OY_ALIAS[p.brand] || p.brand, w = oyTypeWord(p), q = OY_NOHIT.has(br + " " + w) || !w ? br : br + " " + w;
+      return ["找不到？搜尋 " + br + (q === br ? "" : " " + (w === "Cushion" ? "氣墊" : typeLabel(p.itype).split("・")[0])), "https://global.oliveyoung.com/tw/search/results?query=" + encodeURIComponent(q)]; })() : null;
     const alts = [
+      oyAlt,
       p.isOY && shopee ? ["在蝦皮找找", shopee] : null,
       tw ? [twBrand(p) ? "台灣樂天找 " + twBrand(p).name : "台灣樂天找找", tw] : null,
       dkdBrand(p) ? ["DOKODEMO 日本直送", dkdBrand(p).link] : null,

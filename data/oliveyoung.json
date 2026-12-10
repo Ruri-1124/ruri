@@ -1,5 +1,5 @@
 {
- "_說明": "Olive Young 韓國美妝商品。每次從聯盟後台「建立內容」整理；url 是官方產生的專屬連結（不可自己修改）。hot=true 是這次在暢銷區的商品，沒在暢銷區的保留但 hot=false。type 是品項代號（同 index.html 的 ITYPES）。priceDate 是價格的日期，超過 14 天網站會自動不顯示金額。",
+ "_說明": "Olive Young 韓國美妝商品。每次從聯盟後台「建立內容」整理；url 是官方產生的專屬連結（不可自己修改）。hot=true 是這次在暢銷區的商品，沒在暢銷區的保留但 hot=false。type 是品項代號（同 index.html 的 ITYPES）。priceDate 是價格的日期，超過 14 天網站會自動不顯示金額。 needLink=true 表示原本的分潤連結失效，暫時用一般商品頁（讀者結帳輸入優惠代碼一樣算分潤），請從聯盟後台重新建立連結後換掉。",
  "sample": false,
  "updated": "2026-11-27",
  "code": "RURI112424",
@@ -7,23 +7,24 @@
  "items": [
   {
    "brand": "AESTURA",
-   "name": "AESTURA Atobarrier 365 Cream 80ml 雙入（＋Cera-HA 安瓶 15ml）",
+   "name": "AESTURA Atobarrier 365 Cream 80ml（2 種選擇）",
    "cat": "保養",
    "type": "emulsion",
    "desc": "乳霜",
-   "price": "NT$1,392",
-   "orig": "NT$1,859",
-   "priceDate": "2026-11-27",
+   "price": "NT$939",
+   "orig": "NT$1,044",
+   "priceDate": "2026-12-10",
    "hot": true,
    "added": "2026-11-27",
-   "why": "Olive Young 熱銷第 1，韓國很多人拿來當敏感肌的日常乳霜",
-   "url": "https://global.oliveyoung.com/if/rd?su=S69HD5BV",
-   "img": "https://cdn-image.oliveyoung.com/catalog/product/GA261044273/thumbnail/A00000100238605ko.jpg",
+   "why": "Olive Young 熱銷的 Atobarrier 365 乳霜單品（原本的雙入組已缺貨）",
+   "url": "https://global.oliveyoung.com/product/detail?prdtNo=GA240121573",
+   "img": "https://cdn-image.oliveyoung.com/catalog/product/GA240121573/thumbnail/92f98ec577524d8eab2a2d08d3b3568a.jpg",
    "tags": [],
    "skin": [
     "敏感肌",
     "乾肌"
-   ]
+   ],
+   "needLink": true
   },
   {
    "brand": "medicube",
@@ -352,20 +353,21 @@
   },
   {
    "brand": "Anua",
-   "name": "Anua 米 70 乳清爽膚水套裝 (精華 50 毫升 + 爽膚水 250 毫升 + 爽膚水 40 毫升)",
+   "name": "Anua Rice 70 Glow Milky Toner 250ml",
    "cat": "保養",
    "type": "toner",
-   "desc": "化妝水組",
-   "price": "NT$398",
-   "orig": "NT$2,207",
-   "priceDate": "2026-11-04",
+   "desc": "化妝水",
+   "price": "NT$585",
+   "orig": "NT$750",
+   "priceDate": "2026-12-10",
    "hot": false,
    "added": "2026-11-04",
-   "why": "Anua 米 70 系列的化妝水＋精華組合",
-   "url": "https://global.oliveyoung.com/if/rd?su=SAUZ4GJ3",
-   "img": "https://cdn-image.oliveyoung.com/prdtImg/1450/222bc70d-df7c-41e3-89dc-015cbac450ec.png",
+   "why": "Anua 米 70 系列的化妝水（原本的套組已下架）",
+   "url": "https://global.oliveyoung.com/product/detail?prdtNo=GA250329702",
+   "img": "https://cdn-image.oliveyoung.com/prdtImg/1259/a495e29c-dc03-4552-9d79-dc0e4641f901.png",
    "tags": [],
-   "skin": []
+   "skin": [],
+   "needLink": true
   },
   {
    "brand": "Centellian24",
@@ -420,20 +422,19 @@
   },
   {
    "brand": "Hanskin",
-   "name": "Hanskin 潔顏油與黑頭精華 150 毫升套裝 (+ 30 毫升) (3 種選項)",
+   "name": "Hanskin Cleansing Oil & Blackhead 200ml 雙入組（+30ml，3 種選擇）",
    "cat": "保養",
    "type": "cleansing",
    "desc": "卸妝油",
-   "price": "NT$398",
-   "orig": "NT$555",
-   "priceDate": "2026-11-04",
+   "priceDate": "",
    "hot": false,
    "added": "2026-11-04",
-   "why": "卸妝油＋精華的組合，新品",
-   "url": "https://global.oliveyoung.com/if/rd?su=JHHQX6T8",
-   "img": "https://cdn-image.oliveyoung.com/catalog/product/GA261144917/thumbnail/A00000025469553ko.jpg",
+   "why": "Hanskin 卸妝油的雙入組（原本的 150ml 套組已下架）",
+   "url": "https://global.oliveyoung.com/product/detail?prdtNo=GA260540010",
+   "img": "https://cdn-image.oliveyoung.com/catalog/product/GA260540010/thumbnail/3d87e5e4f3ed47688d541a92a5dc21ee.jpg",
    "tags": [],
-   "skin": []
+   "skin": [],
+   "needLink": true
   },
   {
    "brand": "VELY VELY",
@@ -555,23 +556,6 @@
    "skin": []
   },
   {
-   "brand": "ROSY KIN",
-   "name": "ROSY KIN PDRN 彩色唇膏 (14 色)",
-   "cat": "彩妝",
-   "type": "lip",
-   "desc": "唇膏",
-   "price": "NT$537",
-   "orig": "NT$621",
-   "priceDate": "2026-11-16",
-   "hot": false,
-   "added": "2026-11-04",
-   "why": "14 色可選的 PDRN 唇膏",
-   "url": "https://global.oliveyoung.com/if/rd?su=L83HUIT7",
-   "img": "https://cdn-image.oliveyoung.com/catalog/product/GA251235982/thumbnail/197f50c86b924de3aba90eef57ac8c61.jpg",
-   "tags": [],
-   "skin": []
-  },
-  {
    "brand": "ALTERNATIVE",
    "name": "ALTERNATIVE 泡泡眼影盤 (套裝/單色) (2 種選項)",
    "cat": "彩妝",
@@ -586,7 +570,8 @@
    "url": "https://global.oliveyoung.com/if/rd?su=DX82FNO7",
    "img": "https://cdn-image.oliveyoung.com/catalog/product/GA261044656/thumbnail/A00000100297110ko.jpg",
    "tags": [],
-   "skin": []
+   "skin": [],
+   "note": "2026-12-10 暫時缺貨"
   },
   {
    "brand": "OBgE",
@@ -606,21 +591,22 @@
    "skin": []
   },
   {
-   "brand": "EPAIS",
-   "name": "EPAIS 頭皮護髮乳 EX 150 毫升",
+   "brand": "epais",
+   "name": "epais Scalp Boosting Ampoule EX 150ml（單入／組合）",
    "cat": "髮品",
    "type": "scalp",
-   "desc": "頭皮護理",
+   "desc": "頭皮安瓶",
    "price": "NT$873",
    "orig": "NT$946",
-   "priceDate": "2026-11-04",
+   "priceDate": "2026-12-10",
    "hot": false,
    "added": "2026-11-04",
-   "why": "頭皮用的護理乳，新品",
-   "url": "https://global.oliveyoung.com/if/rd?su=QRAVAKOF",
-   "img": "https://cdn-image.oliveyoung.com/catalog/product/GA261144929/thumbnail/A00000026429905ko.jpg",
+   "why": "epais 頭皮系列（原本的頭皮護髮乳已下架）",
+   "url": "https://global.oliveyoung.com/product/detail?prdtNo=GA260842750",
+   "img": "https://cdn-image.oliveyoung.com/prdtImg/1035/cdcea621-0be8-48d8-a396-86c37653e742.jpg",
    "tags": [],
-   "skin": []
+   "skin": [],
+   "needLink": true
   },
   {
    "brand": "Dr.Althea",
@@ -981,20 +967,21 @@
   },
   {
    "brand": "dasique",
-   "name": "dasique Shadow Palette（眼影盤，套組／單盤 27 色）",
+   "name": "dasique Shadow Palette 2026 AWARDS 版（套組／單盤，27 色）",
    "cat": "彩妝",
    "type": "eye",
    "desc": "眼影盤",
    "price": "NT$721",
    "orig": "NT$849",
-   "priceDate": "2026-11-18",
+   "priceDate": "2026-12-10",
    "hot": false,
    "added": "2026-11-18",
-   "why": "9 色眼影盤，07 Milk Latte 是得獎色（AWARDS）",
-   "url": "https://global.oliveyoung.com/if/rd?su=G1I62H1E",
-   "img": "https://cdn-image.oliveyoung.com/catalog/product/GA210004842/thumbnail/A000000147801193ko.jpg",
+   "why": "dasique 眼影盤，2026 AWARDS 版本（舊連結已失效）",
+   "url": "https://global.oliveyoung.com/product/detail?prdtNo=GA261145082",
+   "img": "https://cdn-image.oliveyoung.com/catalog/product/GA261145082/thumbnail/1bf79b228eb54e8ab57be51bccfb03dc.jpg",
    "tags": [],
-   "skin": []
+   "skin": [],
+   "needLink": true
   },
   {
    "brand": "too cool for school",
