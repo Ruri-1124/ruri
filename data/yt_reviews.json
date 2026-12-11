@@ -1,6 +1,6 @@
 {
  "_說明": "排行前面商品的 YouTube 評測影片（每天最多更新 20 件、每件 14 天重查一次）。",
- "updated": "2026-12-11T04:26+08:00",
+ "updated": "2026-12-12T01:18+08:00",
  "items": {
   "rakuten24:11405676": {
    "date": "2026-11-19",
@@ -705,21 +705,11 @@
    ]
   },
   "tsurunishi:10000288": {
-   "date": "2026-11-21",
+   "date": "2026-12-12",
    "q": [
     "オルナオーガニック アウトバス レビュー"
    ],
-   "videos": [
-    {
-     "id": "IDUeH9RP5qs",
-     "title": "Amazonベストセラー楽天1位のオーガニックシャンプーを美容師が徹底レビューします！【オルナオーガニック】",
-     "channel": "あなたの髪を美しくするチャンネル",
-     "date": "2021-07-09",
-     "where": "日本",
-     "thumb": "https://i.ytimg.com/vi/IDUeH9RP5qs/mqdefault.jpg",
-     "views": 31379
-    }
-   ]
+   "videos": []
   },
   "harushop:10000037": {
    "date": "2026-11-21",
@@ -1559,7 +1549,7 @@
    ]
   },
   "loa-official:10000000": {
-   "date": "2026-11-26",
+   "date": "2026-12-12",
    "q": [
     "LOA OIL 心得",
     "LOA OIL レビュー"
@@ -1572,16 +1562,16 @@
      "date": "2026-02-22",
      "where": "台灣",
      "thumb": "https://i.ytimg.com/vi/qs59NGAqKt8/mqdefault.jpg",
-     "views": 17986
+     "views": 18403
     },
     {
      "id": "rj2izdB8UTQ",
      "title": "【髪の香水】LOAがあれば香水いらない説｜香り×スタイリングが強すぎた。",
-     "channel": "SATOSHI ASAZUMA アラサー男子の色気計画 天パの日常",
+     "channel": "SATOSHI ASAZUMA 30代の衣食住と髪",
      "date": "2025-05-15",
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/rj2izdB8UTQ/mqdefault.jpg",
-     "views": 60786
+     "views": 62299
     },
     {
      "id": "WBCO5Q4t-ZU",
@@ -1590,7 +1580,7 @@
      "date": "2025-02-17",
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/WBCO5Q4t-ZU/mqdefault.jpg",
-     "views": 52060
+     "views": 53733
     }
    ]
   },
@@ -1679,11 +1669,21 @@
    ]
   },
   "tsurunishi:10000666": {
-   "date": "2026-11-27",
+   "date": "2026-12-12",
    "q": [
     "オルナオーガニック ヘアオイルボトル レビュー"
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "IDUeH9RP5qs",
+     "title": "Amazonベストセラー楽天1位のオーガニックシャンプーを美容師が徹底レビューします！【オルナオーガニック】",
+     "channel": "あなたの髪を美しくするチャンネル",
+     "date": "2021-07-09",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/IDUeH9RP5qs/mqdefault.jpg",
+     "views": 31804
+    }
+   ]
   },
   "kobe-beauty-labo:10002218": {
    "date": "2026-11-27",
@@ -4372,6 +4372,57 @@
    "date": "2026-12-11",
    "q": [
     "アッシュアンド ナノバブル レビュー"
+   ],
+   "videos": []
+  },
+  "biohealboh:10000120": {
+   "date": "2026-12-12",
+   "q": [
+    "BIOHEALBOH 心得",
+    "BIOHEALBOH リフティングクリーム レビュー"
+   ],
+   "videos": []
+  },
+  "rakuten24:11285302": {
+   "date": "2026-12-12",
+   "q": [
+    "マキアージュ エッセンスリキッド レビュー"
+   ],
+   "videos": [
+    {
+     "id": "KSI12zsGePM",
+     "title": "【ドラッグストアで買える】人気のマキアージュ美容液ファンデ3種比較と使った感想",
+     "channel": "cosmemory「コスメモリー」",
+     "date": "2026-10-10",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/KSI12zsGePM/mqdefault.jpg",
+     "views": 165666
+    },
+    {
+     "id": "It85hP23cLA",
+     "title": "【すり鉢毛穴】待望のマキアージュ新作ファンデ！アップデートされて使いやすくなった😭10時間＆マスク徹底検証レビュー！",
+     "channel": "Manami",
+     "date": "2025-02-21",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/It85hP23cLA/mqdefault.jpg",
+     "views": 156366
+    },
+    {
+     "id": "Cj34JRwLBnA",
+     "title": "ドラッグストアで買えるマキアージュ新作ツヤファンデ！試してみました",
+     "channel": "コスメモリーのサブチャンネル",
+     "date": "2026-03-07",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/Cj34JRwLBnA/mqdefault.jpg",
+     "views": 149182
+    }
+   ]
+  },
+  "kobe-beauty-labo:10002365": {
+   "date": "2026-12-12",
+   "q": [
+    "yoru 心得",
+    "シャンプートリートメント yoru レビュー"
    ],
    "videos": []
   }
