@@ -1,0 +1,1244 @@
+{
+ "_說明": "酷澎（Coupang Partners）品牌搜尋連結。search 是酷澎搜尋網址；link 是使用者 2026-12-12 在酷澎分潤後台「分享任何頁面」官方產生的分潤短網址（coupa.ng，Sub id ruriweb）；之後也可以用 GitHub Action「產生酷澎分潤連結」（Partners API）重新產生，不可以自己修改。link 是空的品牌網站不會顯示按鈕。2026-12-11 用酷澎搜尋確認這些品牌有賣。",
+ "updated": "2026-12-12",
+ "subId": "ruriweb",
+ "brands": [
+  {
+   "name": "CANMAKE",
+   "group": "日本",
+   "search": "https://www.tw.coupang.com/search?q=CANMAKE",
+   "match": [
+    "CANMAKE",
+    "キャンメイク"
+   ],
+   "link": "https://coupa.ng/crQ0Xi"
+  },
+  {
+   "name": "CEZANNE",
+   "group": "日本",
+   "search": "https://www.tw.coupang.com/search?q=CEZANNE",
+   "match": [
+    "CEZANNE",
+    "セザンヌ"
+   ],
+   "link": "https://coupa.ng/crQZzR"
+  },
+  {
+   "name": "KATE",
+   "group": "日本",
+   "search": "https://www.tw.coupang.com/search?q=KATE",
+   "match": [
+    "KATE",
+    "ケイト"
+   ],
+   "link": "https://coupa.ng/crQZBz"
+  },
+  {
+   "name": "高絲",
+   "group": "日本",
+   "search": "https://www.tw.coupang.com/search?q=KOSE",
+   "match": [
+    "KOSE",
+    "高絲",
+    "コーセー"
+   ],
+   "link": "https://coupa.ng/crQZCf"
+  },
+  {
+   "name": "珂潤",
+   "group": "日本",
+   "search": "https://www.tw.coupang.com/search?q=Curel",
+   "match": [
+    "Curel",
+    "珂潤",
+    "キュレル"
+   ],
+   "link": "https://coupa.ng/crQZCH"
+  },
+  {
+   "name": "怡麗絲爾",
+   "group": "日本",
+   "search": "https://www.tw.coupang.com/search?q=ELIXIR",
+   "match": [
+    "ELIXIR",
+    "怡麗絲爾",
+    "エリクシール"
+   ],
+   "link": "https://coupa.ng/crQZDA"
+  },
+  {
+   "name": "心機",
+   "group": "日本",
+   "search": "https://www.tw.coupang.com/search?q=MAQuillAGE",
+   "match": [
+    "MAQuillAGE",
+    "心機",
+    "マキアージュ"
+   ],
+   "link": "https://coupa.ng/crQZD9"
+  },
+  {
+   "name": "安耐曬",
+   "group": "日本",
+   "search": "https://www.tw.coupang.com/search?q=ANESSA",
+   "match": [
+    "ANESSA",
+    "安耐曬",
+    "アネッサ"
+   ],
+   "link": "https://coupa.ng/crQZEL"
+  },
+  {
+   "name": "d program",
+   "group": "日本",
+   "search": "https://www.tw.coupang.com/search?q=d%20program",
+   "match": [
+    "d program",
+    "dプログラム",
+    "敏感話題"
+   ],
+   "link": "https://coupa.ng/crQZFq"
+  },
+  {
+   "name": "芳珂",
+   "group": "日本",
+   "search": "https://www.tw.coupang.com/search?q=FANCL",
+   "match": [
+    "FANCL",
+    "芳珂",
+    "ファンケル"
+   ],
+   "link": "https://coupa.ng/crQZGb"
+  },
+  {
+   "name": "Biore",
+   "group": "日本",
+   "search": "https://www.tw.coupang.com/search?q=Biore",
+   "match": [
+    "Biore",
+    "ビオレ",
+    "Bioré",
+    "蜜妮"
+   ],
+   "link": "https://coupa.ng/crQZGV"
+  },
+  {
+   "name": "獅王",
+   "group": "日本",
+   "search": "https://www.tw.coupang.com/search?q=LION",
+   "match": [
+    "LION",
+    "獅王",
+    "ライオン"
+   ],
+   "link": "https://coupa.ng/crQZHP"
+  },
+  {
+   "name": "SK-II",
+   "group": "日本",
+   "search": "https://www.tw.coupang.com/search?q=SK-II",
+   "match": [
+    "SK-II",
+    "SK2"
+   ],
+   "link": "https://coupa.ng/crQZIv"
+  },
+  {
+   "name": "黛珂",
+   "group": "日本",
+   "search": "https://www.tw.coupang.com/search?q=DECORTE",
+   "match": [
+    "DECORTE",
+    "黛珂",
+    "コスメデコルテ"
+   ],
+   "link": "https://coupa.ng/crQZIN"
+  },
+  {
+   "name": "KANEBO",
+   "group": "日本",
+   "search": "https://www.tw.coupang.com/search?q=KANEBO",
+   "match": [
+    "KANEBO",
+    "カネボウ",
+    "佳麗寶"
+   ],
+   "link": "https://coupa.ng/crQZI9"
+  },
+  {
+   "name": "ORBIS",
+   "group": "日本",
+   "search": "https://www.tw.coupang.com/search?q=ORBIS",
+   "match": [
+    "ORBIS",
+    "オルビス"
+   ],
+   "link": "https://coupa.ng/crQZJw"
+  },
+  {
+   "name": "艾天然",
+   "group": "日本",
+   "search": "https://www.tw.coupang.com/search?q=Attenir",
+   "match": [
+    "Attenir",
+    "艾天然",
+    "アテニア"
+   ],
+   "link": "https://coupa.ng/crQZJQ"
+  },
+  {
+   "name": "Heroine Make",
+   "group": "日本",
+   "search": "https://www.tw.coupang.com/search?q=Heroine%20Make",
+   "match": [
+    "Heroine Make",
+    "ヒロインメイク",
+    "KISSME"
+   ],
+   "link": "https://coupa.ng/crQZKi"
+  },
+  {
+   "name": "MAJOLICA MAJORCA",
+   "group": "日本",
+   "search": "https://www.tw.coupang.com/search?q=MAJOLICA%20MAJORCA",
+   "match": [
+    "MAJOLICA MAJORCA",
+    "マジョリカ"
+   ],
+   "link": "https://coupa.ng/crQZKJ"
+  },
+  {
+   "name": "Fujiko",
+   "group": "日本",
+   "search": "https://www.tw.coupang.com/search?q=Fujiko",
+   "match": [
+    "Fujiko",
+    "フジコ"
+   ],
+   "link": "https://coupa.ng/crQZLa"
+  },
+  {
+   "name": "dejavu",
+   "group": "日本",
+   "search": "https://www.tw.coupang.com/search?q=dejavu",
+   "match": [
+    "dejavu",
+    "デジャヴュ"
+   ],
+   "link": "https://coupa.ng/crQZLy"
+  },
+  {
+   "name": "SUQQU",
+   "group": "日本",
+   "search": "https://www.tw.coupang.com/search?q=SUQQU",
+   "match": [
+    "SUQQU"
+   ],
+   "link": "https://coupa.ng/crQZL8"
+  },
+  {
+   "name": "LUNASOL",
+   "group": "日本",
+   "search": "https://www.tw.coupang.com/search?q=LUNASOL",
+   "match": [
+    "LUNASOL",
+    "ルナソル"
+   ],
+   "link": "https://coupa.ng/crQZMH"
+  },
+  {
+   "name": "ADDICTION",
+   "group": "日本",
+   "search": "https://www.tw.coupang.com/search?q=ADDICTION",
+   "match": [
+    "ADDICTION",
+    "アディクション"
+   ],
+   "link": "https://coupa.ng/crQZNj"
+  },
+  {
+   "name": "江原道",
+   "group": "日本",
+   "search": "https://www.tw.coupang.com/search?q=Koh%20Gen%20Do",
+   "match": [
+    "Koh Gen Do",
+    "江原道"
+   ],
+   "link": "https://coupa.ng/crQZOB"
+  },
+  {
+   "name": "ALBION",
+   "group": "日本",
+   "search": "https://www.tw.coupang.com/search?q=ALBION",
+   "match": [
+    "ALBION",
+    "アルビオン"
+   ],
+   "link": "https://coupa.ng/crQZUQ"
+  },
+  {
+   "name": "MINON",
+   "group": "日本",
+   "search": "https://www.tw.coupang.com/search?q=MINON",
+   "match": [
+    "MINON",
+    "ミノン"
+   ],
+   "link": "https://coupa.ng/crQZZ1"
+  },
+  {
+   "name": "HAKU",
+   "group": "日本",
+   "search": "https://www.tw.coupang.com/search?q=HAKU",
+   "match": [
+    "HAKU"
+   ],
+   "link": "https://coupa.ng/crQZ0n"
+  },
+  {
+   "name": "INTEGRATE",
+   "group": "日本",
+   "search": "https://www.tw.coupang.com/search?q=INTEGRATE",
+   "match": [
+    "INTEGRATE",
+    "インテグレート"
+   ],
+   "link": "https://coupa.ng/crQZ0B"
+  },
+  {
+   "name": "LuLuLun",
+   "group": "日本",
+   "search": "https://www.tw.coupang.com/search?q=LuLuLun",
+   "match": [
+    "LuLuLun",
+    "ルルルン"
+   ],
+   "link": "https://coupa.ng/crQZ0U"
+  },
+  {
+   "name": "BARTH",
+   "group": "日本",
+   "search": "https://www.tw.coupang.com/search?q=BARTH",
+   "match": [
+    "BARTH",
+    "バース"
+   ],
+   "link": "https://coupa.ng/crQZ1o"
+  },
+  {
+   "name": "MILBON",
+   "group": "日本",
+   "search": "https://www.tw.coupang.com/search?q=MILBON",
+   "match": [
+    "MILBON",
+    "ミルボン"
+   ],
+   "link": "https://coupa.ng/crQZ1Y"
+  },
+  {
+   "name": "napla",
+   "group": "日本",
+   "search": "https://www.tw.coupang.com/search?q=napla",
+   "match": [
+    "napla",
+    "ナプラ"
+   ],
+   "link": "https://coupa.ng/crQZ2s"
+  },
+  {
+   "name": "ReFa",
+   "group": "日本",
+   "search": "https://www.tw.coupang.com/search?q=ReFa",
+   "match": [
+    "ReFa",
+    "リファ"
+   ],
+   "link": "https://coupa.ng/crQZ2S"
+  },
+  {
+   "name": "SALONIA",
+   "group": "日本",
+   "search": "https://www.tw.coupang.com/search?q=SALONIA",
+   "match": [
+    "SALONIA",
+    "サロニア"
+   ],
+   "link": "https://coupa.ng/crQZ3n"
+  },
+  {
+   "name": "KINUJO",
+   "group": "日本",
+   "search": "https://www.tw.coupang.com/search?q=KINUJO",
+   "match": [
+    "KINUJO",
+    "絹女"
+   ],
+   "link": "https://coupa.ng/crQZ3C"
+  },
+  {
+   "name": "TESCOM",
+   "group": "日本",
+   "search": "https://www.tw.coupang.com/search?q=TESCOM",
+   "match": [
+    "TESCOM",
+    "テスコム"
+   ],
+   "link": "https://coupa.ng/crQZ4g"
+  },
+  {
+   "name": "Panasonic",
+   "group": "日本",
+   "search": "https://www.tw.coupang.com/search?q=Panasonic",
+   "match": [
+    "Panasonic",
+    "國際牌"
+   ],
+   "link": "https://coupa.ng/crQZ4F"
+  },
+  {
+   "name": "&honey",
+   "group": "日本",
+   "search": "https://www.tw.coupang.com/search?q=%26honey",
+   "match": [
+    "&honey",
+    "アンドハニー"
+   ],
+   "link": "https://coupa.ng/crQZ5O"
+  },
+  {
+   "name": "YOLU",
+   "group": "日本",
+   "search": "https://www.tw.coupang.com/search?q=YOLU",
+   "match": [
+    "YOLU",
+    "ヨル"
+   ],
+   "link": "https://coupa.ng/crQZ6r"
+  },
+  {
+   "name": "BOTANIST",
+   "group": "日本",
+   "search": "https://www.tw.coupang.com/search?q=BOTANIST",
+   "match": [
+    "BOTANIST",
+    "ボタニスト"
+   ],
+   "link": "https://coupa.ng/crQZ71"
+  },
+  {
+   "name": "TSUBAKI",
+   "group": "日本",
+   "search": "https://www.tw.coupang.com/search?q=TSUBAKI",
+   "match": [
+    "TSUBAKI",
+    "思波綺"
+   ],
+   "link": "https://coupa.ng/crQZ8z"
+  },
+  {
+   "name": "Diane",
+   "group": "日本",
+   "search": "https://www.tw.coupang.com/search?q=Diane",
+   "match": [
+    "Diane",
+    "ダイアン"
+   ],
+   "link": "https://coupa.ng/crQZ9s"
+  },
+  {
+   "name": "肌研",
+   "group": "日本",
+   "search": "https://www.tw.coupang.com/search?q=%E8%82%8C%E7%A0%94",
+   "match": [
+    "肌研",
+    "Hada Labo",
+    "肌ラボ"
+   ],
+   "link": "https://coupa.ng/crQZ9X"
+  },
+  {
+   "name": "Melano CC",
+   "group": "日本",
+   "search": "https://www.tw.coupang.com/search?q=Melano%20CC",
+   "match": [
+    "Melano CC",
+    "メラノCC"
+   ],
+   "link": "https://coupa.ng/crQ0ad"
+  },
+  {
+   "name": "專科",
+   "group": "日本",
+   "search": "https://www.tw.coupang.com/search?q=%E5%B0%88%E7%A7%91",
+   "match": [
+    "專科",
+    "SENKA",
+    "洗顔専科"
+   ],
+   "link": "https://coupa.ng/crQ0aE"
+  },
+  {
+   "name": "Bifesta",
+   "group": "日本",
+   "search": "https://www.tw.coupang.com/search?q=Bifesta",
+   "match": [
+    "Bifesta",
+    "ビフェスタ"
+   ],
+   "link": "https://coupa.ng/crQ0ba"
+  },
+  {
+   "name": "莎娜",
+   "group": "日本",
+   "search": "https://www.tw.coupang.com/search?q=%E8%8E%8E%E5%A8%9C",
+   "match": [
+    "莎娜",
+    "SANA",
+    "サナ"
+   ],
+   "link": "https://coupa.ng/crQ0bz"
+  },
+  {
+   "name": "Naturie",
+   "group": "日本",
+   "search": "https://www.tw.coupang.com/search?q=Naturie",
+   "match": [
+    "Naturie",
+    "ナチュリエ",
+    "薏仁"
+   ],
+   "link": "https://coupa.ng/crQ0ch"
+  },
+  {
+   "name": "DHC",
+   "group": "日本",
+   "search": "https://www.tw.coupang.com/search?q=DHC",
+   "match": [
+    "DHC"
+   ],
+   "link": "https://coupa.ng/crQ0cF"
+  },
+  {
+   "name": "Kracie",
+   "group": "日本",
+   "search": "https://www.tw.coupang.com/search?q=Kracie",
+   "match": [
+    "Kracie",
+    "クラシエ",
+    "葵緹亞"
+   ],
+   "link": "https://coupa.ng/crQ0c5"
+  },
+  {
+   "name": "Visee",
+   "group": "日本",
+   "search": "https://www.tw.coupang.com/search?q=Visee",
+   "match": [
+    "Visee",
+    "Visée",
+    "ヴィセ"
+   ],
+   "link": "https://coupa.ng/crQ0nO"
+  },
+  {
+   "name": "excel",
+   "group": "日本",
+   "search": "https://www.tw.coupang.com/search?q=excel",
+   "match": [
+    "excel",
+    "エクセル"
+   ],
+   "link": "https://coupa.ng/crQ0oc"
+  },
+  {
+   "name": "Love Liner",
+   "group": "日本",
+   "search": "https://www.tw.coupang.com/search?q=Love%20Liner",
+   "match": [
+    "Love Liner",
+    "ラブライナー"
+   ],
+   "link": "https://coupa.ng/crQ0ot"
+  },
+  {
+   "name": "shu uemura",
+   "group": "日本",
+   "search": "https://www.tw.coupang.com/search?q=shu%20uemura",
+   "match": [
+    "shu uemura",
+    "植村秀"
+   ],
+   "link": "https://coupa.ng/crQ0oZ"
+  },
+  {
+   "name": "肌膚之鑰",
+   "group": "日本",
+   "search": "https://www.tw.coupang.com/search?q=Cle%20de%20Peau",
+   "match": [
+    "Cle de Peau",
+    "Clé de Peau",
+    "肌膚之鑰"
+   ],
+   "link": "https://coupa.ng/crQ0pl"
+  },
+  {
+   "name": "POLA",
+   "group": "日本",
+   "search": "https://www.tw.coupang.com/search?q=POLA",
+   "match": [
+    "POLA",
+    "ポーラ"
+   ],
+   "link": "https://coupa.ng/crQ0pG"
+  },
+  {
+   "name": "理膚寶水",
+   "group": "歐美",
+   "search": "https://www.tw.coupang.com/search?q=LA%20ROCHE-POSAY",
+   "match": [
+    "LA ROCHE-POSAY",
+    "理膚寶水"
+   ],
+   "link": "https://coupa.ng/crQ0qa"
+  },
+  {
+   "name": "舒特膚",
+   "group": "歐美",
+   "search": "https://www.tw.coupang.com/search?q=Cetaphil",
+   "match": [
+    "Cetaphil",
+    "舒特膚"
+   ],
+   "link": "https://coupa.ng/crQ0pV"
+  },
+  {
+   "name": "NARS",
+   "group": "歐美",
+   "search": "https://www.tw.coupang.com/search?q=NARS",
+   "match": [
+    "NARS"
+   ],
+   "link": "https://coupa.ng/crQ0ra"
+  },
+  {
+   "name": "Dior",
+   "group": "歐美",
+   "search": "https://www.tw.coupang.com/search?q=Dior",
+   "match": [
+    "Dior"
+   ],
+   "link": "https://coupa.ng/crQ0rB"
+  },
+  {
+   "name": "聖羅蘭",
+   "group": "歐美",
+   "search": "https://www.tw.coupang.com/search?q=%E8%81%96%E7%BE%85%E8%98%AD",
+   "match": [
+    "聖羅蘭",
+    "YSL"
+   ],
+   "link": "https://coupa.ng/crQ0r4"
+  },
+  {
+   "name": "蘭蔻",
+   "group": "歐美",
+   "search": "https://www.tw.coupang.com/search?q=Lancome",
+   "match": [
+    "Lancome",
+    "Lancôme",
+    "蘭蔻"
+   ],
+   "link": "https://coupa.ng/crQ0sj"
+  },
+  {
+   "name": "CHANEL",
+   "group": "歐美",
+   "search": "https://www.tw.coupang.com/search?q=CHANEL",
+   "match": [
+    "CHANEL"
+   ],
+   "link": "https://coupa.ng/crQ0sC"
+  },
+  {
+   "name": "雅詩蘭黛",
+   "group": "歐美",
+   "search": "https://www.tw.coupang.com/search?q=Estee%20Lauder",
+   "match": [
+    "Estee Lauder",
+    "Estée Lauder",
+    "雅詩蘭黛"
+   ],
+   "link": "https://coupa.ng/crQ0sS"
+  },
+  {
+   "name": "芭比波朗",
+   "group": "歐美",
+   "search": "https://www.tw.coupang.com/search?q=Bobbi%20Brown",
+   "match": [
+    "Bobbi Brown",
+    "芭比波朗"
+   ],
+   "link": "https://coupa.ng/crQ0tj"
+  },
+  {
+   "name": "卡詩",
+   "group": "歐美",
+   "search": "https://www.tw.coupang.com/search?q=KERASTASE",
+   "match": [
+    "KERASTASE",
+    "卡詩",
+    "KÉRASTASE"
+   ],
+   "link": "https://coupa.ng/crQ0tQ"
+  },
+  {
+   "name": "MOROCCANOIL",
+   "group": "歐美",
+   "search": "https://www.tw.coupang.com/search?q=MOROCCANOIL",
+   "match": [
+    "MOROCCANOIL"
+   ],
+   "link": "https://coupa.ng/crQ0uc"
+  },
+  {
+   "name": "媚比琳",
+   "group": "歐美",
+   "search": "https://www.tw.coupang.com/search?q=Maybelline",
+   "match": [
+    "Maybelline",
+    "媚比琳"
+   ],
+   "link": "https://coupa.ng/crQ0uO"
+  },
+  {
+   "name": "REVLON",
+   "group": "歐美",
+   "search": "https://www.tw.coupang.com/search?q=REVLON",
+   "match": [
+    "REVLON"
+   ],
+   "link": "https://coupa.ng/crQ0vd"
+  },
+  {
+   "name": "Anua",
+   "group": "韓國",
+   "search": "https://www.tw.coupang.com/search?q=Anua",
+   "match": [
+    "Anua"
+   ],
+   "link": "https://coupa.ng/crQ0vx"
+  },
+  {
+   "name": "TIRTIR",
+   "group": "韓國",
+   "search": "https://www.tw.coupang.com/search?q=TIRTIR",
+   "match": [
+    "TIRTIR"
+   ],
+   "link": "https://coupa.ng/crQ0vV"
+  },
+  {
+   "name": "d'Alba",
+   "group": "韓國",
+   "search": "https://www.tw.coupang.com/search?q=d%27Alba",
+   "match": [
+    "d'Alba",
+    "dalba"
+   ],
+   "link": "https://coupa.ng/crQ0v4"
+  },
+  {
+   "name": "Torriden",
+   "group": "韓國",
+   "search": "https://www.tw.coupang.com/search?q=Torriden",
+   "match": [
+    "Torriden"
+   ],
+   "link": "https://coupa.ng/crQ0wJ"
+  },
+  {
+   "name": "numbuzin",
+   "group": "韓國",
+   "search": "https://www.tw.coupang.com/search?q=numbuzin",
+   "match": [
+    "numbuzin"
+   ],
+   "link": "https://coupa.ng/crQ0wZ"
+  },
+  {
+   "name": "ROUND LAB",
+   "group": "韓國",
+   "search": "https://www.tw.coupang.com/search?q=ROUND%20LAB",
+   "match": [
+    "ROUND LAB"
+   ],
+   "link": "https://coupa.ng/crQ0xs"
+  },
+  {
+   "name": "SKIN1004",
+   "group": "韓國",
+   "search": "https://www.tw.coupang.com/search?q=SKIN1004",
+   "match": [
+    "SKIN1004"
+   ],
+   "link": "https://coupa.ng/crQ0xU"
+  },
+  {
+   "name": "COSRX",
+   "group": "韓國",
+   "search": "https://www.tw.coupang.com/search?q=COSRX",
+   "match": [
+    "COSRX"
+   ],
+   "link": "https://coupa.ng/crQ0yp"
+  },
+  {
+   "name": "BIODANCE",
+   "group": "韓國",
+   "search": "https://www.tw.coupang.com/search?q=BIODANCE",
+   "match": [
+    "BIODANCE"
+   ],
+   "link": "https://coupa.ng/crQ0yL"
+  },
+  {
+   "name": "rom&nd",
+   "group": "韓國",
+   "search": "https://www.tw.coupang.com/search?q=rom%26nd",
+   "match": [
+    "rom&nd",
+    "romand"
+   ],
+   "link": "https://coupa.ng/crQ0zg"
+  },
+  {
+   "name": "CLIO",
+   "group": "韓國",
+   "search": "https://www.tw.coupang.com/search?q=CLIO",
+   "match": [
+    "CLIO"
+   ],
+   "link": "https://coupa.ng/crQ0zG"
+  },
+  {
+   "name": "peripera",
+   "group": "韓國",
+   "search": "https://www.tw.coupang.com/search?q=peripera",
+   "match": [
+    "peripera"
+   ],
+   "link": "https://coupa.ng/crQ0zV"
+  },
+  {
+   "name": "hince",
+   "group": "韓國",
+   "search": "https://www.tw.coupang.com/search?q=hince",
+   "match": [
+    "hince"
+   ],
+   "link": "https://coupa.ng/crQ0AG"
+  },
+  {
+   "name": "3CE",
+   "group": "韓國",
+   "search": "https://www.tw.coupang.com/search?q=3CE",
+   "match": [
+    "3CE"
+   ],
+   "link": "https://coupa.ng/crQ0A8"
+  },
+  {
+   "name": "dasique",
+   "group": "韓國",
+   "search": "https://www.tw.coupang.com/search?q=dasique",
+   "match": [
+    "dasique"
+   ],
+   "link": "https://coupa.ng/crQ0BS"
+  },
+  {
+   "name": "AMUSE",
+   "group": "韓國",
+   "search": "https://www.tw.coupang.com/search?q=AMUSE",
+   "match": [
+    "AMUSE"
+   ],
+   "link": "https://coupa.ng/crQ0Bs"
+  },
+  {
+   "name": "fwee",
+   "group": "韓國",
+   "search": "https://www.tw.coupang.com/search?q=fwee",
+   "match": [
+    "fwee"
+   ],
+   "link": "https://coupa.ng/crQ0Cp"
+  },
+  {
+   "name": "蘭芝",
+   "group": "韓國",
+   "search": "https://www.tw.coupang.com/search?q=LANEIGE",
+   "match": [
+    "LANEIGE",
+    "蘭芝"
+   ],
+   "link": "https://coupa.ng/crQ0C0"
+  },
+  {
+   "name": "innisfree",
+   "group": "韓國",
+   "search": "https://www.tw.coupang.com/search?q=innisfree",
+   "match": [
+    "innisfree",
+    "悅詩風吟"
+   ],
+   "link": "https://coupa.ng/crQ0Df"
+  },
+  {
+   "name": "魔女工廠",
+   "group": "韓國",
+   "search": "https://www.tw.coupang.com/search?q=%E9%AD%94%E5%A5%B3%E5%B7%A5%E5%BB%A0",
+   "match": [
+    "魔女工廠",
+    "ma:nyo",
+    "manyo"
+   ],
+   "link": "https://coupa.ng/crQ0DU"
+  },
+  {
+   "name": "AESTURA",
+   "group": "韓國",
+   "search": "https://www.tw.coupang.com/search?q=AESTURA",
+   "match": [
+    "AESTURA"
+   ],
+   "link": "https://coupa.ng/crQ0El"
+  },
+  {
+   "name": "Dr.Jart",
+   "group": "韓國",
+   "search": "https://www.tw.coupang.com/search?q=Dr.Jart",
+   "match": [
+    "Dr.Jart",
+    "Dr.Jart+"
+   ],
+   "link": "https://coupa.ng/crQ0E4"
+  },
+  {
+   "name": "medicube",
+   "group": "韓國",
+   "search": "https://www.tw.coupang.com/search?q=medicube",
+   "match": [
+    "medicube"
+   ],
+   "link": "https://coupa.ng/crQ0EK"
+  },
+  {
+   "name": "VT",
+   "group": "韓國",
+   "search": "https://www.tw.coupang.com/search?q=VT",
+   "match": [
+    "VT"
+   ],
+   "link": "https://coupa.ng/crQ0FB"
+  },
+  {
+   "name": "Abib",
+   "group": "韓國",
+   "search": "https://www.tw.coupang.com/search?q=Abib",
+   "match": [
+    "Abib"
+   ],
+   "link": "https://coupa.ng/crQ0F8"
+  },
+  {
+   "name": "mixsoon",
+   "group": "韓國",
+   "search": "https://www.tw.coupang.com/search?q=mixsoon",
+   "match": [
+    "mixsoon"
+   ],
+   "link": "https://coupa.ng/crQ0GC"
+  },
+  {
+   "name": "celimax",
+   "group": "韓國",
+   "search": "https://www.tw.coupang.com/search?q=celimax",
+   "match": [
+    "celimax"
+   ],
+   "link": "https://coupa.ng/crQ0GX"
+  },
+  {
+   "name": "ETUDE",
+   "group": "韓國",
+   "search": "https://www.tw.coupang.com/search?q=ETUDE",
+   "match": [
+    "ETUDE",
+    "伊蒂之屋"
+   ],
+   "link": "https://coupa.ng/crQ0Hu"
+  },
+  {
+   "name": "MISSHA",
+   "group": "韓國",
+   "search": "https://www.tw.coupang.com/search?q=MISSHA",
+   "match": [
+    "MISSHA"
+   ],
+   "link": "https://coupa.ng/crQ0H6"
+  },
+  {
+   "name": "Wakemake",
+   "group": "韓國",
+   "search": "https://www.tw.coupang.com/search?q=Wakemake",
+   "match": [
+    "Wakemake"
+   ],
+   "link": "https://coupa.ng/crQ0In"
+  },
+  {
+   "name": "KAHI",
+   "group": "韓國",
+   "search": "https://www.tw.coupang.com/search?q=KAHI",
+   "match": [
+    "KAHI"
+   ],
+   "link": "https://coupa.ng/crQ0IM"
+  },
+  {
+   "name": "espoir",
+   "group": "韓國",
+   "search": "https://www.tw.coupang.com/search?q=espoir",
+   "match": [
+    "espoir"
+   ],
+   "link": "https://coupa.ng/crQ0Je"
+  },
+  {
+   "name": "colorgram",
+   "group": "韓國",
+   "search": "https://www.tw.coupang.com/search?q=colorgram",
+   "match": [
+    "colorgram"
+   ],
+   "link": "https://coupa.ng/crQ0JD"
+  },
+  {
+   "name": "AHC",
+   "group": "韓國",
+   "search": "https://www.tw.coupang.com/search?q=AHC",
+   "match": [
+    "AHC"
+   ],
+   "link": "https://coupa.ng/crQ0Ki"
+  },
+  {
+   "name": "banila co",
+   "group": "韓國",
+   "search": "https://www.tw.coupang.com/search?q=banila%20co",
+   "match": [
+    "banila co"
+   ],
+   "link": "https://coupa.ng/crQ0JW"
+  },
+  {
+   "name": "Dr.G",
+   "group": "韓國",
+   "search": "https://www.tw.coupang.com/search?q=Dr.G",
+   "match": [
+    "Dr.G"
+   ],
+   "link": "https://coupa.ng/crQ0KH"
+  },
+  {
+   "name": "SOME BY MI",
+   "group": "韓國",
+   "search": "https://www.tw.coupang.com/search?q=SOME%20BY%20MI",
+   "match": [
+    "SOME BY MI"
+   ],
+   "link": "https://coupa.ng/crQ0KT"
+  },
+  {
+   "name": "Klairs",
+   "group": "韓國",
+   "search": "https://www.tw.coupang.com/search?q=Klairs",
+   "match": [
+    "Klairs"
+   ],
+   "link": "https://coupa.ng/crQ0Lz"
+  },
+  {
+   "name": "Pyunkang Yul",
+   "group": "韓國",
+   "search": "https://www.tw.coupang.com/search?q=Pyunkang%20Yul",
+   "match": [
+    "Pyunkang Yul"
+   ],
+   "link": "https://coupa.ng/crQ0L0"
+  },
+  {
+   "name": "Benton",
+   "group": "韓國",
+   "search": "https://www.tw.coupang.com/search?q=Benton",
+   "match": [
+    "Benton"
+   ],
+   "link": "https://coupa.ng/crQ0Mm"
+  },
+  {
+   "name": "goodal",
+   "group": "韓國",
+   "search": "https://www.tw.coupang.com/search?q=goodal",
+   "match": [
+    "goodal"
+   ],
+   "link": "https://coupa.ng/crQ0MK"
+  },
+  {
+   "name": "NATURE REPUBLIC",
+   "group": "韓國",
+   "search": "https://www.tw.coupang.com/search?q=NATURE%20REPUBLIC",
+   "match": [
+    "NATURE REPUBLIC"
+   ],
+   "link": "https://coupa.ng/crQ0MV"
+  },
+  {
+   "name": "the SAEM",
+   "group": "韓國",
+   "search": "https://www.tw.coupang.com/search?q=the%20SAEM",
+   "match": [
+    "the SAEM"
+   ],
+   "link": "https://coupa.ng/crQ0Nc"
+  },
+  {
+   "name": "SKINFOOD",
+   "group": "韓國",
+   "search": "https://www.tw.coupang.com/search?q=SKINFOOD",
+   "match": [
+    "SKINFOOD"
+   ],
+   "link": "https://coupa.ng/crQ0ND"
+  },
+  {
+   "name": "Holika Holika",
+   "group": "韓國",
+   "search": "https://www.tw.coupang.com/search?q=Holika%20Holika",
+   "match": [
+    "Holika Holika"
+   ],
+   "link": "https://coupa.ng/crQ0NX"
+  },
+  {
+   "name": "unleashia",
+   "group": "韓國",
+   "search": "https://www.tw.coupang.com/search?q=unleashia",
+   "match": [
+    "unleashia"
+   ],
+   "link": "https://coupa.ng/crQ0Oi"
+  },
+  {
+   "name": "TFIT",
+   "group": "韓國",
+   "search": "https://www.tw.coupang.com/search?q=TFIT",
+   "match": [
+    "TFIT"
+   ],
+   "link": "https://coupa.ng/crQ0OF"
+  },
+  {
+   "name": "freshian",
+   "group": "韓國",
+   "search": "https://www.tw.coupang.com/search?q=freshian",
+   "match": [
+    "freshian"
+   ],
+   "link": "https://coupa.ng/crQ0Pa"
+  },
+  {
+   "name": "S.NATURE",
+   "group": "韓國",
+   "search": "https://www.tw.coupang.com/search?q=S.NATURE",
+   "match": [
+    "S.NATURE"
+   ],
+   "link": "https://coupa.ng/crQ0Pw"
+  },
+  {
+   "name": "ILLIYOON",
+   "group": "韓國",
+   "search": "https://www.tw.coupang.com/search?q=ILLIYOON",
+   "match": [
+    "ILLIYOON"
+   ],
+   "link": "https://coupa.ng/crQ0PK"
+  },
+  {
+   "name": "UNOVE",
+   "group": "韓國",
+   "search": "https://www.tw.coupang.com/search?q=UNOVE",
+   "match": [
+    "UNOVE"
+   ],
+   "link": "https://coupa.ng/crQ0Qf"
+  },
+  {
+   "name": "Mary&May",
+   "group": "韓國",
+   "search": "https://www.tw.coupang.com/search?q=Mary%26May",
+   "match": [
+    "Mary&May"
+   ],
+   "link": "https://coupa.ng/crQ0Qx"
+  },
+  {
+   "name": "SNP",
+   "group": "韓國",
+   "search": "https://www.tw.coupang.com/search?q=SNP",
+   "match": [
+    "SNP"
+   ],
+   "link": "https://coupa.ng/crQ0QS"
+  },
+  {
+   "name": "Ongredients",
+   "group": "韓國",
+   "search": "https://www.tw.coupang.com/search?q=Ongredients",
+   "match": [
+    "Ongredients"
+   ],
+   "link": "https://coupa.ng/crQ0RM"
+  },
+  {
+   "name": "Axis-Y",
+   "group": "韓國",
+   "search": "https://www.tw.coupang.com/search?q=Axis-Y",
+   "match": [
+    "Axis-Y"
+   ],
+   "link": "https://coupa.ng/crQ0SI"
+  },
+  {
+   "name": "Heimish",
+   "group": "韓國",
+   "search": "https://www.tw.coupang.com/search?q=Heimish",
+   "match": [
+    "Heimish"
+   ],
+   "link": "https://coupa.ng/crQ0SZ"
+  },
+  {
+   "name": "Laka",
+   "group": "韓國",
+   "search": "https://www.tw.coupang.com/search?q=Laka",
+   "match": [
+    "Laka"
+   ],
+   "link": "https://coupa.ng/crQ0Tw"
+  }
+ ]
+}
