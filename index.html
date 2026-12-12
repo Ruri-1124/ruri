@@ -193,6 +193,7 @@
   .nmbtn:hover { color: var(--ruri); }
   .nmbtn:focus-visible { outline: 2px solid var(--ruri); }
   .desc { font-size: 12px; color: var(--muted); }
+  .desc.jpo { font-size: 11px; line-height: 1.4; }
   .twname { font-size: 12px; color: var(--ruri); font-weight: 700; }
   .ytrev { display: grid; gap: 8px; }
   .ytrev a { display: flex; gap: 10px; align-items: center; text-decoration: none; color: inherit; background: var(--soft, #f6f4fb); border-radius: 10px; padding: 6px; }
@@ -863,6 +864,7 @@
   function refineType(key, name) {
     if (!STRONG[key]) return key;   // 組合、其他：不動
     const has = k => (STRONG[k] || []).some(w => name.includes(w));
+    const hk = headType(key, name); if (hk) return hk;   // 商品名前段寫的才是真正的品項（後面常塞一堆搜尋關鍵字）
     for (const [re, k] of TYPE_FIX) if (re.test(name)) return k;   // 個別確認過的商品
     if (["emulsion", "serum", "mask", "body"].includes(key) && /リップバーム|リップクリーム|メルティングバーム|リップティント|リップエッセンス/.test(name)) return "lip";   // 「リップクリーム」裡也有「クリーム」
     if (key === "mascara" && /ブロウカラ|眉マスカラ|眉毛マスカラ|アイブロウマスカラ/.test(name)) return "brow";
@@ -882,7 +884,25 @@
     const c = t => (ITYPES.find(x => x.key === t) || {}).cat;
     return k !== "x-drop" && c(k) === c(key) ? k : key;
   }
-  const TYPE_FIX = [[/シャワーヘッド/, "shower"], [/UVトーンアップスポッツ/, "sunscreen"], [/トーンアップUV|プロテクショントーンアップ|日焼け止め/, "sunscreen"], [/フェイシャル ?トリートメント ?エッセンス|ピテラ ?ベスト ?コレクション/, "toner"]];
+  // 2026-12-12 檢查分類：樂天的品項排行會混進別的東西（防曬排行裡有 BB 霜、遮瑕；造型排行裡有護髮油⋯），只看商品名前 40 個字判斷
+  function headType(key, name) {
+    const head = String(name || "").replace(/【[^】]*】|≪[^≫]*≫|＼[^／]*／|\[[^\]]*\]|［[^］]*］|★[^★]*★|◆[^◆]*◆|●[^●]*●|《[^》]*》/g, "").trim().slice(0, 40);
+    if (/トーンアップ ?CC/.test(head)) return "sunscreen";
+    if (["sunscreen", "foundation", "emulsion", "serum", "primer"].includes(key) && /BB ?クリーム|CC ?クリーム|CC ?プライマー|クリーム ?CC|CCミネラルクリーム/i.test(head)) return "primer";
+    if (["sunscreen", "foundation", "serum", "powder"].includes(key) && /コンシーラー/.test(head.slice(0, 25))) return "concealer";
+    if (["powder", "eye", "cheek"].includes(key) && /ハイライター|ハイライト ?パレット|トーンフィルターハイライト|グロウマキシマイザー/.test(head)
+      && !(key === "eye" && /アイパレット|アイシャドウ|アイシャドー/.test(head)) && !(key === "cheek" && /チーク|ブラッシュ/.test(head.slice(0, 25)))) return "highlight";
+    if (key === "styling" && /ヘアオイル|ロアザオイル|LOA THE OIL|モロッカン ?オイル|MOROCCANOIL|シンピュルテ|ウルリス|十六油|ジュウロクユ|マドンナリリ|プロミルオイル|ポリッシュオイル|トラックオイル|track ?oil/i.test(head) && !/ワックス|スプレー|ジェル|フォーム|バーム/.test(head)) return "hairoil";
+    if (/ハンドクリーム/.test(head) && !/セット/.test(head)) return "body";
+    if (key === "tool" && /ヘッドスパ|頭皮マッサージ/.test(head)) return "scalp";
+    if (key === "powder" && /パウダーファンデ|ファンデーション/.test(head.slice(0, 30)) && !/フェイスパウダー|ルースパウダー/.test(head.slice(0, 30))) return "foundation";
+    return "";
+  }
+  const TYPE_FIX = [[/ドクダミ 美容液 シカ/, "serum"], [/スキンケアセット ギフト プレゼント美容液/, "skinset"], [/SHIN\.薬用オールインワンローション/, "toner"],
+    [/エクスペリエンス セット|リップ アンド ハンド ?ケア ?セット/, "makeupset"], [/ル ルージュ デュオ/, "lip"], [/シェーディング 立体 多目的パレット|パールハイライター/, "highlight"],
+    [/アイシャドウ アイシャドー チーク リップ 頬 眉 単色/, "eye"], [/スペチアーレ SPECIALE 薬用デイセラム/, "emulsion"], [/ストレッチパテファンデ|おでかけ薄化粧/, "foundation"],
+    [/シリコンパフ/, "tool"], [/SPF20 PA\+\+ チーク/, "cheek"], [/タンプードルエクラ|フレッシュニック ファンデーション/, "foundation"], [/ブローライナー/, "brow"],
+    [/シャワーヘッド/, "shower"], [/UVトーンアップスポッツ/, "sunscreen"], [/トーンアップUV|プロテクショントーンアップ|日焼け止め/, "sunscreen"], [/フェイシャル ?トリートメント ?エッセンス|ピテラ ?ベスト ?コレクション/, "toner"]];
   const FRONT_RISK = ["アイラッシュサポート", "育毛", "発毛", "養毛", "薄毛", "白髪染め", "白髪ぼかし", "カラートリートメント", "ヘアカラー", "ラッシュアディクト", "Lashaddict", "まつ毛美容液", "まつげ美容液", "まつ育", "アイラッシュセラム", "ハイドロキノン", "医薬品", "ヒト幹細胞", "幹細胞培養液", "エクソソーム", "Whitening", "まつげパーマ", "まつ毛パーマ", "ラッシュリフト", "デリケートゾーン", "フェムケア", "セルライト", "ボディライン", "鼻毛", "脱毛", "バストアップ", "バストケア", "育乳", "ヘアーカラー", "食用", "マグネシウム", "チョコ", "お菓子", "スイーツ", "クッキー"];   // 也寫在 config/genres.json 的 riskExclude
   const CAT_GROUP = { "彩妝": "makeup", "保養": "skincare", "髮品": "hair", "美容家電": "device", "日用品": "laundry", "身體": "bath" };
   function setType(p, key, name) {
@@ -1434,7 +1454,76 @@
       rank: (a, b) => (a.rank || 99) - (b.rank || 99), rating: (a, b) => b.rating - a.rating,
       reviews: (a, b) => b.reviews - a.reviews, cheap: (a, b) => a.price - b.price, pricey: (a, b) => b.price - a.price
     };
-    return [...out].sort(sorters[state.sort]);
+    const sorted = [...out].sort(sorters[state.sort]);
+    return markSameName(opts.keepSame ? sorted : dropSame(sorted));
+  }
+  // 同一個商品在不同賣場、不同顏色會重複出現（例：同一款眼線筆 5 個賣場）→ 只留排名最前面的一個
+  // 判斷方式：同品牌、同品項，而且日文商品名「前面的系列名稱」一樣（例：クリーミータッチライナー）；型號不同（EH-NA0K／EH-NB70）就不合併
+  const SAME_NOISE = new Set("\u30dd\u30a4\u30f3\u30c8 \u30af\u30fc\u30dd\u30f3 \u30b9\u30fc\u30d1\u30fc \u30bb\u30fc\u30eb \u9001\u6599\u7121\u6599 \u516c\u5f0f \u6b63\u898f\u54c1 \u56fd\u5185\u6b63\u898f\u54c1 \u30d7\u30ec\u30bc\u30f3\u30c8 \u30ae\u30d5\u30c8 \u30b3\u30b9\u30e1 \u30e1\u30a4\u30af \u30e1\u30a4\u30af\u30a2\u30c3\u30d7 \u30b9\u30ad\u30f3\u30b1\u30a2 \u30d8\u30a2\u30b1\u30a2 \u697d\u5929 \u30e9\u30f3\u30ad\u30f3\u30b0 \u30af\u30ea\u30b9\u30de\u30b9 \u8a95\u751f\u65e5 \u5973\u6027 \u7537\u6027 \u30e1\u30f3\u30ba \u30ec\u30c7\u30a3\u30fc\u30b9 \u9078\u3079\u308b \u9650\u5b9a \u30bb\u30c3\u30c8 \u672c\u4f53 \u30ec\u30d5\u30a3\u30eb \u3064\u3081\u304b\u3048 \u8a70\u3081\u66ff\u3048 \u8a70\u66ff \u5927\u5bb9\u91cf \u6bcd\u306e\u65e5 \u30d7\u30c1\u30d7\u30e9 \u30d7\u30c1\u30d7\u30e9\u30b3\u30b9\u30e1 \u4fdd\u6e7f \u4e7e\u71e5 \u654f\u611f\u808c \u6bdb\u7a74 \u30c4\u30e4 \u900f\u660e\u611f \u65e5\u672c\u88fd \u5316\u7ca7\u54c1 \u30d6\u30e9\u30f3\u30c9 \u30c7\u30d1\u30b3\u30b9 \u30ab\u30e9\u30fc \u30d6\u30e9\u30c3\u30af \u30d6\u30e9\u30a6\u30f3 \u30d4\u30f3\u30af \u30d9\u30fc\u30b8\u30e5 \u30aa\u30ec\u30f3\u30b8 \u30ec\u30c3\u30c9 \u30af\u30ea\u30a2 \u30ca\u30c1\u30e5\u30e9\u30eb \u30e9\u30a4\u30c8 \u30a6\u30a9\u30fc\u30bf\u30fc\u30d7\u30eb\u30fc\u30d5 \u30af\u30ec\u30f3\u30b8\u30f3\u30b0 \u30af\u30ec\u30f3\u30b8\u30f3\u30b0\u30b8\u30a7\u30eb \u30af\u30ec\u30f3\u30b8\u30f3\u30b0\u30aa\u30a4\u30eb \u30af\u30ec\u30f3\u30b8\u30f3\u30b0\u30d0\u30fc\u30e0 \u30b8\u30a7\u30eb \u30aa\u30a4\u30eb \u30d8\u30a2\u30aa\u30a4\u30eb \u30b7\u30e3\u30f3\u30d7\u30fc \u30b3\u30f3\u30c7\u30a3\u30b7\u30e7\u30ca\u30fc \u30c8\u30ea\u30fc\u30c8\u30e1\u30f3\u30c8 \u30de\u30b9\u30ab\u30e9 \u30de\u30b9\u30ab\u30e9\u30d9\u30fc\u30b9 \u30d1\u30a6\u30c0\u30fc \u30d5\u30a7\u30a4\u30b9\u30d1\u30a6\u30c0\u30fc \u30d5\u30a1\u30f3\u30c7\u30fc\u30b7\u30e7\u30f3 \u30d5\u30a1\u30f3\u30c7 \u30af\u30c3\u30b7\u30e7\u30f3 \u30ea\u30c3\u30d7 \u30ea\u30c3\u30d7\u30b9\u30c6\u30a3\u30c3\u30af \u30c6\u30a3\u30f3\u30c8 \u30b0\u30ed\u30b9 \u30a2\u30a4\u30b7\u30e3\u30c9\u30a6 \u30a2\u30a4\u30b7\u30e3\u30c9\u30fc \u30a2\u30a4\u30e9\u30a4\u30ca\u30fc \u30e9\u30a4\u30ca\u30fc \u30a2\u30a4\u30d6\u30ed\u30a6 \u30da\u30f3\u30b7\u30eb \u30c1\u30fc\u30af \u30cf\u30a4\u30e9\u30a4\u30c8 \u30b3\u30f3\u30b7\u30fc\u30e9\u30fc \u30b7\u30fc\u30c8\u30de\u30b9\u30af \u30de\u30b9\u30af \u30d1\u30c3\u30af \u30d5\u30a7\u30a4\u30b9\u30d1\u30c3\u30af \u30b7\u30fc\u30c8\u30d1\u30c3\u30af \u30ed\u30fc\u30b7\u30e7\u30f3 \u30bb\u30e9\u30e0 \u30a8\u30c3\u30bb\u30f3\u30b9 \u30af\u30ea\u30fc\u30e0 \u30df\u30eb\u30af \u30d5\u30a9\u30fc\u30e0 \u30dc\u30c7\u30a3 \u30dc\u30c7\u30a3\u30bd\u30fc\u30d7 \u30cf\u30f3\u30c9\u30af\u30ea\u30fc\u30e0 \u30b9\u30d7\u30ec\u30fc \u30df\u30b9\u30c8 \u30ef\u30c3\u30af\u30b9 \u30d0\u30fc\u30e0 \u30d6\u30e9\u30b7 \u30b3\u30fc\u30e0 \u30c9\u30e9\u30a4\u30e4\u30fc \u30a2\u30a4\u30ed\u30f3 \u30d8\u30a2\u30a2\u30a4\u30ed\u30f3 \u30b5\u30f3\u30b9\u30af\u30ea\u30fc\u30f3 \u30aa\u30fc\u30eb\u30a4\u30f3\u30ef\u30f3 \u30d1\u30ec\u30c3\u30c8 \u30b9\u30c6\u30a3\u30c3\u30af \u30ea\u30ad\u30c3\u30c9 \u30a2\u30a6\u30c8\u30d0\u30b9 \u30d8\u30a2\u30df\u30eb\u30af \u30d8\u30a2\u30df\u30b9\u30c8 \u30d8\u30a2\u30de\u30b9\u30af \u30b9\u30ab\u30eb\u30d7 \u30b9\u30ab\u30eb\u30d7\u30d6\u30e9\u30b7 \u30b7\u30e3\u30f3\u30d7\u30fc\u30d6\u30e9\u30b7 \u30d8\u30a2\u30d6\u30e9\u30b7 \u30ea\u30d5\u30a3\u30eb \u30d7\u30e9\u30a4\u30de\u30fc \u30d9\u30fc\u30b9 \u30b7\u30e3\u30c9\u30a6 \u30a2\u30a4\u30ab\u30e9\u30fc \u30d5\u30a7\u30a4\u30b9\u30de\u30b9\u30af \u30ce\u30f3\u30b7\u30ea\u30b3\u30f3 \u30aa\u30fc\u30ac\u30cb\u30c3\u30af \u30b5\u30ed\u30f3 \u30c0\u30e1\u30fc\u30b8\u30b1\u30a2 \u30b9\u30ab\u30eb\u30d7\u30b1\u30a2 \u30a6\u30a9\u30fc\u30bf\u30fc \u30d5\u30a1\u30f3\u30b1\u30eb \u30d1\u30ca\u30bd\u30cb\u30c3\u30af \u30c6\u30b9\u30b3\u30e0 \u30af\u30ec\u30a4\u30c4 \u30ad\u30e3\u30f3\u30e1\u30a4\u30af \u30de\u30ad\u30a2\u30fc\u30b8\u30e5 \u30a8\u30ea\u30af\u30b7\u30fc\u30eb \u30eb\u30d9\u30eb \u30df\u30eb\u30dc\u30f3 \u30ea\u30c3\u30d7\u30b9 \u30ab\u30d0\u30fc\u30de\u30fc\u30af \u30bb\u30b6\u30f3\u30cc \u30b1\u30a4\u30c8 \u30b3\u30b9\u30e1\u30c7\u30b3\u30eb\u30c6 \u30c7\u30b3\u30eb\u30c6 \u30e9\u30f3\u30b3\u30e0 \u30af\u30ea\u30cb\u30fc\u30af \u30b7\u30e5\u30a6\u30a6\u30a8\u30e0\u30e9 \u30ca\u30fc\u30ba \u30ea\u30d5\u30a1 \u30ed\u30af\u30b7\u30bf\u30f3 \u30b1\u30e9\u30b9\u30bf\u30fc\u30bc".split(" "));
+  const SAME_CLEAN = s => String(s || "").replace(/【[^】]*】|≪[^≫]*≫|＼[^／]*／|\[[^\]]*\]|［[^］]*］|★[^★]*★|◆[^◆]*◆|●[^●]*●|＜[^＞]*＞|《[^》]*》|<[^>]*>|\([^)]*\)|（[^）]*）|「[^」]*ポイント[^」]*」|[^ 　]*(?:OFF|クーポン|ポイント|まで[！!])[^ 　]*/g, "");
+  const sameToks = s => (SAME_CLEAN(s).slice(0, 60).match(/[ァ-ヴー・]{3,}|[A-Za-z][A-Za-z0-9.\-&]{2,}/g) || []).filter(x => !SAME_NOISE.has(x)).map(x => x.toLowerCase().replace(/・/g, ""));
+  const sameModels = s => new Set((SAME_CLEAN(s).slice(0, 80).match(/[A-Z]{1,4}-?[0-9]{2,4}[A-Z0-9]*/g) || []).filter(m => !/^(SPF|PA|BK|BR|EX|NO|N|LOT)?-?[0-9]+$/.test(m)));
+  let SAME_DF = null, SAME_N = 1, SAME_BT = null;
+  function samePrep() {
+    const all = new Map();
+    [...Object.values(RANK).flat(), ...Object.values(TYPE_ITEMS).flat(), ...Object.values(ARCHIVE)].forEach(p => p && p.id && all.set(p.id, p));
+    SAME_DF = new Map(); SAME_BT = new Map(); SAME_N = all.size || 1;
+    const bn = new Map();
+    for (const p of all.values()) {
+      const ts = new Set(sameToks(p.jp)), b = String(p.brand || "").toLowerCase();
+      bn.set(b, (bn.get(b) || 0) + 1);
+      if (!SAME_BT.has(b)) SAME_BT.set(b, new Map());
+      const m = SAME_BT.get(b);
+      ts.forEach(x => { SAME_DF.set(x, (SAME_DF.get(x) || 0) + 1); m.set(x, (m.get(x) || 0) + 1); });
+    }
+    for (const [b, m] of SAME_BT) m.forEach((c, x) => m.set(x, x.length >= 3 && b.replace(/[・]/g, "").includes(x)));   // 品牌名本身不算系列名稱
+  }
+  function sameInfo(p) {
+    if (p._same) return p._same;
+    const b = String(p.brand || "").toLowerCase(), bt = SAME_BT.get(b) || new Map();
+    const order = sameToks(p.jp).filter(x => !bt.get(x));
+    return (p._same = { set: new Set(order), first: order.filter((x, i) => order.indexOf(x) === i).slice(0, 2), models: sameModels(p.jp) });
+  }
+  const sameW = x => Math.log(1 + SAME_N / (SAME_DF.get(x) || 1));
+  function sameProduct(a, b) {
+    const A = sameInfo(a), B = sameInfo(b);
+    if (!A.set.size || !B.set.size) return false;
+    if (A.models.size && B.models.size && ![...A.models].some(m => B.models.has(m))) return false;
+    // 片假名有時連在一起、有時分開寫（トーンアップCC／コンフォートトーンアップ）→ 用「包含」來比
+    const joined = s => [...s].join("|");
+    const hit = (x, S, J) => J.includes(x) || [...S].some(y => y.length >= 4 && x.includes(y));
+    const JA = joined(A.set), JB = joined(B.set);
+    const mA = [...A.set].filter(x => hit(x, B.set, JB)), mB = [...B.set].filter(x => hit(x, A.set, JA));
+    if (!A.first.some(x => mA.includes(x) && sameW(x) >= 3.5) || !B.first.some(x => mB.includes(x) && sameW(x) >= 3.5)) return false;   // 前面的系列名稱要一樣，而且不能是常見字
+    const sum = arr => arr.reduce((n, x) => n + sameW(x), 0);
+    const cov = Math.max(sum(mA) / sum([...A.set]), sum(mB) / sum([...B.set]));
+    return cov >= 0.75;
+  }
+  function dropSame(list) {
+    if (!SAME_DF) samePrep();
+    const kept = new Map();
+    return list.filter(p => {
+      if (!p || p.isOY || p.isEx || !p.jp || !p.brand || /^(日本品牌|韓國品牌)$/.test(p.brand)) return true;
+      const k = String(p.brand).toLowerCase() + "|" + p.itype, ks = kept.get(k) || [];
+      if (ks.some(q => sameProduct(q, p))) return false;
+      ks.push(p); kept.set(k, ks); return true;
+    }).map((p, i, arr) => p);
+  }
+  // 名稱一樣、其實是不同商品（例：FANCL 洗面乳 4 款）→ 卡片名稱下面加一行灰色日文原名，方便分辨（之後查到正式名稱再改名稱）
+  function markSameName(list) {
+    const cnt = new Map();
+    list.forEach(p => { if (p && !p.isOY && !p.isEx) { const n = withZh(p).name; cnt.set(n, (cnt.get(n) || 0) + 1); } });
+    list.forEach(p => { if (p && !p.isOY && !p.isEx) p._dupName = cnt.get(p.name) > 1; });
+    return list;
+  }
+  function jpCore(p) {
+    const s = SAME_CLEAN(p.jp || "").replace(/[|｜／]/g, " ").replace(/\s+/g, " ").trim().replace(/^(公式|正規品|国内正規品|送料無料|楽天1位|NEW|新発売)\s*/g, "");
+    const out = [];
+    for (const w of s.split(" ")) {   // 前面的商品名就好，後面塞的搜尋關鍵字（洗顔 洗顔料 公式…）不要
+      if (out.length && (SAME_NOISE.has(w) || /^(洗顔|洗顔料|化粧水|美容液|乳液|公式|正規品|医薬部外品|詰替|詰め替え|つめかえ用|本体)$/.test(w) || (out.join(" ") + " " + w).length > 24)) break;
+      out.push(w);
+    }
+    return out.join(" ");
   }
   const PRICES = [["0-2000", "¥2,000 以下"], ["2000-5000", "¥2,000–5,000"], ["5000-10000", "¥5,000–10,000"], ["10000-9999999", "¥10,000 以上"]];
   const CATS = ["彩妝", "保養", "髮品", "身體", "日用品", "美容家電"];
@@ -1602,6 +1691,7 @@
           <div class="brand"><span>${esc(p.brand)}</span><span class="flag">${flag(p.country)}・${esc(p.itype && p.itype !== "other" ? typeLabel(p.itype) : (p.cat || ""))}</span></div>
           <h3 class="nm"><button class="nmbtn" type="button" data-detail="${esc(p.id)}" title="${esc(p.jp || p.name)}">${esc(p.name)}</button></h3>
           ${(() => { const sub = p.zhSub || p.desc; return sub && !String(p.name || "").includes(sub) ? `<div class="desc">${esc(sub)}</div>` : ""; })()}
+          ${p._dupName && p.jp && !p.zhSub ? `<div class="desc jpo">日文原名：${esc(jpCore(p))}</div>` : ""}
           ${p.hot ? `<div class="awards"><span class="aw hot">🔥 Olive Young 暢銷</span></div>` : ""}
           ${p.isAw || AW_BY_CODE[p.id] ? `<div class="awards">${(p.isAw ? p.award.awards : AW_BY_CODE[p.id]).map(x => `<span class="aw">🏆 ${esc(awardShort(x))}</span>`).join("")}</div>` : ""}
           ${(p.skin || []).length ? `<div class="skin">適合：${p.skin.map(esc).join("、")}</div>` : ""}
@@ -2034,7 +2124,7 @@
       if (page.source === "rank" && page.itypes && !byType && CAT_PAGE[pcat] === page.key) {
         const idx = typeIndex(pcat);
         if (idx.length > 1) html += `<div class="circles catcircles">${idx.map(({ t, ps }) => { const im = ps.find(p => p.img); return `<a class="circ" href="#${page.key}/${t.key}"><span class="ring">${im ? `<img src="${esc(im.img)}" alt="" loading="lazy" onerror="this.remove()">` : `<em>${esc(t.label.slice(0, 2))}</em>`}</span><b>${esc(t.label)}</b><small>${ps.length} 件</small></a>`; }).join("")}</div><h2 class="sub">${esc(pcat)}全部商品<span class="subnote">有名次標籤的是今天日本樂天「${esc(pcat)}」分類排行，後面接著各品項排行的商品</span></h2>`;
-      } else if (page.itypes) html += typeRow(page.key, union, union.length);
+      } else if (page.itypes) { const u = dropSame(union.filter(p => !p.exclude)); html += typeRow(page.key, u, u.length); }
       let grid;
       const plain = !state.q && !state.skins.size && !state.needs.size && state.price === "all";
       if (!list.length) grid = `<div class="empty">沒有符合條件的商品，試試看取消一些篩選。</div>`;
@@ -2054,7 +2144,7 @@
       html += pagehead(page, `<span class="src">${AW_ITEMS.length} 個得獎商品</span>`, AWARDS.updated ? `${esc(AWARDS.updated)} 整理` : "");
       if (AWARDS.next) html += `<div class="notice">📣 ${esc(AWARDS.next)}</div>`;
       html += `<div class="opts" style="margin:14px 0 4px">${[["all", "全部大賞", AW_ITEMS.length], ...metas.map(m => [m.key, m.name, AW_ITEMS.filter(p => inAw(p, m.key)).length])].map(([k, l, n]) => `<button class="chip" type="button" data-aw="${k}" aria-pressed="${state.aw === k}">${esc(l)}（${n}）</button>`).join("")}</div>`;
-      html += typeRow("awards", scoped);
+      html += typeRow("awards", dropSame(scoped));
       const section = m => {
         const its = list.filter(p => inAw(p, m.key)).map(p => ({ p, x: p.award.awards.find(x => x.award === m.key) }))
           .sort((a, b) => (a.x.rank || 99) - (b.x.rank || 99));
@@ -2197,7 +2287,7 @@
       if (page.kcat) {
         const types = ITYPES.filter(t => t.key === "body" ? page.kcat.includes("身體") : page.kcat.includes(t.cat)).map(t => ({ t, ps: pool.filter(p => p.itype === t.key) })).filter(o => o.ps.length);
         if (!byType && types.length > 1) html += `<div class="circles catcircles">${types.map(({ t, ps }) => { const im = ps.find(p => p.img); return `<a class="circ" href="#${page.key}/${t.key}"><span class="ring">${im ? `<img src="${esc(im.img)}" alt="" loading="lazy" onerror="this.remove()">` : `<em>${esc(t.label.slice(0, 2))}</em>`}</span><b>${esc(t.label)}</b><small>${ps.length} 件</small></a>`; }).join("")}</div>`;
-        else html += typeRow(page.key, pool);
+        else html += typeRow(page.key, dropSame(pool));
       } else {
         // 小分類：圓形入口，照片用這個分類裡 Olive Young 暢銷的第一件
         const cats = PAGES.filter(p => p.parent === "kr" && p.key !== "oy");
@@ -2223,7 +2313,7 @@
       const roleOf = p => p.expert.role.includes("化妝師") ? "化妝師" : p.expert.role.includes("YouTuber") ? "YouTuber" : p.expert.role.includes("雜誌") ? "雜誌編輯" : "美容家・醫師";
       const ex = state.ex;
       let list = EXPERTS.filter(p => (ex.role === "all" || roleOf(p) === ex.role || p.expert.role.includes(ex.role)) && (ex.cat === "all" || p.cat === ex.cat) && (ex.country === "all" || (ex.country === "韓國" ? p.country === "韓國" : p.country !== "韓國")));
-      list = applyFilters(list, { noPrice: true });
+      list = applyFilters(list, { noPrice: true, keepSame: true });
       const chips = (key, opts) => `<div class="opts" style="margin-bottom:8px">${opts.map(([v, l]) => `<button class="chip" type="button" data-ex="${key}" data-v="${v}" aria-pressed="${ex[key] === v}">${l}</button>`).join("")}</div>`;
       html += pagehead(page, `<span class="src">${EXPERTS.length} 個推薦・${esc(EXPERTS.updated || "")} 整理</span>`);
       html += `<div style="margin-top:16px">${chips("role", [["all", "全部達人"], ["化妝師", "💄 化妝師"], ["YouTuber", "▶ YouTuber"], ["美容家・醫師", "🩺 美容家・醫師"], ["雜誌編輯", "📖 雜誌編輯"]])}
@@ -2250,7 +2340,7 @@
     if (page.source === "quiz") html += quizHtml();
 
     if (page.source === "fav") {
-      const list = applyFilters(Object.values(FAVS), { noPrice: true });
+      const list = applyFilters(Object.values(FAVS), { noPrice: true, keepSame: true });
       html += pagehead(page);
       html += list.length
         ? `<div style="margin-top:18px">${toolbar(list.length, { noFilter: true })}<div class="grid">${list.map(p => card(p, { gone: isGone(p) })).join("")}</div></div>`
