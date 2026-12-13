@@ -1,7 +1,95 @@
 {
  "_說明": "達人推薦（人工整理）。每個商品：推薦人 who、身分 role（化妝師／YouTuber／美容家／醫師／雜誌編輯）、推薦重點 say（用自己的話整理，不照抄）、原文 source。kw 是給自動更新程式去日本樂天搜尋圖片、價格用的關鍵字；mustHave 是搜尋結果商品名稱一定要包含的字，用來避免抓錯商品。",
- "updated": "2026-11-29",
+ "updated": "2026-12-13",
  "items": [
+  {
+   "id": "biteki26h2-skii-serum",
+   "brand": "SK-II",
+   "name": "フェイシャル トリートメント セラム",
+   "desc": "精華液",
+   "cat": "保養",
+   "country": "日本",
+   "who": "次田哲也",
+   "role": "雜誌編輯",
+   "say": "保濕感很濃，卻一點都不黏，果凍般的質地擦起來很舒服。美的下半期保養類最高分。",
+   "kw": "SK-II フェイシャル トリートメント セラム",
+   "mustHave": [
+    "フェイシャルトリートメントセラム"
+   ],
+   "sources": [
+    {
+     "name": "美的：2026 下半期美容賢者 Best of Best",
+     "url": "https://www.biteki.com/3094966/",
+     "date": "2026-11-22"
+    }
+   ]
+  },
+  {
+   "id": "biteki26h2-lunasol-26",
+   "brand": "LUNASOL",
+   "name": "アイカラーレーションN 26",
+   "desc": "眼影盤",
+   "cat": "彩妝",
+   "country": "日本",
+   "who": "長井かおり",
+   "role": "化妝師",
+   "say": "米色系眼影盤，越疊越有透明感和層次。美的下半期彩妝類最高分。",
+   "kw": "ルナソル アイカラーレーションN 26",
+   "mustHave": [
+    "アイカラーレーション"
+   ],
+   "sources": [
+    {
+     "name": "美的：2026 下半期美容賢者 Best of Best",
+     "url": "https://www.biteki.com/3094966/",
+     "date": "2026-11-22"
+    }
+   ]
+  },
+  {
+   "id": "biteki26h2-suqqu-foundation",
+   "brand": "SUQQU",
+   "name": "ザ ファンデーション e",
+   "desc": "粉底",
+   "cat": "彩妝",
+   "country": "日本",
+   "who": "KUBOKI",
+   "role": "化妝師",
+   "say": "擦得薄卻遮得住，持妝度好，時間越久光澤越自然。美的下半期底妝類最高分。",
+   "kw": "SUQQU ザ ファンデーション",
+   "mustHave": [
+    "ザファンデーション"
+   ],
+   "sources": [
+    {
+     "name": "美的：2026 下半期美容賢者 Best of Best",
+     "url": "https://www.biteki.com/3094966/",
+     "date": "2026-11-22"
+    }
+   ]
+  },
+  {
+   "id": "biteki26h2-hairtheorylab-mask",
+   "brand": "Hair Theory Lab",
+   "name": "セラムイン マスク",
+   "desc": "髮膜",
+   "cat": "髮品",
+   "country": "日本",
+   "who": "大野真理子",
+   "role": "美容家",
+   "say": "頭髮變得有光澤、好整理，手指梳過去很滑順。美的下半期生活・髮品類最高分。",
+   "kw": "Hair Theory Lab セラムイン マスク",
+   "mustHave": [
+    "セラムイン"
+   ],
+   "sources": [
+    {
+     "name": "美的：2026 下半期美容賢者 Best of Best",
+     "url": "https://www.biteki.com/3094966/",
+     "date": "2026-11-22"
+    }
+   ]
+  },
   {
    "id": "mizukoshi26-twany-mist",
    "brand": "TWANY",

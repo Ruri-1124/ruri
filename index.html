@@ -2176,7 +2176,9 @@
       const shopAll = Object.values(SHOP_ITEMS).flat();
       const krTop = OY.items.map(oyItem).concat(Object.values(RANK).flat().filter(p => p.country === "韓國"));
       // ① 主視覺：data/feature.json（每週手寫）；過期或沒有時，自動顯示今天綜合排行前 2 名
-      const fNow = FEATURE && (!FEATURE.until || FEATURE.until >= LATEST_DAY) ? FEATURE : null;
+      // feature.json 可以先放好下一檔（next：from 那天起換上，例如聖誕 → 新年）
+      const fOk = f => f && (!f.from || f.from <= LATEST_DAY) && (!f.until || f.until >= LATEST_DAY);
+      const fNow = FEATURE && fOk(FEATURE.next) ? FEATURE.next : fOk(FEATURE) ? FEATURE : null;
       const bTop = (RANK.beauty || []).filter(p => p.country !== "韓國" && p.img).sort((a, b) => (a.rank || 999) - (b.rank || 999));
       const fItems = fNow ? (fNow.items || []).map(id => findItem(id)).filter(p => p && p.img) : [];
       const hero = fNow && fItems.length ? { ...fNow, items: fItems } : bTop.length ? {
