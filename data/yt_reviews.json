@@ -1,6 +1,6 @@
 {
  "_說明": "排行前面商品的 YouTube 評測影片（每天最多更新 20 件、每件 14 天重查一次）。",
- "updated": "2026-12-13T00:14+08:00",
+ "updated": "2026-12-13T14:55+08:00",
  "items": {
   "rakuten24:11405676": {
    "date": "2026-11-19",
@@ -646,11 +646,21 @@
    ]
   },
   "sk-ii:10003857": {
-   "date": "2026-11-21",
+   "date": "2026-12-13",
    "q": [
     "フェイシャルトリートメント エッセンス レビュー"
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "_vNIzTwLDqE",
+     "title": "あなたの美肌をロックして【SK-Ⅱ フェイシャルトリートメントセラム】を掘ってみる",
+     "channel": "ビブダン研究所　",
+     "date": "2026-07-22",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/_vNIzTwLDqE/mqdefault.jpg",
+     "views": 16552
+    }
+   ]
   },
   "kerastase-varie:10000005": {
    "date": "2026-12-07",
@@ -1428,10 +1438,10 @@
    ]
   },
   "sinkatec:10000425": {
-   "date": "2026-11-24",
+   "date": "2026-12-13",
    "q": [
     "SM64 makuake 心得",
-    "SM64 エントリー レビュー"
+    "SM64 makuake レビュー"
    ],
    "videos": []
   },
@@ -1846,12 +1856,21 @@
    ]
   },
   "aurelie-tokyo:10000061": {
-   "date": "2026-11-28",
+   "date": "2026-12-13",
    "q": [
     "Aurelie 心得",
     "Aurelie モイスチャーセラムクレンジング レビュー"
    ],
    "videos": [
+    {
+     "id": "x9Z5S0f178I",
+     "title": "【50代洗顔】MEGUMIさんのオレリー（Aurelie.）リピ確定です！！",
+     "channel": "みっちゃんねる【40、50代メイク】",
+     "date": "2025-05-23",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/x9Z5S0f178I/mqdefault.jpg",
+     "views": 8987
+    },
     {
      "id": "qvy4RGCz4eY",
      "title": "【MEGUMI開発】Aurelie(オレリー) モイストオイルクレンジングウォーター 保湿 メイク落とし クレンジングに対するみんなの反応集　レビュー",
@@ -1859,7 +1878,7 @@
      "date": "2026-01-22",
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/qvy4RGCz4eY/mqdefault.jpg",
-     "views": 5965
+     "views": 7059
     }
    ]
   },
@@ -2177,7 +2196,7 @@
    "videos": []
   },
   "onemakem:10000306": {
-   "date": "2026-11-29",
+   "date": "2026-12-13",
    "q": [
     "ミルボン エルジューダ レビュー"
    ],
@@ -2189,7 +2208,7 @@
      "date": "2024-12-08",
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/SPK1P8v54cw/mqdefault.jpg",
-     "views": 598775
+     "views": 603655
     },
     {
      "id": "ZCE61lavDcs",
@@ -2198,16 +2217,16 @@
      "date": "2024-10-14",
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/ZCE61lavDcs/mqdefault.jpg",
-     "views": 231432
+     "views": 234765
     },
     {
-     "id": "-pFgEv1ffmA",
-     "title": "【ミルボンシリーズ】ミルボン使うならどれが良い？ #ヘアケア #プチプラ #美容 #ヘアオイル #ミルボン #ヘアミルク #優秀ヘアオイル #ヘアセット",
-     "channel": "美容オタクのだべり",
-     "date": "2025-04-18",
+     "id": "ZjvdE4Of4vA",
+     "title": "#ミルボン#ヘアオイル#ヘアミルク",
+     "channel": "【Five by ikki】竹内一輝",
+     "date": "2023-12-14",
      "where": "日本",
-     "thumb": "https://i.ytimg.com/vi/-pFgEv1ffmA/mqdefault.jpg",
-     "views": 198816
+     "thumb": "https://i.ytimg.com/vi/ZjvdE4Of4vA/mqdefault.jpg",
+     "views": 178291
     }
    ]
   },
@@ -4492,6 +4511,164 @@
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/mlDUk0K6J_w/mqdefault.jpg",
      "views": 4541
+    }
+   ]
+  },
+  "perfectdiary:10000112": {
+   "date": "2026-12-13",
+   "q": [
+    "PERFECT DIARY 心得",
+    "PERFECT パーフェクトダイアリー レビュー"
+   ],
+   "videos": [
+    {
+     "id": "jEl3KBAE2Ao",
+     "title": "‘GRWM’ 濃顏系吊眼狐狸妝🦊私藏超愛的粉底/完美日記Perfect Diary赤狐盤/名片唇釉新色 | heyitsmindy",
+     "channel": "heyitsmindy",
+     "date": "2021-10-10",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/jEl3KBAE2Ao/mqdefault.jpg",
+     "views": 139500
+    },
+    {
+     "id": "cYlp_hGZqgg",
+     "title": "韓國最火紅名片唇釉、超人氣眼影，玩出你的美！Perfect Diary 完美日記",
+     "channel": "小三美日",
+     "date": "2023-10-24",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/cYlp_hGZqgg/mqdefault.jpg",
+     "views": 115652
+    },
+    {
+     "id": "HDUzvNkyPtY",
+     "title": "完美日記動物系列眼影盤真實心得+全刷色! ft.完美日記Perfect Diary",
+     "channel": "SARAH'S MACUP 莎拉美妝",
+     "date": "2020-10-23",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/HDUzvNkyPtY/mqdefault.jpg",
+     "views": 65891
+    }
+   ]
+  },
+  "attenir:10000250": {
+   "date": "2026-12-13",
+   "q": [
+    "スキンクリア クレンズ レビュー"
+   ],
+   "videos": [
+    {
+     "id": "majSrM7cK_o",
+     "title": "スキンケアアドバイザーによる『Attenir(アテニア)スキンクリア クレンズ オイル』のレビュー│塗り方・使い方",
+     "channel": "SIZZLE TV - シズルTV ビューティーch",
+     "date": "2021-08-03",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/majSrM7cK_o/mqdefault.jpg",
+     "views": 18805
+    }
+   ]
+  },
+  "mtgec-beauty:10002621": {
+   "date": "2026-12-13",
+   "q": [
+    "リファアイラミラーコーム コーム レビュー"
+   ],
+   "videos": [
+    {
+     "id": "mSvfxBh8lpk",
+     "title": "リファアイラミラーコーム、使ってわかった意外な違い",
+     "channel": "ピチエコチャンネル",
+     "date": "2026-08-02",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/mSvfxBh8lpk/mqdefault.jpg",
+     "views": 119974
+    }
+   ]
+  },
+  "marble-inc:10000649": {
+   "date": "2026-12-13",
+   "q": [
+    "KINUJO PRO 心得",
+    "KINUJO PRO レビュー"
+   ],
+   "videos": [
+    {
+     "id": "yGXDUSXSpcM",
+     "title": "KINUJO プロストレートアイロン KP001はくせ毛が伸びないのか？実際は？解消法は？ #絹女 #キヌージョ #ストレートアイロン",
+     "channel": "鶴谷 和俊【髪の毛の学校】",
+     "date": "2023-04-29",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/yGXDUSXSpcM/mqdefault.jpg",
+     "views": 239636
+    },
+    {
+     "id": "DVPzpgpez-Q",
+     "title": "【新作レビュー】2026年4月kinujoから新発売の製品の特徴を美容師が解説！",
+     "channel": "髪ラボ美容師",
+     "date": "2026-04-22",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/DVPzpgpez-Q/mqdefault.jpg",
+     "views": 28577
+    },
+    {
+     "id": "5rJpd-yd8GU",
+     "title": "【忖度なし】KINUJO PROを1年長期レビュー。良かった点/イマイチな点",
+     "channel": "SHOHEI ショウヘイ",
+     "date": "2024-06-10",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/5rJpd-yd8GU/mqdefault.jpg",
+     "views": 28324
+    }
+   ]
+  },
+  "rakuten24:11377864": {
+   "date": "2026-12-13",
+   "q": [
+    "アイメディア バスルーム レビュー"
+   ],
+   "videos": [
+    {
+     "id": "knNb04YemU4",
+     "title": "ジェット水流でラクラク風呂掃除 取扱い説明 アイメディア",
+     "channel": "くらしのヒント アイメディア",
+     "date": "2020-09-19",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/knNb04YemU4/mqdefault.jpg",
+     "views": 3118
+    }
+   ]
+  },
+  "livingut:10209755": {
+   "date": "2026-12-13",
+   "q": [
+    "イオン レビュー"
+   ],
+   "videos": [
+    {
+     "id": "SpVSWAyl0EE",
+     "title": "【要注意】イオンで絶対買ってはいけないトップバリュの最悪商品WORST10",
+     "channel": "ポイ活ガチ勢ななみちゃん",
+     "date": "2026-09-12",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/SpVSWAyl0EE/mqdefault.jpg",
+     "views": 324054
+    },
+    {
+     "id": "BQZl5zKrp8k",
+     "title": "評価1.8のイオン",
+     "channel": "転生のぶりん",
+     "date": "2026-09-28",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/BQZl5zKrp8k/mqdefault.jpg",
+     "views": 316837
+    },
+    {
+     "id": "KDUBOvqsJ_g",
+     "title": "【転勤＆退職祭り】イオンあるある３選【マキマあり】",
+     "channel": "生産技術の馬【元工場勤務・大手メーカー】",
+     "date": "2025-10-16",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/KDUBOvqsJ_g/mqdefault.jpg",
+     "views": 313602
     }
    ]
   }
