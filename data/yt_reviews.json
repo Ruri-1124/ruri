@@ -1,6 +1,6 @@
 {
  "_說明": "排行前面商品的 YouTube 評測影片（每天最多更新 20 件、每件 14 天重查一次）。",
- "updated": "2026-12-13T14:55+08:00",
+ "updated": "2026-12-14T03:41+08:00",
  "items": {
   "rakuten24:11405676": {
    "date": "2026-11-19",
@@ -2344,21 +2344,11 @@
    ]
   },
   "almado01:10000465": {
-   "date": "2026-11-30",
+   "date": "2026-12-14",
    "q": [
     "アルマード チェルラーファルコ レビュー"
    ],
-   "videos": [
-    {
-     "id": "zGGgWLxH40A",
-     "title": "【アルマード公式】チェルラー パーフェクトスキンケアセットの使い方",
-     "channel": "アルマード公式チャンネル",
-     "date": "2019-06-20",
-     "where": "日本",
-     "thumb": "https://i.ytimg.com/vi/zGGgWLxH40A/mqdefault.jpg",
-     "views": 28972
-    }
-   ]
+   "videos": []
   },
   "ropping:10011643": {
    "date": "2026-11-30",
@@ -2376,12 +2366,22 @@
    "videos": []
   },
   "tora1983:10000540": {
-   "date": "2026-11-30",
+   "date": "2026-12-14",
    "q": [
     "ETRA 心得",
     "ETRA ステンレスオートディスペンサー レビュー"
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "7PLwI7PMntY",
+     "title": "ETRA 高級 ステンレスオートディスペンサー #プチギフト #必需品 #生活雑貨 #ストック #文房具好き#room",
+     "channel": "JLife Hacks",
+     "date": "2026-05-18",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/7PLwI7PMntY/mqdefault.jpg",
+     "views": 15367
+    }
+   ]
   },
   "kiroran:10000197": {
    "date": "2026-11-30",
