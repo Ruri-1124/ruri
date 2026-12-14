@@ -1,6 +1,6 @@
 {
  "_說明": "排行前面商品的 YouTube 評測影片（每天最多更新 20 件、每件 14 天重查一次）。",
- "updated": "2026-12-14T03:41+08:00",
+ "updated": "2026-12-15T00:32+08:00",
  "items": {
   "rakuten24:11405676": {
    "date": "2026-11-19",
@@ -825,7 +825,7 @@
    "videos": []
   },
   "mycosmeticbox:10000390": {
-   "date": "2026-11-22",
+   "date": "2026-12-15",
    "q": [
     "Kinujo KINUJO 心得",
     "Kinujo キヌージョ レビュー"
@@ -838,16 +838,7 @@
      "date": "2021-11-27",
      "where": "台灣",
      "thumb": "https://i.ytimg.com/vi/1gdB6EzUXxM/mqdefault.jpg",
-     "views": 7132
-    },
-    {
-     "id": "z6gVor8uR6g",
-     "title": "KINUJO 絹女 吹風機25秒介紹短片",
-     "channel": "KINUJO 絹女 Taiwan",
-     "date": "2024-04-17",
-     "where": "台灣",
-     "thumb": "https://i.ytimg.com/vi/z6gVor8uR6g/mqdefault.jpg",
-     "views": 3409
+     "views": 7143
     }
    ]
   },
@@ -1806,7 +1797,7 @@
    "videos": []
   },
   "maccosmetics:10001118": {
-   "date": "2026-11-28",
+   "date": "2026-12-15",
    "q": [
     "マック ラスター レビュー"
    ],
@@ -2562,7 +2553,7 @@
    ]
   },
   "decencia:10000014": {
-   "date": "2026-12-01",
+   "date": "2026-12-15",
    "q": [
     "ディセンシア リンクル レビュー"
    ],
@@ -2574,7 +2565,16 @@
      "date": "2024-09-10",
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/t338bR1xTyc/mqdefault.jpg",
-     "views": 65029
+     "views": 65246
+    },
+    {
+     "id": "ato1z8Xjevs",
+     "title": "ディセンシア化粧水、セラミド配合でも総合C評価でした|肌診断7300回の結論 #ディセンシア #セラミド #肌診断",
+     "channel": "B子の肌診断",
+     "date": "2025-12-14",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/ato1z8Xjevs/mqdefault.jpg",
+     "views": 4329
     }
    ]
   },
@@ -4669,6 +4669,81 @@
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/KDUBOvqsJ_g/mqdefault.jpg",
      "views": 313602
+    }
+   ]
+  },
+  "lovechrome:10000044": {
+   "date": "2026-12-15",
+   "q": [
+    "プレミアムブラック オリジナル レビュー"
+   ],
+   "videos": [
+    {
+     "id": "BO1q0HHQhYY",
+     "title": "【買って批判】リーバイスプレミアムブラック黒大戦セットアップ購入【人柱】#アメカジ #LEVI&#39;S #リーバイス #大戦 #経年変化 #色落ち  #デニム #エイジング",
+     "channel": "伊豆白浜宿おじ",
+     "date": "2025-08-15",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/BO1q0HHQhYY/mqdefault.jpg",
+     "views": 26538
+    }
+   ]
+  },
+  "beautypark2017:10004831": {
+   "date": "2026-12-15",
+   "q": [
+    "シルクプロアイロン ラディアント レビュー"
+   ],
+   "videos": []
+  },
+  "shaddy:10422410": {
+   "date": "2026-12-15",
+   "q": [
+    "RS-BH-15A 心得",
+    "RS-BH-15A リファファインバブル レビュー"
+   ],
+   "videos": [
+    {
+     "id": "yH2DcPLAKYE",
+     "title": "水流チェック！ MTG リファファインバブル U RS-BH-15A｜Joshin 試用レポート",
+     "channel": "Joshin webショップ",
+     "date": "2024-08-26",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/yH2DcPLAKYE/mqdefault.jpg",
+     "views": 7924
+    }
+   ]
+  },
+  "copa:10000728": {
+   "date": "2026-12-15",
+   "q": [
+    "ゴムポン ライトグレー レビュー"
+   ],
+   "videos": []
+  },
+  "yamayuu:10013302": {
+   "date": "2026-12-15",
+   "q": [
+    "ホワイト シルバー レビュー"
+   ],
+   "videos": [
+    {
+     "id": "wzbtGfoqp00",
+     "title": "【Galaxy S25 Ultra】ホワイトシルバー開封動画。感想レビュー！ベンチマーク。重さ。ディスプレイ。純正ケース。ガラスフィルムなど。",
+     "channel": "スマガジ。スマホ・iPhone、iPad、Apple、Xperia、Pixel。ガジェットチャンネル",
+     "date": "2025-02-12",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/wzbtGfoqp00/mqdefault.jpg",
+     "views": 5227
+    },
+    {
+     "id": "ixtX9H_7jNs",
+     "title": "プラチナ・ホワイトゴールド・シルバー、結局どれが1番おすすめ？本音で比較しました",
+     "channel": "Churi(ちゅり)",
+     "date": "2026-07-30",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/ixtX9H_7jNs/mqdefault.jpg",
+     "views": 3006
     }
    ]
   }
