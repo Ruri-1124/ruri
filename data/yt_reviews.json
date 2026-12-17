@@ -1,6 +1,6 @@
 {
  "_說明": "排行前面商品的 YouTube 評測影片（每天最多更新 20 件、每件 14 天重查一次）。",
- "updated": "2026-12-16T00:09+08:00",
+ "updated": "2026-12-17T10:34+08:00",
  "items": {
   "rakuten24:11405676": {
    "date": "2026-11-19",
@@ -73,20 +73,11 @@
    ]
   },
   "attenir:10000252": {
-   "date": "2026-12-03",
+   "date": "2026-12-17",
    "q": [
     "スキンクリア クレンズ レビュー"
    ],
    "videos": [
-    {
-     "id": "IqRwoy4zcME",
-     "title": "Attenir スキンクリア クレンズ オイル プレミアム 商品動画ヨコ（30秒）",
-     "channel": "アテニアAttenir",
-     "date": "2026-11-16",
-     "where": "日本",
-     "thumb": "https://i.ytimg.com/vi/IqRwoy4zcME/mqdefault.jpg",
-     "views": 3381516
-    },
     {
      "id": "majSrM7cK_o",
      "title": "スキンケアアドバイザーによる『Attenir(アテニア)スキンクリア クレンズ オイル』のレビュー│塗り方・使い方",
@@ -94,7 +85,7 @@
      "date": "2021-08-03",
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/majSrM7cK_o/mqdefault.jpg",
-     "views": 18724
+     "views": 18826
     }
    ]
   },
@@ -135,7 +126,7 @@
    ]
   },
   "supernice-store:10000012": {
-   "date": "2026-12-03",
+   "date": "2026-12-17",
    "q": [
     "SPICARE 心得",
     "SPICARE スピケア レビュー"
@@ -148,12 +139,12 @@
      "date": "2024-11-21",
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/GUGqTLKbbmw/mqdefault.jpg",
-     "views": 4909
+     "views": 4957
     }
    ]
   },
   "arianakosume:10000637": {
-   "date": "2026-12-03",
+   "date": "2026-12-17",
    "q": [
     "コスメデコルテ フェイスパウダー レビュー"
    ],
@@ -165,16 +156,7 @@
      "date": "2023-12-15",
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/Mz2T44jWSwM/mqdefault.jpg",
-     "views": 1011038
-    },
-    {
-     "id": "ucAOHNQj4Vk",
-     "title": "【ミニサイズも新たに登場！】ベストコスメ78冠受賞のルース パウダー人気色まとめ【コスメデコルテ】",
-     "channel": "DECORTÉ Concierge Channel / コスメデコルテ",
-     "date": "2026-04-27",
-     "where": "日本",
-     "thumb": "https://i.ytimg.com/vi/ucAOHNQj4Vk/mqdefault.jpg",
-     "views": 192744
+     "views": 1013746
     },
     {
      "id": "183IVvNU9Ts",
@@ -183,12 +165,21 @@
      "date": "2024-01-18",
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/183IVvNU9Ts/mqdefault.jpg",
-     "views": 103793
+     "views": 104575
+    },
+    {
+     "id": "76o6Qu-VIwU",
+     "title": "【コスメデコルテ】大人気ルースパウダー全色レビュー！",
+     "channel": "【化粧品専門店】JUNEちゃんねる",
+     "date": "2023-11-14",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/76o6Qu-VIwU/mqdefault.jpg",
+     "views": 55887
     }
    ]
   },
   "beautypark2017:10002719": {
-   "date": "2026-12-03",
+   "date": "2026-12-17",
    "q": [
     "LOA OIL 心得",
     "LOA ロアザオイル レビュー"
@@ -201,7 +192,7 @@
      "date": "2026-02-22",
      "where": "台灣",
      "thumb": "https://i.ytimg.com/vi/qs59NGAqKt8/mqdefault.jpg",
-     "views": 18172
+     "views": 18521
     },
     {
      "id": "XD4PytMomdw",
@@ -210,7 +201,7 @@
      "date": "2025-11-21",
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/XD4PytMomdw/mqdefault.jpg",
-     "views": 147506
+     "views": 150177
     },
     {
      "id": "rj2izdB8UTQ",
@@ -219,12 +210,12 @@
      "date": "2025-05-15",
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/rj2izdB8UTQ/mqdefault.jpg",
-     "views": 61383
+     "views": 62813
     }
    ]
   },
   "mtgec-beauty:10002091": {
-   "date": "2026-12-03",
+   "date": "2026-12-17",
    "q": [
     "リファエールブラシ ヘアアレンジ レビュー"
    ],
@@ -1199,7 +1190,7 @@
    ]
   },
   "libertylife:10000488": {
-   "date": "2026-11-22",
+   "date": "2026-12-17",
    "q": [
     "BASSPA 心得",
     "BASSPA マグネシウム レビュー"
@@ -2083,7 +2074,7 @@
    "videos": []
   },
   "yayoi-cosme:10007685": {
-   "date": "2026-11-29",
+   "date": "2026-12-17",
    "q": [
     "SPF25 心得",
     "SPF25 マキアージュ レビュー"
@@ -4912,6 +4903,50 @@
      "views": 8936
     }
    ]
+  },
+  "lunasol:10000795": {
+   "date": "2026-12-17",
+   "q": [
+    "LUNASOL 心得",
+    "LUNASOL ルナソル レビュー"
+   ],
+   "videos": [
+    {
+     "id": "IFr4B-9KkOY",
+     "title": "🌸春季日系彩妝新品SNIDEL春色粉嫩打亮lunasol櫻花色眼影!黛珂超強成膜型粉底！資生堂話題腮紅",
+     "channel": "SARAH'S MACUP 莎拉美妝",
+     "date": "2026-04-30",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/IFr4B-9KkOY/mqdefault.jpg",
+     "views": 58337
+    },
+    {
+     "id": "AeGWzxoezVY",
+     "title": "LUNASOL EYE COLORATION N 26 How to Use",
+     "channel": "Kao Beauty Brands【official】",
+     "date": "2026-08-05",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/AeGWzxoezVY/mqdefault.jpg",
+     "views": 14720
+    },
+    {
+     "id": "ZFa7K222Pd0",
+     "title": "我被燒瘋的日系專櫃新品開箱ep.2｜LUNASOL絕美亮片眼影盤新色、SUQQU漸層腮紅、KANEBO vs KATE蜜粉餅",
+     "channel": "尤娜Una",
+     "date": "2026-08-10",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/ZFa7K222Pd0/mqdefault.jpg",
+     "views": 8568
+    }
+   ]
+  },
+  "ears:10002617": {
+   "date": "2026-12-17",
+   "q": [
+    "BT763 心得",
+    "BT763 アズマジック レビュー"
+   ],
+   "videos": []
   }
  }
 }
