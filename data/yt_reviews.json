@@ -1,6 +1,6 @@
 {
  "_說明": "排行前面商品的 YouTube 評測影片（每天最多更新 20 件、每件 14 天重查一次）。",
- "updated": "2026-12-17T10:34+08:00",
+ "updated": "2026-12-18T09:36+08:00",
  "items": {
   "rakuten24:11405676": {
    "date": "2026-11-19",
@@ -2935,7 +2935,7 @@
    ]
   },
   "origotou:10000454": {
-   "date": "2026-12-04",
+   "date": "2026-12-18",
    "q": [
     "HACKTICK 心得",
     "HACKTICK スティック レビュー"
@@ -2948,7 +2948,7 @@
      "date": "2025-02-07",
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/a8nwSz5rX3o/mqdefault.jpg",
-     "views": 226707
+     "views": 228323
     }
    ]
   },
@@ -3024,7 +3024,7 @@
    ]
   },
   "panasonic-store:10001874": {
-   "date": "2026-12-04",
+   "date": "2026-12-18",
    "q": [
     "EH-NE8N 心得",
     "EH-NE8N パナソニック レビュー"
@@ -3037,7 +3037,7 @@
      "date": "2025-12-07",
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/iZKy54eNW7g/mqdefault.jpg",
-     "views": 70348
+     "views": 76537
     },
     {
      "id": "SXmxK2ItP54",
@@ -3046,7 +3046,7 @@
      "date": "2026-11-13",
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/SXmxK2ItP54/mqdefault.jpg",
-     "views": 12775
+     "views": 19751
     }
    ]
   },
@@ -4945,6 +4945,118 @@
    "q": [
     "BT763 心得",
     "BT763 アズマジック レビュー"
+   ],
+   "videos": []
+  },
+  "cetaphil-official-gkk:10000200": {
+   "date": "2026-12-18",
+   "q": [
+    "ジェントル クレンザー レビュー"
+   ],
+   "videos": [
+    {
+     "id": "-_A3vL7SyCQ",
+     "title": "セタフィル ジェントルスキンクレンザー　ジェル洗顔剤だけど全身にも使えて肌に優しい！ #costco #pr動画 #コストコ #セタフィル",
+     "channel": "みんご@新商品と限定品に弱いコストコ好き主婦",
+     "date": "2026-05-30",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/-_A3vL7SyCQ/mqdefault.jpg",
+     "views": 11597
+    }
+   ]
+  },
+  "pdc-shop:10000101": {
+   "date": "2026-12-18",
+   "q": [
+    "ダーマエイド トリプルアクティブローション レビュー"
+   ],
+   "videos": [
+    {
+     "id": "AAONFQqb4w8",
+     "title": "【常軌を逸した大快挙】ぶっちゃけ、今年１番凄いです…！pdc最新作『ダーマエイド』不可能とされたトリプル有効成分をしれっと完成させてしまう【なぜかプチプラ】",
+     "channel": "かずのすけ",
+     "date": "2024-09-20",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/AAONFQqb4w8/mqdefault.jpg",
+     "views": 453719
+    },
+    {
+     "id": "Dyt4uxc5imA",
+     "title": "【新作ニュース大解禁】傑作ダーマエイドの最新リニューアル解説！３種有効成分の超話題作がグリセリン抜去＆におい改善で無双状態へ…。まさかの新作情報も！",
+     "channel": "かずのすけ",
+     "date": "2026-09-29",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/Dyt4uxc5imA/mqdefault.jpg",
+     "views": 228620
+    },
+    {
+     "id": "ed6LWkxPBA4",
+     "title": "医薬部外品で3つの有効成分と話題の「ダーマエイド」正直レビュー！",
+     "channel": "FUGA【化粧品成分上級スペシャリスト】",
+     "date": "2024-10-31",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/ed6LWkxPBA4/mqdefault.jpg",
+     "views": 44609
+    }
+   ]
+  },
+  "nissansoap:10002172": {
+   "date": "2026-12-18",
+   "q": [
+    "Twinkle 心得",
+    "Twinkle ファーファストーリー レビュー"
+   ],
+   "videos": [
+    {
+     "id": "ksLxLjiyyGU",
+     "title": "小星星 | Twinkle Twinkle Little Star | 晚安歌 | 經典兒歌 | 依娜和恰恰 | LiaChaCha 繁體中文 - 兒歌童謠",
+     "channel": "LiaChaCha 依娜和恰恰 - 繁體中文 - 兒歌童謠",
+     "date": "2024-02-16",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/ksLxLjiyyGU/mqdefault.jpg",
+     "views": 14732526
+    },
+    {
+     "id": "HukMfI60cA4",
+     "title": "【#ウマ娘】新シナリオ立ち回り解説【The Twinkle Legends/TTL】",
+     "channel": "ルル",
+     "date": "2025-03-25",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/HukMfI60cA4/mqdefault.jpg",
+     "views": 74461
+    },
+    {
+     "id": "pOrnsO1yCv0",
+     "title": "Uma Musume: Pretty Derby Twinkle Legends Guide",
+     "channel": "TGimlet",
+     "date": "2025-03-15",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/pOrnsO1yCv0/mqdefault.jpg",
+     "views": 27452
+    }
+   ]
+  },
+  "kodawari-silk:10000023": {
+   "date": "2026-12-18",
+   "q": [
+    "シルク ボディタオル レビュー"
+   ],
+   "videos": [
+    {
+     "id": "SNPq0Hlsmho",
+     "title": "一瞬で拭き上げ出来るコスパ最強洗車タオル ジーオン シルクドライヤー｜Best Drying Towel GYEON Silk Dryer",
+     "channel": "Mr Saten / ミスターサテン",
+     "date": "2022-02-16",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/SNPq0Hlsmho/mqdefault.jpg",
+     "views": 35703
+    }
+   ]
+  },
+  "plywood:10022069": {
+   "date": "2026-12-18",
+   "q": [
+    "ラベル レコルト レビュー"
    ],
    "videos": []
   }
