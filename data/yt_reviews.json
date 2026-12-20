@@ -1,6 +1,6 @@
 {
  "_說明": "排行前面商品的 YouTube 評測影片（每天最多更新 20 件、每件 14 天重查一次）。",
- "updated": "2026-12-19T09:25+08:00",
+ "updated": "2026-12-20T09:06+08:00",
  "items": {
   "rakuten24:11405676": {
    "date": "2026-11-19",
@@ -749,7 +749,7 @@
    ]
   },
   "mycosmeticbox:10000939": {
-   "date": "2026-11-22",
+   "date": "2026-12-20",
    "q": [
     "ReKERA 心得",
     "ReKERA リケラエマルジョン レビュー"
@@ -801,19 +801,39 @@
    "videos": []
   },
   "mtgec-beauty:10002142": {
-   "date": "2026-12-06",
+   "date": "2026-12-20",
    "q": [
     "STRAIGHT IRON 心得",
     "STRAIGHT リファ レビュー"
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "jpY2LfaVDqU",
+     "title": "【How to use】ReFa STRAIGHT IRON PRO おすすめの使い方",
+     "channel": "ReFa [ リファ公式 ]",
+     "date": "2026-09-09",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/jpY2LfaVDqU/mqdefault.jpg",
+     "views": 3492
+    }
+   ]
   },
   "mtgec-beauty:10002330": {
-   "date": "2026-12-06",
+   "date": "2026-12-20",
    "q": [
     "モデル コンパクト レビュー"
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "Oc3dzOxkV30",
+     "title": "【2026最新】ガーミン 安いモデル TOP5 おすすめ比較｜1位はレビュー約2000件の一台",
+     "channel": "ベスト商品セレクト",
+     "date": "2026-10-08",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/Oc3dzOxkV30/mqdefault.jpg",
+     "views": 14715
+    }
+   ]
   },
   "mycosmeticbox:10000390": {
    "date": "2026-12-15",
@@ -870,7 +890,7 @@
    ]
   },
   "kobe-beauty-labo:10000074": {
-   "date": "2026-12-06",
+   "date": "2026-12-20",
    "q": [
     "slall 心得",
     "サロニア クリスマスプレゼント レビュー"
@@ -883,7 +903,7 @@
      "date": "2026-03-28",
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/LFO4vE4oHwo/mqdefault.jpg",
-     "views": 404819
+     "views": 415926
     },
     {
      "id": "OLZtiJBpUig",
@@ -892,16 +912,16 @@
      "date": "2025-10-29",
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/OLZtiJBpUig/mqdefault.jpg",
-     "views": 57826
+     "views": 60078
     },
     {
-     "id": "kTakd0rVbu8",
-     "title": "【サロニア】天才すぎるコードレスヘアアイロン💡#shorts #サロニア #SALONIA #コードレスヘアアイロン #ストレートアイロン #ヘアアイロン",
-     "channel": "Mimi Beauty",
-     "date": "2026-01-01",
+     "id": "wUoVKkTdKqA",
+     "title": "流すか、形を決めるか。サロニアとリファのコードレスヘアアイロンの違い",
+     "channel": "ピチエコチャンネル",
+     "date": "2026-11-28",
      "where": "日本",
-     "thumb": "https://i.ytimg.com/vi/kTakd0rVbu8/mqdefault.jpg",
-     "views": 47233
+     "thumb": "https://i.ytimg.com/vi/wUoVKkTdKqA/mqdefault.jpg",
+     "views": 10833
     }
    ]
   },
@@ -1119,42 +1139,42 @@
    ]
   },
   "kiroran:10000196": {
-   "date": "2026-11-22",
+   "date": "2026-12-20",
    "q": [
-    "セール レビュー"
+    "エントリー レビュー"
    ],
    "videos": [
     {
-     "id": "1Htr9ByMk-c",
-     "title": "【セール】ブラックフライデーセール開催！ニンテンドースイッチのオススメタイトル15選！【Black Friday / Switch / Switch2】",
-     "channel": "いちごうのゲームビート",
-     "date": "2026-11-20",
+     "id": "cU4tT4GKo1k",
+     "title": "ついに公式から出た.......!!【ルービックスピードキューブ エントリー】【レビュー】",
+     "channel": "だーおか【キューブ教室】",
+     "date": "2021-12-19",
      "where": "日本",
-     "thumb": "https://i.ytimg.com/vi/1Htr9ByMk-c/mqdefault.jpg",
-     "views": 152002
+     "thumb": "https://i.ytimg.com/vi/cU4tT4GKo1k/mqdefault.jpg",
+     "views": 162886
     },
     {
-     "id": "gYT5FCDN9tU",
-     "title": "【大チャンス！】ミニPCがブラックフライデーセールで安い！ AliExpressのセールを見逃すな！",
-     "channel": "戸田覚ガジェット",
-     "date": "2026-11-18",
+     "id": "c49JW8kiFu4",
+     "title": "ZTE「nubia S3」25,990円の格安エントリースマホを開封レビュー｜楽天モバイルの1円スマホ「nubia S2R」と比較も",
+     "channel": "STUDIO GACKEY / スマホ × AI チャンネル",
+     "date": "2026-12-10",
      "where": "日本",
-     "thumb": "https://i.ytimg.com/vi/gYT5FCDN9tU/mqdefault.jpg",
-     "views": 50844
+     "thumb": "https://i.ytimg.com/vi/c49JW8kiFu4/mqdefault.jpg",
+     "views": 39415
     },
     {
-     "id": "Li4OnSxpZl8",
-     "title": "【最新版】Amazonタイムセールの“買い”工具ランキングTOP10！【おすすめ工具紹介】",
-     "channel": "【公式】ふじワークス",
-     "date": "2026-11-20",
+     "id": "3xjg4FYfdGw",
+     "title": "【moto g06 レビュー】約2.5万円のMotorola最新エントリースマホ。性能・カメラ・バッテリー検証！！",
+     "channel": "joysong",
+     "date": "2026-03-25",
      "where": "日本",
-     "thumb": "https://i.ytimg.com/vi/Li4OnSxpZl8/mqdefault.jpg",
-     "views": 22117
+     "thumb": "https://i.ytimg.com/vi/3xjg4FYfdGw/mqdefault.jpg",
+     "views": 34834
     }
    ]
   },
   "lekeke:10000143": {
-   "date": "2026-12-06",
+   "date": "2026-12-20",
    "q": [
     "ABS 心得",
     "ABS オートディスペンサー レビュー"
@@ -1167,7 +1187,7 @@
      "date": "2020-09-29",
      "where": "台灣",
      "thumb": "https://i.ytimg.com/vi/0xv5HnsD2M0/mqdefault.jpg",
-     "views": 470215
+     "views": 470988
     },
     {
      "id": "MQXFMDFzSkE",
@@ -1176,7 +1196,7 @@
      "date": "2026-02-21",
      "where": "台灣",
      "thumb": "https://i.ytimg.com/vi/MQXFMDFzSkE/mqdefault.jpg",
-     "views": 171442
+     "views": 174619
     },
     {
      "id": "4gFkArt3ykw",
@@ -1185,7 +1205,7 @@
      "date": "2025-10-27",
      "where": "台灣",
      "thumb": "https://i.ytimg.com/vi/4gFkArt3ykw/mqdefault.jpg",
-     "views": 161572
+     "views": 161694
     }
    ]
   },
@@ -1206,7 +1226,7 @@
    "videos": []
   },
   "sleepdays:10000013": {
-   "date": "2026-11-22",
+   "date": "2026-12-20",
    "q": [
     "BARTH 心得",
     "BARTH バース レビュー"
@@ -1219,16 +1239,7 @@
      "date": "2023-07-26",
      "where": "台灣",
      "thumb": "https://i.ytimg.com/vi/AwaqQ87C5Yc/mqdefault.jpg",
-     "views": 13205
-    },
-    {
-     "id": "XFw4oN0ZNjA",
-     "title": "【睡眠投資】入浴剤のBARTH（バース）が控えめに言って最高。重炭酸に包まれる至福のバスタイム。 #shorts",
-     "channel": "お風呂大好きTommy〜バスグッズマニア〜",
-     "date": "2021-04-29",
-     "where": "日本",
-     "thumb": "https://i.ytimg.com/vi/XFw4oN0ZNjA/mqdefault.jpg",
-     "views": 9761
+     "views": 13427
     },
     {
      "id": "ca_JJr3gJ6A",
@@ -1237,7 +1248,7 @@
      "date": "2024-03-17",
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/ca_JJr3gJ6A/mqdefault.jpg",
-     "views": 3338
+     "views": 3514
     }
    ]
   },
@@ -2508,38 +2519,38 @@
    "videos": []
   },
   "sk-ii:10003011": {
-   "date": "2026-12-01",
+   "date": "2026-12-20",
    "q": [
     "SK-II SK-2 心得",
     "SK-II フェイシャルトリートメントエッセンス レビュー"
    ],
    "videos": [
     {
-     "id": "NSkPyLdlxBs",
-     "title": "孕婦不能用SK-II 青春露? 大錯特錯！保濕做好、用法對了、敏感肌也不用怕！",
-     "channel": "陳佩佩 newapplearial",
-     "date": "2018-08-22",
+     "id": "KiZAy5s0LE8",
+     "title": "SK-II經典明星商品，給妳全方位呵護💫",
+     "channel": "小編樂Talk",
+     "date": "2025-03-29",
      "where": "台灣",
-     "thumb": "https://i.ytimg.com/vi/NSkPyLdlxBs/mqdefault.jpg",
-     "views": 79555
+     "thumb": "https://i.ytimg.com/vi/KiZAy5s0LE8/mqdefault.jpg",
+     "views": 486526
     },
     {
-     "id": "vRR9f5Ctp_Y",
-     "title": "SK-II 青春露 (神仙水) 約90%都是水？！😱 【成份解密】",
+     "id": "CJ1sL82pXmY",
+     "title": "保養品最大騙局  連醫生也上當！ SK-II真平替怎麼挑? 假平替太多了😱 95%的人都被騙   SKII",
      "channel": "Soda 科學美妝保養",
-     "date": "2021-10-24",
+     "date": "2022-11-01",
      "where": "台灣",
-     "thumb": "https://i.ytimg.com/vi/vRR9f5Ctp_Y/mqdefault.jpg",
-     "views": 58989
+     "thumb": "https://i.ytimg.com/vi/CJ1sL82pXmY/mqdefault.jpg",
+     "views": 145291
     },
     {
-     "id": "4xwnu5ajvIA",
-     "title": "乾肌＋黃肌的救星！！亮白愛保養品推薦【SK-II全新小燈泡精華】​| 陽陽 YangYang",
-     "channel": "陽陽 YangYang",
-     "date": "2025-04-30",
+     "id": "Rd5PzGN_Rj8",
+     "title": "仙女下凡來解答！精華液推薦怎麼選？SK-II青春露的QA＋3種用法分享 feat.SK-II",
+     "channel": "SelinaCheng Life",
+     "date": "2018-10-13",
      "where": "台灣",
-     "thumb": "https://i.ytimg.com/vi/4xwnu5ajvIA/mqdefault.jpg",
-     "views": 7834
+     "thumb": "https://i.ytimg.com/vi/Rd5PzGN_Rj8/mqdefault.jpg",
+     "views": 107162
     }
    ]
   },
@@ -5145,6 +5156,111 @@
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/a4pXLIijqqk/mqdefault.jpg",
      "views": 48171
+    }
+   ]
+  },
+  "norganic:10000018": {
+   "date": "2026-12-20",
+   "q": [
+    "バランシング ローション レビュー"
+   ],
+   "videos": [
+    {
+     "id": "fAYTzdGWZwI",
+     "title": "さすがトゥヴェールすぎる！！メガ割はこれー！😍※イベントでトゥヴェールさんから商品をいただきました！#メガ割 #毛穴ケア #アゼライン酸 #トゥヴェール #バランシングgaローション",
+     "channel": "初美メアリ",
+     "date": "2025-09-03",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/fAYTzdGWZwI/mqdefault.jpg",
+     "views": 14961
+    }
+   ]
+  },
+  "sk-ii:10003015": {
+   "date": "2026-12-20",
+   "q": [
+    "ピテラ パワー レビュー"
+   ],
+   "videos": [
+    {
+     "id": "RJRvl9fJK40",
+     "title": "【ピテラ™の正体】高級デパコス「SK-II」の主成分ピテラ™が肌本来の○○に激似！？唯一無二の美肌エキスの正体とは",
+     "channel": "かずのすけ",
+     "date": "2022-08-26",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/RJRvl9fJK40/mqdefault.jpg",
+     "views": 111520
+    }
+   ]
+  },
+  "leapgrow:10000530": {
+   "date": "2026-12-20",
+   "q": [
+    "relax 心得",
+    "マッサージガン マイトレックス レビュー"
+   ],
+   "videos": [
+    {
+     "id": "K_SU23DOpCk",
+     "title": "【肩こり】9割が間違ってるマッサージガンの正しい使い方#shorts",
+     "channel": " 角谷 暢大 / Akihiro Kakutani",
+     "date": "2023-07-23",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/K_SU23DOpCk/mqdefault.jpg",
+     "views": 546017
+    },
+    {
+     "id": "ZRMJ-iuDOac",
+     "title": "【正直な感想】マッサージガンを4ヶ月使ってみた結果（マイトレックス リバイブ MYTREX REBIVE）筋膜リリース",
+     "channel": "整体院ボディストラクチャー",
+     "date": "2021-09-13",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/ZRMJ-iuDOac/mqdefault.jpg",
+     "views": 73810
+    },
+    {
+     "id": "A1MW_hPOZRg",
+     "title": "マッサージガンレビュー【マイトレックス・リバイブ】",
+     "channel": "コアラ小嵐",
+     "date": "2020-07-13",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/A1MW_hPOZRg/mqdefault.jpg",
+     "views": 62209
+    }
+   ]
+  },
+  "panasonic-store:10000005": {
+   "date": "2026-12-20",
+   "q": [
+    "パナソニック モデル レビュー"
+   ],
+   "videos": [
+    {
+     "id": "-4_-eV7N5ow",
+     "title": "【カメラレビュー】パナソニック LUMIX TZ99｜光学30倍ズーム搭載のコンパクトデジカメ",
+     "channel": "カメラのキタムラ",
+     "date": "2025-01-17",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/-4_-eV7N5ow/mqdefault.jpg",
+     "views": 287698
+    },
+    {
+     "id": "gmP3xfuPOmQ",
+     "title": "2026年最新版！パナソニック縦型洗濯機が好評判なのは日立や東芝と違いが明確だった！",
+     "channel": "家電の虎-家電専門チャンネル",
+     "date": "2026-07-25",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/gmP3xfuPOmQ/mqdefault.jpg",
+     "views": 134925
+    },
+    {
+     "id": "MnH2cdE1UMQ",
+     "title": "【マニアが解説】パナソニックの一人用食洗機SOLOTAを本音でレビューします！",
+     "channel": "食洗機ナビ",
+     "date": "2023-05-18",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/MnH2cdE1UMQ/mqdefault.jpg",
+     "views": 86975
     }
    ]
   }
