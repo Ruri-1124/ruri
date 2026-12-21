@@ -1,6 +1,6 @@
 {
  "_說明": "排行前面商品的 YouTube 評測影片（每天最多更新 20 件、每件 14 天重查一次）。",
- "updated": "2026-12-20T09:06+08:00",
+ "updated": "2026-12-21T09:23+08:00",
  "items": {
   "rakuten24:11405676": {
    "date": "2026-11-19",
@@ -449,12 +449,21 @@
    ]
   },
   "sk-ii:10003757": {
-   "date": "2026-12-07",
+   "date": "2026-12-21",
    "q": [
     "SK-II 心得",
     "SK-II ジェノプティクス レビュー"
    ],
    "videos": [
+    {
+     "id": "CJ1sL82pXmY",
+     "title": "保養品最大騙局  連醫生也上當！ SK-II真平替怎麼挑? 假平替太多了😱 95%的人都被騙   SKII",
+     "channel": "Soda 科學美妝保養",
+     "date": "2022-11-01",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/CJ1sL82pXmY/mqdefault.jpg",
+     "views": 145309
+    },
     {
      "id": "Ov08S_hJd5M",
      "title": "SK-II 14天青春體驗組教學影音",
@@ -462,7 +471,7 @@
      "date": "2011-07-12",
      "where": "台灣",
      "thumb": "https://i.ytimg.com/vi/Ov08S_hJd5M/mqdefault.jpg",
-     "views": 12203
+     "views": 12286
     },
     {
      "id": "GU7Eg5KM8D8",
@@ -471,16 +480,7 @@
      "date": "2018-05-02",
      "where": "台灣",
      "thumb": "https://i.ytimg.com/vi/GU7Eg5KM8D8/mqdefault.jpg",
-     "views": 3663
-    },
-    {
-     "id": "ymWDdxv4dNQ",
-     "title": "【SK-II CCクリーム】2025年最新！日焼け止めCCクリーム、どれが良い？注目のSK-II ジェノプティクスCCプライマーのピンクとベージュをコスメデコルテ・DIORと比較しながらご紹介",
-     "channel": "SERINA メイクアップチャンネル 【デパコス×パーソナルカラー】",
-     "date": "2025-04-22",
-     "where": "日本",
-     "thumb": "https://i.ytimg.com/vi/ymWDdxv4dNQ/mqdefault.jpg",
-     "views": 52163
+     "views": 3667
     }
    ]
   },
@@ -521,7 +521,7 @@
    ]
   },
   "brandshiseido:10000016": {
-   "date": "2026-12-07",
+   "date": "2026-12-21",
    "q": [
     "SHISEIDO 心得",
     "SHISEIDO エッセンス レビュー"
@@ -534,7 +534,7 @@
      "date": "2019-11-18",
      "where": "台灣",
      "thumb": "https://i.ytimg.com/vi/TusD_DI8i48/mqdefault.jpg",
-     "views": 3041
+     "views": 3056
     },
     {
      "id": "zov-c0pJHx4",
@@ -543,7 +543,7 @@
      "date": "2026-02-10",
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/zov-c0pJHx4/mqdefault.jpg",
-     "views": 1138708
+     "views": 1184565
     },
     {
      "id": "DcnmRLfURoY",
@@ -552,7 +552,7 @@
      "date": "2026-06-24",
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/DcnmRLfURoY/mqdefault.jpg",
-     "views": 201564
+     "views": 204750
     }
    ]
   },
@@ -1034,38 +1034,38 @@
    ]
   },
   "mtgec-beauty:10002177": {
-   "date": "2026-12-07",
+   "date": "2026-12-21",
    "q": [
-    "ReFa 心得",
-    "ReFa リファ レビュー"
+    "TVCM ReFa 心得",
+    "TVCM ReFa レビュー"
    ],
    "videos": [
     {
-     "id": "EYpm3soRsyw",
-     "title": "日本好好買 Refa買到爆",
-     "channel": "克里斯小姐Chris",
-     "date": "2025-11-27",
-     "where": "台灣",
-     "thumb": "https://i.ytimg.com/vi/EYpm3soRsyw/mqdefault.jpg",
-     "views": 20691
+     "id": "NWPD2TEWo6M",
+     "title": "リファシャワーヘッドTVCM／ReFa FINE BUBBLE PURE（リファファインバブル ピュア）／10秒エステ／フェイス篇",
+     "channel": "ReFa [ リファ公式 ]",
+     "date": "2022-11-21",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/NWPD2TEWo6M/mqdefault.jpg",
+     "views": 6478811
     },
     {
-     "id": "YsN6F3YnpS4",
-     "title": "【媽咪最推薦】日本 Refa Beautech 新款智能吹風機",
-     "channel": "媽咪最推薦",
-     "date": "2025-07-21",
-     "where": "台灣",
-     "thumb": "https://i.ytimg.com/vi/YsN6F3YnpS4/mqdefault.jpg",
-     "views": 13062
+     "id": "KdM_0CZektQ",
+     "title": "リファシャワーヘッドTVCM／ReFa FINE BUBBLE PURE（リファファインバブル ピュア）／10秒エステ／ペット篇",
+     "channel": "ReFa [ リファ公式 ]",
+     "date": "2022-11-21",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/KdM_0CZektQ/mqdefault.jpg",
+     "views": 465710
     },
     {
-     "id": "ov3rySPoP6s",
-     "title": "ReFa FINE BUBBLE U 微細氣泡淨膚蓮蓬頭",
-     "channel": "MTG Taiwan",
-     "date": "2024-12-24",
-     "where": "台灣",
-     "thumb": "https://i.ytimg.com/vi/ov3rySPoP6s/mqdefault.jpg",
-     "views": 9256
+     "id": "mM1dXOietyw",
+     "title": "リファシャワーヘッドTVCM／ReFa FINE BUBBLE PURE（リファファインバブル ピュア）／10秒エステ／フェイス＋プロダクト篇",
+     "channel": "ReFa [ リファ公式 ]",
+     "date": "2022-12-08",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/mM1dXOietyw/mqdefault.jpg",
+     "views": 24087
     }
    ]
   },
@@ -2964,7 +2964,7 @@
    ]
   },
   "yayoi-cosme:10014729": {
-   "date": "2026-12-04",
+   "date": "2026-12-21",
    "q": [
     "エリクシール シュペリエル レビュー"
    ],
@@ -2976,16 +2976,7 @@
      "date": "2025-12-24",
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/49dI9de2zc8/mqdefault.jpg",
-     "views": 467641
-    },
-    {
-     "id": "vFM33kk0HTI",
-     "title": "【もはやデパコス超え】新生エリクシールの完全進化が凄い！！単独トラネキサム酸＆全種アルコールフリー化！謎多き『コラジェネシス』も紐解くとヤバかった…。",
-     "channel": "かずのすけ",
-     "date": "2025-08-26",
-     "where": "日本",
-     "thumb": "https://i.ytimg.com/vi/vFM33kk0HTI/mqdefault.jpg",
-     "views": 332489
+     "views": 483605
     },
     {
      "id": "epDQSD7IzBA",
@@ -2994,7 +2985,16 @@
      "date": "2026-09-20",
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/epDQSD7IzBA/mqdefault.jpg",
-     "views": 328519
+     "views": 344844
+    },
+    {
+     "id": "vFM33kk0HTI",
+     "title": "【もはやデパコス超え】新生エリクシールの完全進化が凄い！！単独トラネキサム酸＆全種アルコールフリー化！謎多き『コラジェネシス』も紐解くとヤバかった…。",
+     "channel": "かずのすけ",
+     "date": "2025-08-26",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/vFM33kk0HTI/mqdefault.jpg",
+     "views": 334423
     }
    ]
   },
@@ -3543,7 +3543,7 @@
    ]
   },
   "anuajapan:10000435": {
-   "date": "2026-12-06",
+   "date": "2026-12-21",
    "q": [
     "ROOM 心得",
     "ROOM ベスコス レビュー"
@@ -3556,7 +3556,7 @@
      "date": "2023-08-27",
      "where": "台灣",
      "thumb": "https://i.ytimg.com/vi/sF71-_J7z8E/mqdefault.jpg",
-     "views": 330323
+     "views": 331320
     },
     {
      "id": "BHH-CciaJF0",
@@ -3565,16 +3565,16 @@
      "date": "2025-08-29",
      "where": "台灣",
      "thumb": "https://i.ytimg.com/vi/BHH-CciaJF0/mqdefault.jpg",
-     "views": 142082
+     "views": 142403
     },
     {
-     "id": "9h1JjAyWYXQ",
-     "title": "開箱我在大學的租屋處！｜room tour",
-     "channel": "Naomi",
-     "date": "2026-06-27",
+     "id": "fPu84bZ9UC4",
+     "title": "【Room Tour 房間開箱】IKEA、無印良品好物分享🏠｜換了新衣櫥、文具整理收納超療癒✨",
+     "channel": "米雪Michelle",
+     "date": "2026-09-04",
      "where": "台灣",
-     "thumb": "https://i.ytimg.com/vi/9h1JjAyWYXQ/mqdefault.jpg",
-     "views": 123074
+     "thumb": "https://i.ytimg.com/vi/fPu84bZ9UC4/mqdefault.jpg",
+     "views": 36600
     }
    ]
   },
@@ -3754,7 +3754,7 @@
    ]
   },
   "tsurunishi:10000283": {
-   "date": "2026-12-06",
+   "date": "2026-12-21",
    "q": [
     "オルナオーガニック ノンシリコン レビュー"
    ],
@@ -3766,7 +3766,7 @@
      "date": "2021-07-09",
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/IDUeH9RP5qs/mqdefault.jpg",
-     "views": 31677
+     "views": 31926
     }
    ]
   },
@@ -3807,7 +3807,7 @@
    ]
   },
   "exception5251:10000489": {
-   "date": "2026-12-06",
+   "date": "2026-12-21",
    "q": [
     "SNS o-00007 心得",
     "SNS o-00007 レビュー"
@@ -3815,7 +3815,7 @@
    "videos": []
   },
   "eunicedress:10001921": {
-   "date": "2026-12-06",
+   "date": "2026-12-21",
    "q": [
     "UV-C 心得",
     "UV-C スピード レビュー"
@@ -3823,7 +3823,7 @@
    "videos": []
   },
   "azusa:10000193": {
-   "date": "2026-12-06",
+   "date": "2026-12-21",
    "q": [
     "ストレート ダメージ レビュー"
    ],
@@ -3835,16 +3835,7 @@
      "date": "2024-08-19",
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/sIGdy6q5zvc/mqdefault.jpg",
-     "views": 3865841
-    },
-    {
-     "id": "HvHDmnmr53Y",
-     "title": "梳かすだけでストレートヘアになるブラシって本当〜？！？！",
-     "channel": "コスメヲタちゃんねるサラ",
-     "date": "2026-06-20",
-     "where": "日本",
-     "thumb": "https://i.ytimg.com/vi/HvHDmnmr53Y/mqdefault.jpg",
-     "views": 1623431
+     "views": 3873728
     },
     {
      "id": "ktlbcW4JR8E",
@@ -3853,7 +3844,16 @@
      "date": "2025-07-22",
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/ktlbcW4JR8E/mqdefault.jpg",
-     "views": 1132733
+     "views": 1145149
+    },
+    {
+     "id": "0gNwg3I72aA",
+     "title": "【ストレートアイロン徹底比較】ちゃんと伸びるのは？傷まないのは？大人気ブランドを全部使って正直レビュー【絹女・リファ・サロニア・ヘアビューロンなど‥9種類比較】",
+     "channel": "水越みさと",
+     "date": "2025-06-11",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/0gNwg3I72aA/mqdefault.jpg",
+     "views": 692646
     }
    ]
   },
@@ -3891,19 +3891,28 @@
    "videos": []
   },
   "e-kit:10042872": {
-   "date": "2026-12-06",
+   "date": "2026-12-21",
    "q": [
-    "オートソープディスペンサー ハンドソープ レビュー"
+    "ハンドソープ キッチン レビュー"
    ],
    "videos": [
     {
-     "id": "CSMXBRQms7g",
-     "title": "1万円高級オートソープディスペンサー【正直レビュー】使い心地は？デメリットは？",
-     "channel": "MEGURI  〜Smile Life〜",
-     "date": "2021-05-03",
+     "id": "xxKf_hWLQvw",
+     "title": "【大人気アイテム】洗剤もハンドソープもかざすだけ！キッチンと洗面台で使っている神ソープディスペンサー",
+     "channel": "むむの家",
+     "date": "2026-11-25",
      "where": "日本",
-     "thumb": "https://i.ytimg.com/vi/CSMXBRQms7g/mqdefault.jpg",
-     "views": 37385
+     "thumb": "https://i.ytimg.com/vi/xxKf_hWLQvw/mqdefault.jpg",
+     "views": 10355
+    },
+    {
+     "id": "RoLI6FzJsig",
+     "title": "【2025年版】安心して使える！お肌に優しい国産ハンドソープおすすめ7選",
+     "channel": "国産らいふ",
+     "date": "2025-11-15",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/RoLI6FzJsig/mqdefault.jpg",
+     "views": 6560
     }
    ]
   },
@@ -5261,6 +5270,248 @@
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/MnH2cdE1UMQ/mqdefault.jpg",
      "views": 86975
+    }
+   ]
+  },
+  "biohealboh:10000003": {
+   "date": "2026-12-21",
+   "q": [
+    "BIOHEAL BOH 心得",
+    "BIOHEAL BOH プロバイオダーム レビュー"
+   ],
+   "videos": [
+    {
+     "id": "c-uT14QE5KY",
+     "title": "【Qoo10メガ割】前回のメガ割でBIOHEAL BOHのプロバイオシリーズ＆Anuaライスシリーズを購入したので各々一ヶ月使用した結果をレビューしてみた！",
+     "channel": "ギャビー メイク研究所",
+     "date": "2024-11-24",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/c-uT14QE5KY/mqdefault.jpg",
+     "views": 23670
+    }
+   ]
+  },
+  "skin1004-official:10000040": {
+   "date": "2026-12-21",
+   "q": [
+    "SKIN1004 心得",
+    "SKIN1004 アンプル レビュー"
+   ],
+   "videos": [
+    {
+     "id": "fVnA6uSEOuk",
+     "title": "高CP值SKIN1004韓國小眾保養品牌！百元價頂級積雪草成分👍｜Live anInsight x SKIN1004",
+     "channel": "Live an insight",
+     "date": "2022-02-14",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/fVnA6uSEOuk/mqdefault.jpg",
+     "views": 22995
+    },
+    {
+     "id": "Q4U9hwvZELo",
+     "title": "[Eng CC]Skin1004積雪草舒緩系列分享 | Skin1004 Madagascar Centella skincare line review",
+     "channel": "Kanra's Beauty Room",
+     "date": "2022-04-07",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/Q4U9hwvZELo/mqdefault.jpg",
+     "views": 13902
+    },
+    {
+     "id": "HiBTqWZWtBk",
+     "title": "最近的防曬產品分享 | 海洋生態友好 | Vegan | About Me | Skin1004 | Recent sunscreen product sharing",
+     "channel": "Kanra's Beauty Room",
+     "date": "2023-07-23",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/HiBTqWZWtBk/mqdefault.jpg",
+     "views": 8898
+    }
+   ]
+  },
+  "skin1004-official:10000094": {
+   "date": "2026-12-21",
+   "q": [
+    "CICA 心得",
+    "CICA マダガスカル レビュー"
+   ],
+   "videos": [
+    {
+     "id": "6A_cyVBmLh4",
+     "title": "VT Cosmetics Cica Reedle Shot 700 Serum😍🩶#shorts #skincare #aesthetic #beauty #review #un",
+     "channel": "Only Beauty",
+     "date": "2025-04-15",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/6A_cyVBmLh4/mqdefault.jpg",
+     "views": 15899
+    },
+    {
+     "id": "SjI2wxViLBw",
+     "title": "Cica daily soothing mask積雪草鎮靜面膜",
+     "channel": "Bying",
+     "date": "2024-08-28",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/SjI2wxViLBw/mqdefault.jpg",
+     "views": 14432
+    },
+    {
+     "id": "KKftjodGLmQ",
+     "title": "[Eng CC] medicube愛用產品分享 Super Cica全系列產品詳細解說 | medicube Super Cica Line",
+     "channel": "Kanra's Beauty Room",
+     "date": "2022-04-22",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/KKftjodGLmQ/mqdefault.jpg",
+     "views": 13371
+    }
+   ]
+  },
+  "jism:14667538": {
+   "date": "2026-12-21",
+   "q": [
+    "BRAUN 心得",
+    "BRAUN ブラウン レビュー"
+   ],
+   "videos": [
+    {
+     "id": "h8OrolGhYGo",
+     "title": "德製往復式電鬍刀的三大優勢 | Braun 德國百靈 S9 Pro+ 系列開箱 | @isbonny",
+     "channel": "Braun Taiwan",
+     "date": "2026-07-14",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/h8OrolGhYGo/mqdefault.jpg",
+     "views": 2059235
+    },
+    {
+     "id": "6W-HqRw1d2E",
+     "title": "Braun 德國百靈 | 全新5系列 PRO | 自用升級 父親節優惠中",
+     "channel": "Braun Taiwan",
+     "date": "2026-06-30",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/6W-HqRw1d2E/mqdefault.jpg",
+     "views": 1724834
+    },
+    {
+     "id": "3Pi5F57Z5eo",
+     "title": "防疫自己用電動理髮器推頭髮很省錢 | 油頭髮型必備 | 德國百靈BRAUN HC5030電動理髮造型器 型男養成日記 EP#05「Men&#39;s Game玩物誌」",
+     "channel": "Men's Game 玩物誌",
+     "date": "2019-01-11",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/3Pi5F57Z5eo/mqdefault.jpg",
+     "views": 924101
+    }
+   ]
+  },
+  "biccamera:15825733": {
+   "date": "2026-12-21",
+   "q": [
+    "Panasonic ionity 心得",
+    "Panasonic パナソニック レビュー"
+   ],
+   "videos": [
+    {
+     "id": "puv-_6-zKjk",
+     "title": "Panasonic 吹風機｜幫秀髮抗UV！｜高速馬達礦物負離子吹風機",
+     "channel": "PanasonicTaiwan",
+     "date": "2026-03-23",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/puv-_6-zKjk/mqdefault.jpg",
+     "views": 1680225
+    },
+    {
+     "id": "Q5FMlDAwG1U",
+     "title": "2023高價吹風機測評！風量 噪音 頭髮毛躁 溫度詳細測試 Panasonic EH-NA0J vs Dyson HD15",
+     "channel": "蘋果妹",
+     "date": "2023-07-06",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/Q5FMlDAwG1U/mqdefault.jpg",
+     "views": 347156
+    },
+    {
+     "id": "TYS5FVzmR4g",
+     "title": "先不要買！日本爆紅 Panasonic NC50 吹風機 缺點超多🔥 比較Dyson HD16  NA0J",
+     "channel": "蘋果妹",
+     "date": "2024-11-12",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/TYS5FVzmR4g/mqdefault.jpg",
+     "views": 332509
+    }
+   ]
+  },
+  "exception5251:10000518": {
+   "date": "2026-12-21",
+   "q": [
+    "EXCEPTION 心得",
+    "EXCEPTION モード レビュー"
+   ],
+   "videos": [
+    {
+     "id": "8og-8-chT9M",
+     "title": "Kobe Was The ONLY Exception For Chris Paul",
+     "channel": "SportBurstX",
+     "date": "2026-10-02",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/8og-8-chT9M/mqdefault.jpg",
+     "views": 11920
+    }
+   ]
+  },
+  "auc-risecreation:10004961": {
+   "date": "2026-12-21",
+   "q": [
+    "atRise 心得",
+    "atRise オート レビュー"
+   ],
+   "videos": [
+    {
+     "id": "YTX-eV45dUU",
+     "title": "玄関で身支度して出かける3つ｜ウォールミラー・atRise 人感センサーライト・BALMUDA The Lantern｜賃貸の玄関",
+     "channel": "あす | ひとり暮らしを快適に",
+     "date": "2026-10-26",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/YTX-eV45dUU/mqdefault.jpg",
+     "views": 3010
+    }
+   ]
+  },
+  "eunicedress:10001915": {
+   "date": "2026-12-21",
+   "q": [
+    "ラック バスラック レビュー"
+   ],
+   "videos": [
+    {
+     "id": "CMiVSfqJNdQ",
+     "title": "【山崎実業】【TOTOサザナ】お風呂収納｜実用的で便利なバスルーム｜バスバスケット／物干し／水切りワイパー／ツーウェイディスペンサー／バスルームラック",
+     "channel": "片付け収納 H&Cafe ",
+     "date": "2025-09-25",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/CMiVSfqJNdQ/mqdefault.jpg",
+     "views": 43043
+    },
+    {
+     "id": "CqauDPagt2A",
+     "title": "マグネット バスルーム収納ラック タワー W60",
+     "channel": "山崎実業株式会社",
+     "date": "2026-11-25",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/CqauDPagt2A/mqdefault.jpg",
+     "views": 3240
+    }
+   ]
+  },
+  "auc-risecreation:10005233": {
+   "date": "2026-12-21",
+   "q": [
+    "atRise 心得",
+    "atRise ラック レビュー"
+   ],
+   "videos": [
+    {
+     "id": "YTX-eV45dUU",
+     "title": "玄関で身支度して出かける3つ｜ウォールミラー・atRise 人感センサーライト・BALMUDA The Lantern｜賃貸の玄関",
+     "channel": "あす | ひとり暮らしを快適に",
+     "date": "2026-10-26",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/YTX-eV45dUU/mqdefault.jpg",
+     "views": 3010
     }
    ]
   }
