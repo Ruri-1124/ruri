@@ -1,6 +1,6 @@
 {
  "_說明": "排行前面商品的 YouTube 評測影片（每天最多更新 20 件、每件 14 天重查一次）。",
- "updated": "2026-12-21T09:23+08:00",
+ "updated": "2026-12-22T11:27+08:00",
  "items": {
   "rakuten24:11405676": {
    "date": "2026-11-19",
@@ -222,11 +222,20 @@
    "videos": []
   },
   "shuuemura:10000018": {
-   "date": "2026-12-07",
+   "date": "2026-12-22",
    "q": [
     "アルティム クレンジングオイル レビュー"
    ],
    "videos": [
+    {
+     "id": "MaBMaDX278I",
+     "title": "【大人気の名作クレンジング】シュウウエムラ アルティム8∞ クレンジングのおすすめポイントを化粧品成分のプロが解説【#shorts】",
+     "channel": "和ノ蔵 美知瑠【化粧品解析Ch】",
+     "date": "2025-03-14",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/MaBMaDX278I/mqdefault.jpg",
+     "views": 10390
+    },
     {
      "id": "IVOg96lRPTA",
      "title": "【シュウ ウエムラ】アルティム8∞ スブリム ビューティ クレンジング オイル",
@@ -234,7 +243,7 @@
      "date": "2017-06-14",
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/IVOg96lRPTA/mqdefault.jpg",
-     "views": 9955
+     "views": 9961
     }
    ]
   },
@@ -274,12 +283,21 @@
    ]
   },
   "larocheposay:10000039": {
-   "date": "2026-12-07",
+   "date": "2026-12-22",
    "q": [
     "BIG 心得",
     "BIG トーンアップ レビュー"
    ],
    "videos": [
+    {
+     "id": "A8Oow-JM814",
+     "title": "【BIG BIGGG講動畫】火影忍者疾風傳 大結局 影評心得+劇情解析 (有防雷)",
+     "channel": "BIG BIGGG",
+     "date": "2017-04-03",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/A8Oow-JM814/mqdefault.jpg",
+     "views": 1171986
+    },
     {
      "id": "Ogf8b8CNyPA",
      "title": "【動物方城市設定解析】Mr Big怎麼讓北極熊群效忠他的?｜怪客解讀",
@@ -287,30 +305,21 @@
      "date": "2025-11-26",
      "where": "台灣",
      "thumb": "https://i.ytimg.com/vi/Ogf8b8CNyPA/mqdefault.jpg",
-     "views": 531703
+     "views": 532193
     },
     {
-     "id": "zkKvefnWykA",
-     "title": "【BIG BIGGG講動畫】搞笑幫你看日月重點故事 挑戰大試煉 !! (36-37)",
+     "id": "_hVXEtGXVTc",
+     "title": "【BIG BIGGG講動畫】反諷那些一直說寶可夢日月 是平行世界的人 (日月結局影評心得)",
      "channel": "BIG BIGGG",
-     "date": "2018-11-25",
+     "date": "2019-12-06",
      "where": "台灣",
-     "thumb": "https://i.ytimg.com/vi/zkKvefnWykA/mqdefault.jpg",
-     "views": 139349
-    },
-    {
-     "id": "DIPNTLpJroY",
-     "title": "【HEC的遊戲評測】Big Ambitions：慣老闆經營養成模擬器，白手起家打造自己的商業帝國",
-     "channel": "Hec的遊戲評測",
-     "date": "2023-03-26",
-     "where": "台灣",
-     "thumb": "https://i.ytimg.com/vi/DIPNTLpJroY/mqdefault.jpg",
-     "views": 18774
+     "thumb": "https://i.ytimg.com/vi/_hVXEtGXVTc/mqdefault.jpg",
+     "views": 180848
     }
    ]
   },
   "yunth:10000000": {
-   "date": "2026-12-05",
+   "date": "2026-12-22",
    "q": [
     "Yunth 心得",
     "Yunth ビタミン レビュー"
@@ -323,7 +332,7 @@
      "date": "2025-11-04",
      "where": "台灣",
      "thumb": "https://i.ytimg.com/vi/y527qOskYRk/mqdefault.jpg",
-     "views": 165833
+     "views": 166190
     },
     {
      "id": "FPSOWmukEhc",
@@ -332,7 +341,7 @@
      "date": "2026-11-07",
      "where": "台灣",
      "thumb": "https://i.ytimg.com/vi/FPSOWmukEhc/mqdefault.jpg",
-     "views": 93173
+     "views": 93188
     },
     {
      "id": "k9i-SABvEKI",
@@ -341,7 +350,7 @@
      "date": "2026-11-06",
      "where": "台灣",
      "thumb": "https://i.ytimg.com/vi/k9i-SABvEKI/mqdefault.jpg",
-     "views": 76891
+     "views": 76892
     }
    ]
   },
@@ -354,20 +363,11 @@
    "videos": []
   },
   "takami-labo:10000519": {
-   "date": "2026-12-07",
+   "date": "2026-12-22",
    "q": [
     "タカミスキンピール タカミ レビュー"
    ],
    "videos": [
-    {
-     "id": "QKruJR4sTCQ",
-     "title": "インスタ広告で死ぬほど見る毛穴スキンケアをガチ本音レビュー！ [タカミスキンピール]",
-     "channel": "Hyukヒョク",
-     "date": "2022-12-01",
-     "where": "日本",
-     "thumb": "https://i.ytimg.com/vi/QKruJR4sTCQ/mqdefault.jpg",
-     "views": 135852
-    },
     {
      "id": "9FB5lJ1QhV0",
      "title": "タカミスキンピール！やってんな！？💢#正直レビュー #おすすめ #タカミスキンピール",
@@ -375,7 +375,7 @@
      "date": "2025-10-16",
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/9FB5lJ1QhV0/mqdefault.jpg",
-     "views": 118649
+     "views": 119504
     },
     {
      "id": "kBey1sa8w6s",
@@ -384,7 +384,7 @@
      "date": "2024-07-20",
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/kBey1sa8w6s/mqdefault.jpg",
-     "views": 52997
+     "views": 53202
     }
    ]
   },
@@ -413,7 +413,7 @@
    "videos": []
   },
   "tirtir:10000155": {
-   "date": "2026-11-21",
+   "date": "2026-12-22",
    "q": [
     "TIRTIR 心得",
     "TIRTIR マスクフィットクッションシリーズ レビュー"
@@ -426,7 +426,7 @@
      "date": "2024-06-15",
      "where": "台灣",
      "thumb": "https://i.ytimg.com/vi/eAPeYyxKllI/mqdefault.jpg",
-     "views": 140815
+     "views": 142797
     },
     {
      "id": "E3_jANjTvg4",
@@ -435,7 +435,7 @@
      "date": "2023-06-27",
      "where": "台灣",
      "thumb": "https://i.ytimg.com/vi/E3_jANjTvg4/mqdefault.jpg",
-     "views": 82309
+     "views": 82640
     },
     {
      "id": "t413O0bB-BQ",
@@ -444,7 +444,7 @@
      "date": "2025-11-11",
      "where": "台灣",
      "thumb": "https://i.ytimg.com/vi/t413O0bB-BQ/mqdefault.jpg",
-     "views": 59056
+     "views": 60439
     }
    ]
   },
@@ -485,7 +485,7 @@
    ]
   },
   "brandshiseido:10000151": {
-   "date": "2026-12-07",
+   "date": "2026-12-22",
    "q": [
     "SHISEIDO 心得",
     "SHISEIDO エッセンス レビュー"
@@ -498,7 +498,7 @@
      "date": "2019-11-18",
      "where": "台灣",
      "thumb": "https://i.ytimg.com/vi/TusD_DI8i48/mqdefault.jpg",
-     "views": 3041
+     "views": 3063
     },
     {
      "id": "zov-c0pJHx4",
@@ -507,7 +507,7 @@
      "date": "2026-02-10",
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/zov-c0pJHx4/mqdefault.jpg",
-     "views": 1138708
+     "views": 1188405
     },
     {
      "id": "DcnmRLfURoY",
@@ -516,7 +516,7 @@
      "date": "2026-06-24",
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/DcnmRLfURoY/mqdefault.jpg",
-     "views": 201568
+     "views": 204962
     }
    ]
   },
@@ -610,7 +610,7 @@
    ]
   },
   "brandshiseido:10000124": {
-   "date": "2026-11-21",
+   "date": "2026-12-22",
    "q": [
     "SHISEIDO 心得",
     "SHISEIDO アルティミューン レビュー"
@@ -623,7 +623,16 @@
      "date": "2019-11-18",
      "where": "台灣",
      "thumb": "https://i.ytimg.com/vi/TusD_DI8i48/mqdefault.jpg",
-     "views": 3011
+     "views": 3063
+    },
+    {
+     "id": "zov-c0pJHx4",
+     "title": "【1日検証】SHISEIDOの美容液パウダーを脂性肌が正直レビュー",
+     "channel": "まつざきみお🌷💄コスメ、美容動画",
+     "date": "2026-02-10",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/zov-c0pJHx4/mqdefault.jpg",
+     "views": 1188405
     },
     {
      "id": "UUT8qHMbS60",
@@ -632,7 +641,7 @@
      "date": "2025-05-23",
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/UUT8qHMbS60/mqdefault.jpg",
-     "views": 40648
+     "views": 42869
     }
    ]
   },
@@ -654,7 +663,7 @@
    ]
   },
   "kerastase-varie:10000005": {
-   "date": "2026-12-07",
+   "date": "2026-12-22",
    "q": [
     "ユイル クロノロジスト レビュー"
    ],
@@ -666,7 +675,7 @@
      "date": "2025-11-07",
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/4jUrdEWrmco/mqdefault.jpg",
-     "views": 58631
+     "views": 59136
     }
    ]
   },
@@ -998,7 +1007,7 @@
    ]
   },
   "panasonic-store:10002135": {
-   "date": "2026-12-07",
+   "date": "2026-12-22",
    "q": [
     "EH-NB70 心得",
     "EH-NB70 パナソニック レビュー"
@@ -1011,7 +1020,7 @@
      "date": "2026-09-21",
      "where": "台灣",
      "thumb": "https://i.ytimg.com/vi/4RnLUrNGlm8/mqdefault.jpg",
-     "views": 6743466
+     "views": 6743773
     },
     {
      "id": "1j8uV2ZHHrw",
@@ -1020,7 +1029,7 @@
      "date": "2026-09-21",
      "where": "台灣",
      "thumb": "https://i.ytimg.com/vi/1j8uV2ZHHrw/mqdefault.jpg",
-     "views": 834987
+     "views": 835879
     },
     {
      "id": "frt6QofEZho",
@@ -1029,7 +1038,7 @@
      "date": "2026-09-21",
      "where": "台灣",
      "thumb": "https://i.ytimg.com/vi/frt6QofEZho/mqdefault.jpg",
-     "views": 604713
+     "views": 604833
     }
    ]
   },
@@ -1105,7 +1114,7 @@
    ]
   },
   "auc-epsomsalt:10000222": {
-   "date": "2026-12-07",
+   "date": "2026-12-22",
    "q": [
     "シークリスタルス マグネシウム レビュー"
    ],
@@ -1117,7 +1126,16 @@
      "date": "2024-07-19",
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/ahdEFGUvS7Y/mqdefault.jpg",
-     "views": 49902
+     "views": 50267
+    },
+    {
+     "id": "zcKozpQscKc",
+     "title": "【エプソムソルト】おすすめ入浴剤/シークリスタルス (Sea Crystals)国産",
+     "channel": "キョーココカラchannel",
+     "date": "2020-06-24",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/zcKozpQscKc/mqdefault.jpg",
+     "views": 9887
     }
    ]
   },
@@ -1319,7 +1337,7 @@
    "videos": []
   },
   "mtgec-beauty:10002009": {
-   "date": "2026-12-08",
+   "date": "2026-12-22",
    "q": [
     "リファハートブラシ コンパクト レビュー"
    ],
@@ -1331,7 +1349,7 @@
      "date": "2024-01-09",
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/-KoG1x1_WNY/mqdefault.jpg",
-     "views": 211316
+     "views": 214338
     },
     {
      "id": "QAK8e0VnFtk",
@@ -1340,16 +1358,16 @@
      "date": "2025-07-06",
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/QAK8e0VnFtk/mqdefault.jpg",
-     "views": 163423
+     "views": 166480
     },
     {
-     "id": "KklB8AQeXfg",
-     "title": "【新旧リファハートブラシ比較】リファハートブラシレイはブラシカバーに鏡付き！手鏡としても使えて一石二鳥のヘアブラシに！",
+     "id": "sTh9B0O2Ti8",
+     "title": "縦置きにすると鏡もブラシもすぐ使える、リファハートブラシレイ",
      "channel": "ピチエコチャンネル",
-     "date": "2023-03-04",
+     "date": "2026-12-09",
      "where": "日本",
-     "thumb": "https://i.ytimg.com/vi/KklB8AQeXfg/mqdefault.jpg",
-     "views": 24019
+     "thumb": "https://i.ytimg.com/vi/sTh9B0O2Ti8/mqdefault.jpg",
+     "views": 3379
     }
    ]
   },
@@ -5512,6 +5530,59 @@
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/YTX-eV45dUU/mqdefault.jpg",
      "views": 3010
+    }
+   ]
+  },
+  "kobe-beauty-labo:10002628": {
+   "date": "2026-12-22",
+   "q": [
+    "モイスト スムース レビュー"
+   ],
+   "videos": [
+    {
+     "id": "QwNzUhviaEU",
+     "title": "【正直レビュー】メルトモイストシャンプーってぶっちゃけどう？#shorts#市販シャンプー#ヘアケア",
+     "channel": "オンライン美容室 REJUBELLa",
+     "date": "2025-07-08",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/QwNzUhviaEU/mqdefault.jpg",
+     "views": 14669
+    }
+   ]
+  },
+  "kobe-beauty-labo:10002629": {
+   "date": "2026-12-22",
+   "q": [
+    "yoru 心得",
+    "ナイトキャップ yoru レビュー"
+   ],
+   "videos": [
+    {
+     "id": "F_waNpkclog",
+     "title": "なっげぇなっげぇナイトキャップをもらった",
+     "channel": "神永ダリ",
+     "date": "2025-07-25",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/F_waNpkclog/mqdefault.jpg",
+     "views": 5791058
+    },
+    {
+     "id": "V8o07yJD0vw",
+     "title": "綺麗な髪を保つナイトルーティン　#一人暮らし #ヘアケア #ナイトキャップ #ココシルク",
+     "channel": "Luna☽自由なひとり暮らし",
+     "date": "2023-09-04",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/V8o07yJD0vw/mqdefault.jpg",
+     "views": 2755574
+    },
+    {
+     "id": "pBgZW0jgwf4",
+     "title": "【ヘアケア】ナイトキャップの正しい使い方！美容師おすすめの商品も紹介♪",
+     "channel": "AYAMAR美ヘアチャンネル",
+     "date": "2021-09-06",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/pBgZW0jgwf4/mqdefault.jpg",
+     "views": 358944
     }
    ]
   }
