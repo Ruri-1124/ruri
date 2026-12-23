@@ -770,6 +770,7 @@
 
   // 蝦皮／台灣樂天搜尋：日文片假名品牌 → 台灣搜尋得到的名稱
   const BRAND_KANA = {
+    "リファオーラ": "ReFa", "リファアイラ": "ReFa", "リファドライミー": "ReFa", "リファハニー": "ReFa", "リファハート": "ReFa",
     "スカルプD": "SCALP D", "ディーアップ": "D-UP", "ドーリーウインク": "Dolly Wink", "コラージュ フルフル": "Collage Furufuru", "コラージュフルフル": "Collage Furufuru", "ウルリス": "ululis", "ジアンサー": "THE ANSWER", "THE ANSWER": "THE ANSWER", "粧美堂": "SHOBIDO", "SHOBIDO": "SHOBIDO", "エマール": "Kao 花王", "レノアハピネス": "Lenor", "シスレー": "SISLEY", "ラディアント シルクプロ": "RADIANT", "ラディアントシルクプロ": "RADIANT", "ケアセラ": "CareCera", "デオコ": "DEOCO", "ホットタブ": "HOT TAB", "クラシエ": "Kracie", "フィヨーレ": "FIOLE", "2aN": "2aN", "センカ": "SENKA 專科", "トゥークールフォースクール": "too cool for school", "ピメル": "Pmel", "Pmel": "Pmel", "ニューボーン シューティング": "SANA 莎娜", "アルマーニ": "GIORGIO ARMANI", "ナチュラグラッセ": "naturaglacé", "トラック オイル": "track", "呉竹": "Kuretake", "くれ竹": "Kuretake", "ユーシモール": "EUTHYMOL", "EUTHYMOL": "EUTHYMOL", "ゼオスキン": "ZO SKIN HEALTH", "スノービューティー": "SHISEIDO 資生堂", "チャントアチャーム": "chant a charm", "クワトロボタニコ": "QUATRO BOTANICO", "uka ウカ": "uka", "山崎実業": "tower", "プリュスオー": "plus eau", "マー＆ミー": "ma&me", "cocone": "cocone", "インウイ": "SHISEIDO 資生堂", "三善 ステージマスカラ": "MITSUYOSHI",
     "d プログラム": "d program", "カールキープマジック": "KOSE 高絲",
     "エスティ ローダー": "ESTÉE LAUDER", "エスティローダー": "ESTÉE LAUDER", "プレミアアンチエイジング": "DUO", "オルビス": "ORBIS", "パピリオ": "PAPILIO", "シャボン玉": "Shabondama", "ドクターエア": "DOCTORAIR",
@@ -1042,9 +1043,12 @@
   // 系列名稱對照（2026-11-28）：日文商品名稱裡出現這些系列，就顯示台灣正式名稱，沒有的話用品牌官方英文名＋中文品項
   // 只放查得到的正式名稱；同一系列在月排行、歷史資料裡的其他賣場也會一起套用，搜尋日文名也找得到
   const SERIES_NAMES = [
+    [/(メン|MEN) ?フェイス ?ウォッシュ/, "MEN Face Wash 洗面乳"], [/エッセンシャル ?イネルジャ ?ハイドレーティング ?クリーム/, "Essential Energy Hydrating Cream 乳霜"],
+    [/^(?=.*(絹女|KINUJO|キヌージョ)).*カール ?アイロン/i, "Curl Iron 電捲棒"], [/^(?=.*(絹女|KINUJO|キヌージョ)).*(Hair Dryer|ヘア ?ドライヤー)/i, "Hair Dryer 吹風機"],
+    [/^(?=.*(＆be|&be|アンドビー)).*UV ?プライマー/i, "UV Primer 妝前乳"], [/^(?=.*(＆be|&be|アンドビー)).*UV ?ミルク/i, "UV Milk 防曬乳"], [/^(?=.*(＆be|&be|アンドビー)).*UV ?プレスト ?クリア ?パウダー/i, "UV Pressed Clear Powder 蜜粉餅"],
     [/ディープクリア洗顔パウダー/, "Deep Clear Washing Powder 潔顏粉"], [/ラッシュニスタ ?プライマー/, "Lashnista Primer 睫毛底膏"], [/ラッシュニスタ/, "Lashnista 睫毛膏"],
-    [/スピーディー ?イオン ?ドライヤー/, "Speedy Ion Dryer 吹風機"], [/リファ ?イオン ?ケア ?ブラシ/, "ReFa ION CARE BRUSH 梳子"], [/リファ ?ハート ?ブラシ ?レイ/, "ReFa HEART BRUSH RAY 梳子"],
-    [/リファ ?ハート ?ブラシ ?(フォー|for) ?スカルプ/i, "ReFa HEART BRUSH for SCALP 頭皮梳"],
+    [/スピーディー ?イオン ?ドライヤー/, "Speedy Ion Dryer 吹風機"], [/リファ ?イオン ?ケア ?ブラシ/, "ION CARE BRUSH 梳子"], [/リファ ?ハート ?ブラシ ?レイ/, "HEART BRUSH RAY 梳子"],
+    [/リファ ?ハート ?ブラシ ?(フォー|for) ?スカルプ/i, "HEART BRUSH for SCALP 頭皮梳"],
     [/リップモンスター/, "怪獸級持色唇膏"], [/アルティム ?(8|８)/, "全能奇蹟金萃潔顏油"], [/スキンクリア ?クレンズ ?オイル/, "Skin Clear Cleanse Oil 卸妝油"],
     [/マイルドクレンジング ?オイル/, "MCO速淨卸粧油"], [/ユイル ?クロノロジスト/, "黑鑽極萃逆時玫瑰香氛露"],
     [/タンイドル ?ウルトラ ?ウェア/, "Teint Idole Ultra Wear 粉底液"], [/ジェニフィック ?アルティメ/, "Génifique Ultime 精華"],
@@ -1193,7 +1197,7 @@
         z = `${p.brand} ${sn[1]}${tw}${sp.length ? `（${sp.join("・")}）` : ""}`; }
       else z = zhTitle(p.brand, p.itype, p.jp, p.country);
     }
-    if (z) { p.name = z; p.zhAuto = true; }
+    if (z) { p.name = z.replace(/^(\S+) (\S+)(?=\s|$)/, (m, a, b) => a.toLowerCase() === b.toLowerCase() ? a : m); p.zhAuto = true; }   // 品牌重複（AQUA AQUA、ORBIS ORBIS U）只留一個
     noKanaName(p);
     return p;
   }
@@ -1523,7 +1527,7 @@
   function jpCore(p) {
     const s = SAME_CLEAN(p.jp || "").replace(/[|｜／]/g, " ").replace(/\s+/g, " ").trim().replace(/^(公式|正規品|国内正規品|送料無料|楽天1位|NEW|新発売)\s*/g, "");
     const out = [];
-    const PROMO = /円|楽天|1位|累計|突破|お気に入り|登録|送料無料|ゆうパケット|公式店|対象商品|最上位モデル|★|！|!|\d+%|半額|SALE|セール/;
+    const PROMO = /円|楽天|1位|累計|突破|お気に入り|登録|送料無料|ゆうパケット|公式店|対象商品|最上位モデル|★|！|!|\d+%|半額|SALE|セール|\d{1,2}:\d{2}|\d{1,2}\/\d{1,2}|^[-~～]$|保証|海外対応|付き|人気|話題|新作|おすすめ|ギフト|プレゼント|クリスマス/;
     for (const w of s.split(" ")) {
       if (!out.length && (PROMO.test(w) || SAME_NOISE.has(w) || w.length < 2)) continue;   // 前面的促銷字、品牌字先跳過   // 前面的商品名就好，後面塞的搜尋關鍵字（洗顔 洗顔料 公式…）不要
       if (out.length && (SAME_NOISE.has(w) || /^(洗顔|洗顔料|化粧水|美容液|乳液|公式|正規品|医薬部外品|詰替|詰め替え|つめかえ用|本体)$/.test(w) || (out.join(" ") + " " + w).length > 24)) break;
