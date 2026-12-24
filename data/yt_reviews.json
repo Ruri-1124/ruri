@@ -1,6 +1,6 @@
 {
  "_說明": "排行前面商品的 YouTube 評測影片（每天最多更新 20 件、每件 14 天重查一次）。",
- "updated": "2026-12-23T10:29+08:00",
+ "updated": "2026-12-24T10:46+08:00",
  "items": {
   "rakuten24:11405676": {
    "date": "2026-11-19",
@@ -1322,7 +1322,7 @@
    "videos": []
   },
   "velus:10000120": {
-   "date": "2026-11-24",
+   "date": "2026-12-24",
    "q": [
     "PILIEMO 心得",
     "PILIEMO ブースター レビュー"
@@ -1415,7 +1415,7 @@
    "videos": []
   },
   "kobe-beauty-labo:10001795": {
-   "date": "2026-12-08",
+   "date": "2026-12-24",
    "q": [
     "slall 心得",
     "サロニア slall レビュー"
@@ -1537,11 +1537,30 @@
    ]
   },
   "tvert:10000064": {
-   "date": "2026-12-10",
+   "date": "2026-12-24",
    "q": [
     "トゥベール トゥヴェール レビュー"
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "FW3DWJeqrbs",
+     "title": "トゥベール続き。創業者との会話。",
+     "channel": "EGA.channel",
+     "date": "2026-11-03",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/FW3DWJeqrbs/mqdefault.jpg",
+     "views": 185415
+    },
+    {
+     "id": "1A08wEIlFCA",
+     "title": "トゥベールナノエマルジョン3種比較！どれがいいの？#スキンケア #美容 #コスメ #トゥベール",
+     "channel": "FUGA【化粧品成分上級スペシャリスト】",
+     "date": "2024-12-20",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/1A08wEIlFCA/mqdefault.jpg",
+     "views": 33809
+    }
+   ]
   },
   "re-ine:10001467": {
    "date": "2026-11-26",
@@ -5725,6 +5744,86 @@
     "BT763 アズマ レビュー"
    ],
    "videos": []
+  },
+  "brandshiseido:10000172": {
+   "date": "2026-12-24",
+   "q": [
+    "SHISEIDO 心得",
+    "SHISEIDO エッセンス レビュー"
+   ],
+   "videos": [
+    {
+     "id": "TusD_DI8i48",
+     "title": "SHISEIDO 資生堂 心機星魅輕羽粉餅UV蕊",
+     "channel": "86SHOP",
+     "date": "2019-11-18",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/TusD_DI8i48/mqdefault.jpg",
+     "views": 3063
+    },
+    {
+     "id": "zov-c0pJHx4",
+     "title": "【1日検証】SHISEIDOの美容液パウダーを脂性肌が正直レビュー",
+     "channel": "まつざきみお🌷💄コスメ、美容動画",
+     "date": "2026-02-10",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/zov-c0pJHx4/mqdefault.jpg",
+     "views": 1193079
+    },
+    {
+     "id": "DcnmRLfURoY",
+     "title": "【⚠️大注目】SHISEIDOのファンデ美容液に新作スムース登場！違いは？カバー力は？美容成分は？徹底解説します✨",
+     "channel": "水越みさと",
+     "date": "2026-06-24",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/DcnmRLfURoY/mqdefault.jpg",
+     "views": 205323
+    }
+   ]
+  },
+  "yamada-denki:10680829": {
+   "date": "2026-12-24",
+   "q": [
+    "N52000S 心得",
+    "N52000S ブラウン レビュー"
+   ],
+   "videos": []
+  },
+  "bathroom:10005535": {
+   "date": "2026-12-24",
+   "q": [
+    "tower 心得",
+    "tower ラック レビュー"
+   ],
+   "videos": [
+    {
+     "id": "rcdpniTlYWM",
+     "title": "【山崎実業】本当に買ってよかったtowerシリーズなど購入品10点（タワー,KINTO）",
+     "channel": "クリエイティブの裏側",
+     "date": "2021-04-09",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/rcdpniTlYWM/mqdefault.jpg",
+     "views": 846308
+    },
+    {
+     "id": "f81SwYOi-_s",
+     "title": "【迷ったらtowerで解決】総まとめ！わが家を整えてくれた山崎実業を全てご紹介します｜キッチン・収納・便利グッズ45選",
+     "channel": "ライフスタイルジャーナル",
+     "date": "2025-08-15",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/f81SwYOi-_s/mqdefault.jpg",
+     "views": 419111
+    },
+    {
+     "id": "5XFAK224ywA",
+     "title": "【もう手放せない！tower10選】#tower#山崎実業#浮かせる収納#収納#収納アイテム",
+     "channel": "にま夫婦　 ⌇  賑やかでもゆとりある暮らし𖧷˙",
+     "date": "2025-05-21",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/5XFAK224ywA/mqdefault.jpg",
+     "views": 144491
+    }
+   ]
   }
  }
 }
