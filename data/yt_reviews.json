@@ -1,6 +1,6 @@
 {
  "_說明": "排行前面商品的 YouTube 評測影片（每天最多更新 20 件、每件 14 天重查一次）。",
- "updated": "2026-12-24T10:46+08:00",
+ "updated": "2026-12-25T10:42+08:00",
  "items": {
   "rakuten24:11405676": {
    "date": "2026-11-19",
@@ -1236,7 +1236,7 @@
    "videos": []
   },
   "happymag:10000208": {
-   "date": "2026-12-07",
+   "date": "2026-12-25",
    "q": [
     "EPSOPIA 心得",
     "EPSOPIA マグネシウム レビュー"
@@ -1563,7 +1563,7 @@
    ]
   },
   "re-ine:10001467": {
-   "date": "2026-11-26",
+   "date": "2026-12-25",
    "q": [
     "DRH+ 心得",
     "DRH+ エイジング レビュー"
@@ -1625,7 +1625,7 @@
    ]
   },
   "suisosum-shop:10000062": {
-   "date": "2026-11-26",
+   "date": "2026-12-25",
    "q": [
     "アッシュアンド ナノバブル レビュー"
    ],
@@ -2414,40 +2414,12 @@
    ]
   },
   "kiroran:10000197": {
-   "date": "2026-11-30",
+   "date": "2026-12-25",
    "q": [
     "FULNG 心得",
-    "FULNG キッチン レビュー"
+    "FULNG エントリー レビュー"
    ],
-   "videos": [
-    {
-     "id": "l-dUreMFzOU",
-     "title": "皆さんはどのタイプの洗面台排水口を使ってますか？うちはFULNGに変えた。",
-     "channel": "FULNG",
-     "date": "2026-01-16",
-     "where": "日本",
-     "thumb": "https://i.ytimg.com/vi/l-dUreMFzOU/mqdefault.jpg",
-     "views": 12362
-    },
-    {
-     "id": "cZKDSYEs6EU",
-     "title": "FULNGのお風呂ヘアキャッチャーが良すぎた",
-     "channel": "みーみち",
-     "date": "2026-04-13",
-     "where": "日本",
-     "thumb": "https://i.ytimg.com/vi/cZKDSYEs6EU/mqdefault.jpg",
-     "views": 12192
-    },
-    {
-     "id": "02TWYMkSw00",
-     "title": "SNSで鬼バズったFULNGお風呂排水口ヘアキャッチャー#便利グッズ #FULNG #ヘアキャッチャー",
-     "channel": "FULNG",
-     "date": "2026-04-07",
-     "where": "日本",
-     "thumb": "https://i.ytimg.com/vi/02TWYMkSw00/mqdefault.jpg",
-     "views": 6712
-    }
-   ]
+   "videos": []
   },
   "fujifilm-h:10000000": {
    "date": "2026-12-01",
@@ -4400,7 +4372,7 @@
    "videos": []
   },
   "tsurunishi:10001031": {
-   "date": "2026-12-11",
+   "date": "2026-12-25",
    "q": [
     "オルナオーガニック スカルプ レビュー"
    ],
@@ -4412,7 +4384,7 @@
      "date": "2021-07-09",
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/IDUeH9RP5qs/mqdefault.jpg",
-     "views": 31798
+     "views": 31984
     }
    ]
   },
@@ -5822,6 +5794,50 @@
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/5XFAK224ywA/mqdefault.jpg",
      "views": 144491
+    }
+   ]
+  },
+  "onemakem:10001126": {
+   "date": "2026-12-25",
+   "q": [
+    "DECORTE 心得",
+    "DECORTE コスメデコルテ レビュー"
+   ],
+   "videos": [
+    {
+     "id": "4gT5Yz0ld3Y",
+     "title": "#美編日更 2026年最強遮瑕登場😍 DECORTÉ @cosmedecortehk 備受追捧的人氣遮瑕盤在近日迎來升級版，更同步推出了校色遮瑕盤🥹！",
+     "channel": "she.com",
+     "date": "2026-09-04",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/4gT5Yz0ld3Y/mqdefault.jpg",
+     "views": 6886
+    },
+    {
+     "id": "rLcdsBGbeKI",
+     "title": "實測DECORTE新出ZEN WEAR STAY 智能穩膚持久粉底液",
+     "channel": "Hakme",
+     "date": "2026-03-19",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/rLcdsBGbeKI/mqdefault.jpg",
+     "views": 3415
+    }
+   ]
+  },
+  "tsurunishi:10001229": {
+   "date": "2026-12-25",
+   "q": [
+    "オルナオーガニック モイスチャー レビュー"
+   ],
+   "videos": [
+    {
+     "id": "IDUeH9RP5qs",
+     "title": "Amazonベストセラー楽天1位のオーガニックシャンプーを美容師が徹底レビューします！【オルナオーガニック】",
+     "channel": "あなたの髪を美しくするチャンネル",
+     "date": "2021-07-09",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/IDUeH9RP5qs/mqdefault.jpg",
+     "views": 31984
     }
    ]
   }
