@@ -1,6 +1,6 @@
 {
  "_說明": "排行前面商品的 YouTube 評測影片（每天最多更新 20 件、每件 14 天重查一次）。",
- "updated": "2026-12-25T10:42+08:00",
+ "updated": "2026-12-26T10:29+08:00",
  "items": {
   "rakuten24:11405676": {
    "date": "2026-11-19",
@@ -1589,7 +1589,7 @@
    ]
   },
   "loa-official:10000000": {
-   "date": "2026-12-12",
+   "date": "2026-12-26",
    "q": [
     "LOA OIL 心得",
     "LOA OIL レビュー"
@@ -1602,7 +1602,7 @@
      "date": "2026-02-22",
      "where": "台灣",
      "thumb": "https://i.ytimg.com/vi/qs59NGAqKt8/mqdefault.jpg",
-     "views": 18403
+     "views": 18642
     },
     {
      "id": "rj2izdB8UTQ",
@@ -1611,7 +1611,7 @@
      "date": "2025-05-15",
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/rj2izdB8UTQ/mqdefault.jpg",
-     "views": 62299
+     "views": 63639
     },
     {
      "id": "WBCO5Q4t-ZU",
@@ -1620,7 +1620,7 @@
      "date": "2025-02-17",
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/WBCO5Q4t-ZU/mqdefault.jpg",
-     "views": 53733
+     "views": 55462
     }
    ]
   },
@@ -5840,6 +5840,50 @@
      "views": 31984
     }
    ]
+  },
+  "chouchou-store:10001761": {
+   "date": "2026-12-26",
+   "q": [
+    "Emma 心得",
+    "Emma エマコッカーナ レビュー"
+   ],
+   "videos": [
+    {
+     "id": "lQM_9zITEUE",
+     "title": "躺在德國Emma床墊上，涼去！",
+     "channel": "傑克 蔣侑澤",
+     "date": "2026-08-13",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/lQM_9zITEUE/mqdefault.jpg",
+     "views": 106983
+    },
+    {
+     "id": "SbMwRf1uFE4",
+     "title": "【Stanley】終於有坦得住我的床墊廠商來找我了！開箱Emma新床墊！目前還沒找到坦得住我的椅子",
+     "channel": "Stanley 史丹利",
+     "date": "2026-08-20",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/SbMwRf1uFE4/mqdefault.jpg",
+     "views": 66442
+    },
+    {
+     "id": "5qxlABg3-bA",
+     "title": "emma床墊開箱影片",
+     "channel": "馬克的足跡",
+     "date": "2023-08-10",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/5qxlABg3-bA/mqdefault.jpg",
+     "views": 64840
+    }
+   ]
+  },
+  "panasonic-store:10001789": {
+   "date": "2026-12-26",
+   "q": [
+    "EW-RA560 心得",
+    "EW-RA560 パナソニック レビュー"
+   ],
+   "videos": []
   }
  }
 }
