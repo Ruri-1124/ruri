@@ -1,6 +1,6 @@
 {
  "_說明": "排行前面商品的 YouTube 評測影片（每天最多更新 20 件、每件 14 天重查一次）。",
- "updated": "2026-12-26T10:29+08:00",
+ "updated": "2026-12-27T09:38+08:00",
  "items": {
   "rakuten24:11405676": {
    "date": "2026-11-19",
@@ -646,7 +646,7 @@
    ]
   },
   "sk-ii:10003857": {
-   "date": "2026-12-13",
+   "date": "2026-12-27",
    "q": [
     "フェイシャルトリートメント エッセンス レビュー"
    ],
@@ -658,7 +658,7 @@
      "date": "2026-07-22",
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/_vNIzTwLDqE/mqdefault.jpg",
-     "views": 16552
+     "views": 17733
     }
    ]
   },
@@ -1423,7 +1423,7 @@
    "videos": []
   },
   "ennshopstore:10000072": {
-   "date": "2026-12-08",
+   "date": "2026-12-27",
    "q": [
     "Rakuhome 心得",
     "Rakuhome モード レビュー"
@@ -1657,7 +1657,7 @@
    ]
   },
   "byurjapan:10000005": {
-   "date": "2026-12-11",
+   "date": "2026-12-27",
    "q": [
     "セラムフィット フルカバー レビュー"
    ],
@@ -1669,7 +1669,7 @@
      "date": "2023-09-07",
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/a73G2fMBq6M/mqdefault.jpg",
-     "views": 152826
+     "views": 153714
     },
     {
      "id": "xeUcJ4CNiEY",
@@ -1678,7 +1678,7 @@
      "date": "2023-09-08",
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/xeUcJ4CNiEY/mqdefault.jpg",
-     "views": 42485
+     "views": 42521
     }
    ]
   },
@@ -1744,7 +1744,7 @@
    ]
   },
   "miraiblue:10000056": {
-   "date": "2026-11-27",
+   "date": "2026-12-27",
    "q": [
     "ミラブル レビュー"
    ],
@@ -1756,7 +1756,7 @@
      "date": "2026-09-11",
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/Yx27bTsUdUA/mqdefault.jpg",
-     "views": 1031432
+     "views": 1040576
     },
     {
      "id": "IrsUWfedXQE",
@@ -1765,16 +1765,16 @@
      "date": "2020-06-08",
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/IrsUWfedXQE/mqdefault.jpg",
-     "views": 233591
+     "views": 234161
     },
     {
-     "id": "lf8CwQBDXsQ",
-     "title": "ミラブルzeroを正直レビュー！買って悪かった点、良かった点をまとめてみた",
+     "id": "ZLSXo0xkhKE",
+     "title": "リファとミラブル全比較！どのシャワーヘッドがおすすめ？選び方を分かりやすくまとめてみた",
      "channel": "ヘアーチルドレン",
-     "date": "2022-08-07",
+     "date": "2023-02-10",
      "where": "日本",
-     "thumb": "https://i.ytimg.com/vi/lf8CwQBDXsQ/mqdefault.jpg",
-     "views": 117803
+     "thumb": "https://i.ytimg.com/vi/ZLSXo0xkhKE/mqdefault.jpg",
+     "views": 195048
     }
    ]
   },
@@ -2837,7 +2837,7 @@
    ]
   },
   "cleosbeaute:10000010": {
-   "date": "2026-12-02",
+   "date": "2026-12-27",
    "q": [
     "Cleo's Beaute 心得",
     "Cleo's Beaute レビュー"
@@ -4482,7 +4482,7 @@
    ]
   },
   "panasonic-store:10001792": {
-   "date": "2026-12-13",
+   "date": "2026-12-27",
    "q": [
     "パナソニック ファインバブルシャワーヘッド レビュー"
    ],
@@ -4494,7 +4494,7 @@
      "date": "2025-10-21",
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/CUS0WFoOlEk/mqdefault.jpg",
-     "views": 77927
+     "views": 80754
     },
     {
      "id": "Lfut3sLkPVU",
@@ -4503,7 +4503,7 @@
      "date": "2025-09-24",
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/Lfut3sLkPVU/mqdefault.jpg",
-     "views": 33351
+     "views": 34370
     },
     {
      "id": "xNNyICQ2UCY",
@@ -4512,7 +4512,7 @@
      "date": "2025-09-24",
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/xNNyICQ2UCY/mqdefault.jpg",
-     "views": 32124
+     "views": 32969
     }
    ]
   },
