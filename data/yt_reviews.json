@@ -1,6 +1,6 @@
 {
  "_說明": "排行前面商品的 YouTube 評測影片（每天最多更新 20 件、每件 14 天重查一次）。",
- "updated": "2026-12-27T09:38+08:00",
+ "updated": "2026-12-28T10:17+08:00",
  "items": {
   "rakuten24:11405676": {
    "date": "2026-11-19",
@@ -1886,21 +1886,12 @@
    ]
   },
   "aurelie-tokyo:10000061": {
-   "date": "2026-12-13",
+   "date": "2026-12-28",
    "q": [
     "Aurelie 心得",
     "Aurelie モイスチャーセラムクレンジング レビュー"
    ],
    "videos": [
-    {
-     "id": "x9Z5S0f178I",
-     "title": "【50代洗顔】MEGUMIさんのオレリー（Aurelie.）リピ確定です！！",
-     "channel": "みっちゃんねる【40、50代メイク】",
-     "date": "2025-05-23",
-     "where": "日本",
-     "thumb": "https://i.ytimg.com/vi/x9Z5S0f178I/mqdefault.jpg",
-     "views": 8987
-    },
     {
      "id": "qvy4RGCz4eY",
      "title": "【MEGUMI開発】Aurelie(オレリー) モイストオイルクレンジングウォーター 保湿 メイク落とし クレンジングに対するみんなの反応集　レビュー",
@@ -1908,7 +1899,7 @@
      "date": "2026-01-22",
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/qvy4RGCz4eY/mqdefault.jpg",
-     "views": 7059
+     "views": 7800
     }
    ]
   },
@@ -2218,7 +2209,7 @@
    ]
   },
   "sk-ii:10003858": {
-   "date": "2026-12-13",
+   "date": "2026-12-28",
    "q": [
     "SK-2 心得",
     "SK-2 ピテラベストコレクション レビュー"
@@ -2226,7 +2217,7 @@
    "videos": []
   },
   "onemakem:10000306": {
-   "date": "2026-12-13",
+   "date": "2026-12-28",
    "q": [
     "ミルボン エルジューダ レビュー"
    ],
@@ -2238,7 +2229,7 @@
      "date": "2024-12-08",
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/SPK1P8v54cw/mqdefault.jpg",
-     "views": 603655
+     "views": 606809
     },
     {
      "id": "ZCE61lavDcs",
@@ -2247,16 +2238,16 @@
      "date": "2024-10-14",
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/ZCE61lavDcs/mqdefault.jpg",
-     "views": 234765
+     "views": 237477
     },
     {
-     "id": "ZjvdE4Of4vA",
-     "title": "#ミルボン#ヘアオイル#ヘアミルク",
-     "channel": "【Five by ikki】竹内一輝",
-     "date": "2023-12-14",
+     "id": "O5bN1vyHrhA",
+     "title": "【ヘアケア】洗い流さないトリートメントの「基本」を原宿美容師が丁寧に解説します【ミルボンエルジューダ最強です】",
+     "channel": "八島美容室",
+     "date": "2020-12-11",
      "where": "日本",
-     "thumb": "https://i.ytimg.com/vi/ZjvdE4Of4vA/mqdefault.jpg",
-     "views": 178291
+     "thumb": "https://i.ytimg.com/vi/O5bN1vyHrhA/mqdefault.jpg",
+     "views": 196115
     }
    ]
   },
@@ -2396,7 +2387,7 @@
    "videos": []
   },
   "tora1983:10000540": {
-   "date": "2026-12-14",
+   "date": "2026-12-28",
    "q": [
     "ETRA 心得",
     "ETRA ステンレスオートディスペンサー レビュー"
@@ -2409,7 +2400,7 @@
      "date": "2026-05-18",
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/7PLwI7PMntY/mqdefault.jpg",
-     "views": 15367
+     "views": 15420
     }
    ]
   },
@@ -4667,29 +4658,11 @@
    ]
   },
   "livingut:10209755": {
-   "date": "2026-12-13",
+   "date": "2026-12-28",
    "q": [
     "イオン レビュー"
    ],
    "videos": [
-    {
-     "id": "SpVSWAyl0EE",
-     "title": "【要注意】イオンで絶対買ってはいけないトップバリュの最悪商品WORST10",
-     "channel": "ポイ活ガチ勢ななみちゃん",
-     "date": "2026-09-12",
-     "where": "日本",
-     "thumb": "https://i.ytimg.com/vi/SpVSWAyl0EE/mqdefault.jpg",
-     "views": 324054
-    },
-    {
-     "id": "BQZl5zKrp8k",
-     "title": "評価1.8のイオン",
-     "channel": "転生のぶりん",
-     "date": "2026-09-28",
-     "where": "日本",
-     "thumb": "https://i.ytimg.com/vi/BQZl5zKrp8k/mqdefault.jpg",
-     "views": 316837
-    },
     {
      "id": "KDUBOvqsJ_g",
      "title": "【転勤＆退職祭り】イオンあるある３選【マキマあり】",
@@ -4697,7 +4670,25 @@
      "date": "2025-10-16",
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/KDUBOvqsJ_g/mqdefault.jpg",
-     "views": 313602
+     "views": 317609
+    },
+    {
+     "id": "A2ZcSjUGTXI",
+     "title": "とてつもない退職ラッシュ・・・イオンの現場で何が起きているのかわかる口コミを20個紹介します",
+     "channel": "社畜ジャパン[簿記1級元経理駐在員がまとめた口コミ]",
+     "date": "2025-09-06",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/A2ZcSjUGTXI/mqdefault.jpg",
+     "views": 309247
+    },
+    {
+     "id": "YB3jJaVvluQ",
+     "title": "「なんで買収したんだよ・・・あんたたちは！！！」イオンの系列スーパー100店舗閉鎖",
+     "channel": "社畜ジャパン[簿記1級元経理駐在員がまとめた口コミ]",
+     "date": "2026-10-10",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/YB3jJaVvluQ/mqdefault.jpg",
+     "views": 266125
     }
    ]
   },
@@ -5884,6 +5875,156 @@
     "EW-RA560 パナソニック レビュー"
    ],
    "videos": []
+  },
+  "rakuten24:11110170": {
+   "date": "2026-12-28",
+   "q": [
+    "Abloom02 心得",
+    "Abloom02 キャンメイク レビュー"
+   ],
+   "videos": []
+  },
+  "lond:10001362": {
+   "date": "2026-12-28",
+   "q": [
+    "LOA OIL 心得",
+    "LOA ロアザオイル レビュー"
+   ],
+   "videos": [
+    {
+     "id": "qs59NGAqKt8",
+     "title": "東京購物開箱 | 質感香氛 LOA髮油、SHIRO護手霜必買/三萬以下精品包愛不釋手/超舒服On慢跑鞋🔥",
+     "channel": "蔚茵 WeiYin",
+     "date": "2026-02-22",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/qs59NGAqKt8/mqdefault.jpg",
+     "views": 18683
+    },
+    {
+     "id": "XD4PytMomdw",
+     "title": "【髪の香水】美容師が選ぶ！LOAオイル人気ランキングTOP5",
+     "channel": "ガモウ関西 公式",
+     "date": "2025-11-21",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/XD4PytMomdw/mqdefault.jpg",
+     "views": 152027
+    },
+    {
+     "id": "rj2izdB8UTQ",
+     "title": "【髪の香水】LOAがあれば香水いらない説｜香り×スタイリングが強すぎた。",
+     "channel": "SATOSHI ASAZUMA 30代の衣食住と髪",
+     "date": "2025-05-15",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/rj2izdB8UTQ/mqdefault.jpg",
+     "views": 63832
+    }
+   ]
+  },
+  "ksdenki:10556012": {
+   "date": "2026-12-28",
+   "q": [
+    "KHS-8680-A 心得",
+    "KHS-8680-A コードレス レビュー"
+   ],
+   "videos": []
+  },
+  "atomya:10008548": {
+   "date": "2026-12-28",
+   "q": [
+    "KOIZUMI 心得",
+    "KOIZUMI コイズミ レビュー"
+   ],
+   "videos": [
+    {
+     "id": "KyGuXnzhzO4",
+     "title": "日本KOIZUMI 小泉成器｜🔥熱銷爆款🔥 【mini瀏海梳】💖 瀏海救星 人人必備 🎒",
+     "channel": "可易家電Presto",
+     "date": "2025-06-19",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/KyGuXnzhzO4/mqdefault.jpg",
+     "views": 52892
+    },
+    {
+     "id": "xJEVT7dbPls",
+     "title": "【KOIZUMI 小泉成器】輕巧水潤無線離子夾｜無線自由造型！165g超輕巧 × 快速加熱 × 隨身美髮神器✨",
+     "channel": "可易家電Presto",
+     "date": "2026-11-11",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/xJEVT7dbPls/mqdefault.jpg",
+     "views": 23064
+    }
+   ]
+  },
+  "bioprogramming:10000030": {
+   "date": "2026-12-28",
+   "q": [
+    "Plus HAIRBEAURON 心得",
+    "Plus ヘアビューロン レビュー"
+   ],
+   "videos": [
+    {
+     "id": "6kU3sQ_0bNg",
+     "title": "Bioprogramming HairBeauron 3D Plus 直髮夾",
+     "channel": "友和 YOHO",
+     "date": "2021-03-05",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/6kU3sQ_0bNg/mqdefault.jpg",
+     "views": 5251
+    },
+    {
+     "id": "sVjEfYnIEB4",
+     "title": "Bioprogramming HairBeauron 3D Plus 捲髮器",
+     "channel": "友和 YOHO",
+     "date": "2021-03-05",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/sVjEfYnIEB4/mqdefault.jpg",
+     "views": 4288
+    },
+    {
+     "id": "Jx0cjCsc_Bs",
+     "title": "【髪質改善級】高級ヘアアイロンのヘアビューロン4Dplusを本気レビュー！徹底比較したよ！毎日サロン帰りの仕上がりに🥺！",
+     "channel": "nanakoななこ",
+     "date": "2019-02-27",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/Jx0cjCsc_Bs/mqdefault.jpg",
+     "views": 1321654
+    }
+   ]
+  },
+  "livingut:10209620": {
+   "date": "2026-12-28",
+   "q": [
+    "シャッター レビュー"
+   ],
+   "videos": [
+    {
+     "id": "z8Ld_JHzfq8",
+     "title": "シャッターアイランド 伝説のエンディング | シャッター アイランド | 映画シーン",
+     "channel": "Boxoffice | 映画シーン",
+     "date": "2023-08-28",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/z8Ld_JHzfq8/mqdefault.jpg",
+     "views": 743595
+    },
+    {
+     "id": "DV9lP4MBcps",
+     "title": "【※ネタバレあり】映画「シャッターアイランド」を主人公以外の視点で解説してみた。",
+     "channel": "studio MARDUK",
+     "date": "2026-06-19",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/DV9lP4MBcps/mqdefault.jpg",
+     "views": 341028
+    },
+    {
+     "id": "Q73eP5Q8Ntk",
+     "title": "『#シャッターアイランド』そもそも論 テディ（ディカプリオ）はなぜこの島に来たのか？（独自解説 ）",
+     "channel": "守鍬 刈雄のお暇なら映画でも",
+     "date": "2025-02-15",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/Q73eP5Q8Ntk/mqdefault.jpg",
+     "views": 53466
+    }
+   ]
   }
  }
 }
