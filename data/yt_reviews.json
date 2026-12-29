@@ -1,6 +1,6 @@
 {
  "_說明": "排行前面商品的 YouTube 評測影片（每天最多更新 20 件、每件 14 天重查一次）。",
- "updated": "2026-12-28T10:17+08:00",
+ "updated": "2026-12-29T12:20+08:00",
  "items": {
   "rakuten24:11405676": {
    "date": "2026-11-19",
@@ -845,7 +845,7 @@
    ]
   },
   "mycosmeticbox:10000390": {
-   "date": "2026-12-15",
+   "date": "2026-12-29",
    "q": [
     "Kinujo KINUJO 心得",
     "Kinujo キヌージョ レビュー"
@@ -858,7 +858,25 @@
      "date": "2021-11-27",
      "where": "台灣",
      "thumb": "https://i.ytimg.com/vi/1gdB6EzUXxM/mqdefault.jpg",
-     "views": 7143
+     "views": 7145
+    },
+    {
+     "id": "IWRXFwYNBmE",
+     "title": "【話題不斷～日本美髮業界大注目最新吹風機】超輕巧、超大風量、超遠紅外線，KINUJO 絹女美髮吹風機！",
+     "channel": "KINUJO 絹女 Taiwan",
+     "date": "2022-10-17",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/IWRXFwYNBmE/mqdefault.jpg",
+     "views": 3902
+    },
+    {
+     "id": "z6gVor8uR6g",
+     "title": "KINUJO 絹女 吹風機25秒介紹短片",
+     "channel": "KINUJO 絹女 Taiwan",
+     "date": "2024-04-17",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/z6gVor8uR6g/mqdefault.jpg",
+     "views": 3495
     }
    ]
   },
@@ -1407,7 +1425,7 @@
    ]
   },
   "mycosmeticbox:10000138": {
-   "date": "2026-12-09",
+   "date": "2026-12-29",
    "q": [
     "KH301 kinujo 心得",
     "KH301 kinujo レビュー"
@@ -1836,7 +1854,7 @@
    "videos": []
   },
   "maccosmetics:10001118": {
-   "date": "2026-12-15",
+   "date": "2026-12-29",
    "q": [
     "マック ラスター レビュー"
    ],
@@ -3062,7 +3080,7 @@
    ]
   },
   "angelique:10016960": {
-   "date": "2026-12-04",
+   "date": "2026-12-29",
    "q": [
     "クレイツ イオンカールプロ レビュー"
    ],
@@ -3074,7 +3092,7 @@
      "date": "2021-01-14",
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/vJN8MQg9tCI/mqdefault.jpg",
-     "views": 294602
+     "views": 296281
     },
     {
      "id": "ennsNGhBBeM",
@@ -3083,7 +3101,7 @@
      "date": "2025-05-30",
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/ennsNGhBBeM/mqdefault.jpg",
-     "views": 136797
+     "views": 145599
     },
     {
      "id": "M6ItnFVdjAw",
@@ -3092,7 +3110,7 @@
      "date": "2022-08-22",
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/M6ItnFVdjAw/mqdefault.jpg",
-     "views": 121690
+     "views": 125109
     }
    ]
   },
@@ -6023,6 +6041,130 @@
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/Q73eP5Q8Ntk/mqdefault.jpg",
      "views": 53466
+    }
+   ]
+  },
+  "lacasta:10001053": {
+   "date": "2026-12-29",
+   "q": [
+    "カスタ アロマエステ レビュー"
+   ],
+   "videos": []
+  },
+  "kinui:10000024": {
+   "date": "2026-12-29",
+   "q": [
+    "CICA 心得",
+    "CICA カームセブンスージングセラム レビュー"
+   ],
+   "videos": [
+    {
+     "id": "6A_cyVBmLh4",
+     "title": "VT Cosmetics Cica Reedle Shot 700 Serum😍🩶#shorts #skincare #aesthetic #beauty #review #un",
+     "channel": "Only Beauty",
+     "date": "2025-04-15",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/6A_cyVBmLh4/mqdefault.jpg",
+     "views": 15978
+    },
+    {
+     "id": "SjI2wxViLBw",
+     "title": "Cica daily soothing mask積雪草鎮靜面膜",
+     "channel": "Bying",
+     "date": "2024-08-28",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/SjI2wxViLBw/mqdefault.jpg",
+     "views": 14498
+    },
+    {
+     "id": "KKftjodGLmQ",
+     "title": "[Eng CC] medicube愛用產品分享 Super Cica全系列產品詳細解說 | medicube Super Cica Line",
+     "channel": "Kanra's Beauty Room",
+     "date": "2022-04-22",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/KKftjodGLmQ/mqdefault.jpg",
+     "views": 13371
+    }
+   ]
+  },
+  "community-r:10000147": {
+   "date": "2026-12-29",
+   "q": [
+    "AKNIR 心得",
+    "AKNIR アクニー レビュー"
+   ],
+   "videos": [
+    {
+     "id": "s0zUjMf4diw",
+     "title": "オトナ女子ならみんな気になっているだろう梨花さんが作ったヘアケアAknir🌹パーフェクトセット買ってみた！#aknir#アクニー#梨花#ヘアケア#オトナ女子",
+     "channel": "YUyu Life ch",
+     "date": "2023-02-22",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/s0zUjMf4diw/mqdefault.jpg",
+     "views": 13494
+    },
+    {
+     "id": "gObEViStTt0",
+     "title": "AKNIRシャンプーは何点？シャンプー解析🧴",
+     "channel": "labyness株式会社　西尾隆介と愉快な仲間達",
+     "date": "2025-08-16",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/gObEViStTt0/mqdefault.jpg",
+     "views": 10053
+    }
+   ]
+  },
+  "community-r:10000143": {
+   "date": "2026-12-29",
+   "q": [
+    "AKNIR 心得",
+    "AKNIR アクニー レビュー"
+   ],
+   "videos": [
+    {
+     "id": "s0zUjMf4diw",
+     "title": "オトナ女子ならみんな気になっているだろう梨花さんが作ったヘアケアAknir🌹パーフェクトセット買ってみた！#aknir#アクニー#梨花#ヘアケア#オトナ女子",
+     "channel": "YUyu Life ch",
+     "date": "2023-02-22",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/s0zUjMf4diw/mqdefault.jpg",
+     "views": 13494
+    },
+    {
+     "id": "gObEViStTt0",
+     "title": "AKNIRシャンプーは何点？シャンプー解析🧴",
+     "channel": "labyness株式会社　西尾隆介と愉快な仲間達",
+     "date": "2025-08-16",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/gObEViStTt0/mqdefault.jpg",
+     "views": 10053
+    }
+   ]
+  },
+  "community-r:10000145": {
+   "date": "2026-12-29",
+   "q": [
+    "AKNIR 心得",
+    "AKNIR アクニー レビュー"
+   ],
+   "videos": [
+    {
+     "id": "s0zUjMf4diw",
+     "title": "オトナ女子ならみんな気になっているだろう梨花さんが作ったヘアケアAknir🌹パーフェクトセット買ってみた！#aknir#アクニー#梨花#ヘアケア#オトナ女子",
+     "channel": "YUyu Life ch",
+     "date": "2023-02-22",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/s0zUjMf4diw/mqdefault.jpg",
+     "views": 13494
+    },
+    {
+     "id": "gObEViStTt0",
+     "title": "AKNIRシャンプーは何点？シャンプー解析🧴",
+     "channel": "labyness株式会社　西尾隆介と愉快な仲間達",
+     "date": "2025-08-16",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/gObEViStTt0/mqdefault.jpg",
+     "views": 10053
     }
    ]
   }
