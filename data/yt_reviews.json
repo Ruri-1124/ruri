@@ -1,6 +1,6 @@
 {
  "_說明": "排行前面商品的 YouTube 評測影片（每天最多更新 20 件、每件 14 天重查一次）。",
- "updated": "2026-12-29T12:20+08:00",
+ "updated": "2026-12-30T10:48+08:00",
  "items": {
   "rakuten24:11405676": {
    "date": "2026-11-19",
@@ -1390,7 +1390,7 @@
    ]
   },
   "angfa:10009301": {
-   "date": "2026-11-24",
+   "date": "2026-12-30",
    "q": [
     "スカルプ スカルプシャンプー レビュー"
    ],
@@ -1402,7 +1402,16 @@
      "date": "2025-06-20",
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/WwoMD1ofoOU/mqdefault.jpg",
-     "views": 362440
+     "views": 375779
+    },
+    {
+     "id": "FRxuOlBJ1YY",
+     "title": "MAROデオスカルプシャンプー ってどう？正直レビュー #Shorts",
+     "channel": "東京カミマニア (TokyoKamiMania)",
+     "date": "2023-04-26",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/FRxuOlBJ1YY/mqdefault.jpg",
+     "views": 299258
     },
     {
      "id": "PuxfNitTPRA",
@@ -1411,16 +1420,7 @@
      "date": "2020-12-31",
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/PuxfNitTPRA/mqdefault.jpg",
-     "views": 279578
-    },
-    {
-     "id": "WejxNiuhQxM",
-     "title": "【最強オールインワン】リンス不要で本当に大丈夫？haru スカルプシャンプーの研究開発が詰まった商品を紹介します",
-     "channel": "haru サブチャンネル",
-     "date": "2025-12-29",
-     "where": "日本",
-     "thumb": "https://i.ytimg.com/vi/WejxNiuhQxM/mqdefault.jpg",
-     "views": 53639
+     "views": 281893
     }
    ]
   },
@@ -2036,7 +2036,7 @@
    ]
   },
   "salonmoon:10000013": {
-   "date": "2026-11-28",
+   "date": "2026-12-30",
    "q": [
     "SALONMOON 心得",
     "SALONMOON サロンムーン レビュー"
@@ -4760,7 +4760,7 @@
    "videos": []
   },
   "yamayuu:10013302": {
-   "date": "2026-12-15",
+   "date": "2026-12-30",
    "q": [
     "ホワイト シルバー レビュー"
    ],
@@ -4772,16 +4772,7 @@
      "date": "2025-02-12",
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/wzbtGfoqp00/mqdefault.jpg",
-     "views": 5227
-    },
-    {
-     "id": "ixtX9H_7jNs",
-     "title": "プラチナ・ホワイトゴールド・シルバー、結局どれが1番おすすめ？本音で比較しました",
-     "channel": "Churi(ちゅり)",
-     "date": "2026-07-30",
-     "where": "日本",
-     "thumb": "https://i.ytimg.com/vi/ixtX9H_7jNs/mqdefault.jpg",
-     "views": 3006
+     "views": 5232
     }
    ]
   },
@@ -6167,6 +6158,57 @@
      "views": 10053
     }
    ]
+  },
+  "mediplus:10000000": {
+   "date": "2026-12-30",
+   "q": [
+    "メディプラス オールインワンジェル レビュー"
+   ],
+   "videos": [
+    {
+     "id": "qY_YcW5rbLs",
+     "title": "メディプラス公式 メディプラスゲル/メディプラスゲルDXの使い方",
+     "channel": "メディプラス公式YouTubeチャンネル",
+     "date": "2019-08-30",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/qY_YcW5rbLs/mqdefault.jpg",
+     "views": 16498
+    },
+    {
+     "id": "e6mS-oACr68",
+     "title": "メディプラス公式 メディプラスBBの使い方",
+     "channel": "メディプラス公式YouTubeチャンネル",
+     "date": "2019-08-30",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/e6mS-oACr68/mqdefault.jpg",
+     "views": 8694
+    }
+   ]
+  },
+  "panasonic-store:10000632": {
+   "date": "2026-12-30",
+   "q": [
+    "パナソニック リニアシェーバー レビュー"
+   ],
+   "videos": [
+    {
+     "id": "-FMctJ3zvqk",
+     "title": "【コンパクト】小さくなった超おすすめ電気シェーバー！パナソニック・ラムダッシュパームインをご紹介！",
+     "channel": "市川の最新家電チャンネル",
+     "date": "2023-10-20",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/-FMctJ3zvqk/mqdefault.jpg",
+     "views": 163489
+    }
+   ]
+  },
+  "mk-corporation:10003232": {
+   "date": "2026-12-30",
+   "q": [
+    "TREMiUM 心得",
+    "TREMiUM マグネット レビュー"
+   ],
+   "videos": []
   }
  }
 }
