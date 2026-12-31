@@ -1,6 +1,6 @@
 {
  "_說明": "排行前面商品的 YouTube 評測影片（每天最多更新 20 件、每件 14 天重查一次）。",
- "updated": "2026-12-30T10:48+08:00",
+ "updated": "2026-12-31T10:50+08:00",
  "items": {
   "rakuten24:11405676": {
    "date": "2026-11-19",
@@ -73,7 +73,7 @@
    ]
   },
   "attenir:10000252": {
-   "date": "2026-12-17",
+   "date": "2026-12-31",
    "q": [
     "スキンクリア クレンズ レビュー"
    ],
@@ -85,7 +85,7 @@
      "date": "2021-08-03",
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/majSrM7cK_o/mqdefault.jpg",
-     "views": 18826
+     "views": 18915
     }
    ]
   },
@@ -126,25 +126,15 @@
    ]
   },
   "supernice-store:10000012": {
-   "date": "2026-12-17",
+   "date": "2026-12-31",
    "q": [
     "SPICARE 心得",
     "SPICARE スピケア レビュー"
    ],
-   "videos": [
-    {
-     "id": "GUGqTLKbbmw",
-     "title": "【 SPICARE 】スピケア V3ファンデーション / 寝屋川 美容室 ユーアンボワーズ",
-     "channel": "カットユーちゃんねる　寝屋川市 美容室CUT-U",
-     "date": "2024-11-21",
-     "where": "日本",
-     "thumb": "https://i.ytimg.com/vi/GUGqTLKbbmw/mqdefault.jpg",
-     "views": 4957
-    }
-   ]
+   "videos": []
   },
   "arianakosume:10000637": {
-   "date": "2026-12-17",
+   "date": "2026-12-31",
    "q": [
     "コスメデコルテ フェイスパウダー レビュー"
    ],
@@ -156,7 +146,16 @@
      "date": "2023-12-15",
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/Mz2T44jWSwM/mqdefault.jpg",
-     "views": 1013746
+     "views": 1016023
+    },
+    {
+     "id": "RUCDFzgtpnU",
+     "title": "コスメデコルテのパウダーが進化したの🤍 2024年のトレンドには必須なパウダーよ〜🤍",
+     "channel": "HIRO BEAUTY CHANNEL",
+     "date": "2024-02-24",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/RUCDFzgtpnU/mqdefault.jpg",
+     "views": 322441
     },
     {
      "id": "183IVvNU9Ts",
@@ -165,21 +164,12 @@
      "date": "2024-01-18",
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/183IVvNU9Ts/mqdefault.jpg",
-     "views": 104575
-    },
-    {
-     "id": "76o6Qu-VIwU",
-     "title": "【コスメデコルテ】大人気ルースパウダー全色レビュー！",
-     "channel": "【化粧品専門店】JUNEちゃんねる",
-     "date": "2023-11-14",
-     "where": "日本",
-     "thumb": "https://i.ytimg.com/vi/76o6Qu-VIwU/mqdefault.jpg",
-     "views": 55887
+     "views": 105151
     }
    ]
   },
   "beautypark2017:10002719": {
-   "date": "2026-12-17",
+   "date": "2026-12-31",
    "q": [
     "LOA OIL 心得",
     "LOA ロアザオイル レビュー"
@@ -192,7 +182,16 @@
      "date": "2026-02-22",
      "where": "台灣",
      "thumb": "https://i.ytimg.com/vi/qs59NGAqKt8/mqdefault.jpg",
-     "views": 18521
+     "views": 18719
+    },
+    {
+     "id": "dpXd5VB0Z8Y",
+     "title": "不向命運低頭的自然捲整理術 🪄日本質感髮品LOA推薦清單、戴帽子好看的小撇步",
+     "channel": "SERA莎菈",
+     "date": "2026-11-18",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/dpXd5VB0Z8Y/mqdefault.jpg",
+     "views": 3016
     },
     {
      "id": "XD4PytMomdw",
@@ -201,23 +200,14 @@
      "date": "2025-11-21",
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/XD4PytMomdw/mqdefault.jpg",
-     "views": 150177
-    },
-    {
-     "id": "rj2izdB8UTQ",
-     "title": "【髪の香水】LOAがあれば香水いらない説｜香り×スタイリングが強すぎた。",
-     "channel": "SATOSHI ASAZUMA 30代の衣食住と髪",
-     "date": "2025-05-15",
-     "where": "日本",
-     "thumb": "https://i.ytimg.com/vi/rj2izdB8UTQ/mqdefault.jpg",
-     "views": 62813
+     "views": 152452
     }
    ]
   },
   "mtgec-beauty:10002091": {
-   "date": "2026-12-17",
+   "date": "2026-12-31",
    "q": [
-    "リファエールブラシ ヘアアレンジ レビュー"
+    "リファエールブラシ バレンタイン レビュー"
    ],
    "videos": []
   },
@@ -1467,7 +1457,7 @@
    ]
   },
   "sinkatec:10000425": {
-   "date": "2026-12-13",
+   "date": "2026-12-31",
    "q": [
     "SM64 makuake 心得",
     "SM64 makuake レビュー"
@@ -1839,7 +1829,7 @@
    ]
   },
   "ntvshop:10008341": {
-   "date": "2026-11-28",
+   "date": "2026-12-31",
    "q": [
     "リファカラットレイ テレポシュレ レビュー"
    ],
@@ -4943,21 +4933,12 @@
    ]
   },
   "lunasol:10000795": {
-   "date": "2026-12-17",
+   "date": "2026-12-31",
    "q": [
     "LUNASOL 心得",
     "LUNASOL ルナソル レビュー"
    ],
    "videos": [
-    {
-     "id": "IFr4B-9KkOY",
-     "title": "🌸春季日系彩妝新品SNIDEL春色粉嫩打亮lunasol櫻花色眼影!黛珂超強成膜型粉底！資生堂話題腮紅",
-     "channel": "SARAH'S MACUP 莎拉美妝",
-     "date": "2026-04-30",
-     "where": "台灣",
-     "thumb": "https://i.ytimg.com/vi/IFr4B-9KkOY/mqdefault.jpg",
-     "views": 58337
-    },
     {
      "id": "AeGWzxoezVY",
      "title": "LUNASOL EYE COLORATION N 26 How to Use",
@@ -4965,7 +4946,16 @@
      "date": "2026-08-05",
      "where": "台灣",
      "thumb": "https://i.ytimg.com/vi/AeGWzxoezVY/mqdefault.jpg",
-     "views": 14720
+     "views": 16116
+    },
+    {
+     "id": "LpkxALEjyec",
+     "title": "閃度五顆星！亮片控必收🔥 #lunasol #眼影 #日本美妝",
+     "channel": "尤娜Una",
+     "date": "2026-08-12",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/LpkxALEjyec/mqdefault.jpg",
+     "views": 11973
     },
     {
      "id": "ZFa7K222Pd0",
@@ -4974,7 +4964,7 @@
      "date": "2026-08-10",
      "where": "台灣",
      "thumb": "https://i.ytimg.com/vi/ZFa7K222Pd0/mqdefault.jpg",
-     "views": 8568
+     "views": 8819
     }
    ]
   },
@@ -6207,6 +6197,63 @@
    "q": [
     "TREMiUM 心得",
     "TREMiUM マグネット レビュー"
+   ],
+   "videos": []
+  },
+  "azabustore-tokyo:10000125": {
+   "date": "2026-12-31",
+   "q": [
+    "Solahana 心得",
+    "Solahana ソラハナ レビュー"
+   ],
+   "videos": []
+  },
+  "fineday:10000046": {
+   "date": "2026-12-31",
+   "q": [
+    "スキンピール ピーリング レビュー"
+   ],
+   "videos": [
+    {
+     "id": "QKruJR4sTCQ",
+     "title": "インスタ広告で死ぬほど見る毛穴スキンケアをガチ本音レビュー！ [タカミスキンピール]",
+     "channel": "Hyukヒョク",
+     "date": "2022-12-01",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/QKruJR4sTCQ/mqdefault.jpg",
+     "views": 136093
+    },
+    {
+     "id": "kBey1sa8w6s",
+     "title": "【タカミスキンピール】めっちゃ気になる商品1ヶ月使ってみた！角質美容液！",
+     "channel": "SACHI沙智ちゃんねる",
+     "date": "2024-07-20",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/kBey1sa8w6s/mqdefault.jpg",
+     "views": 53359
+    },
+    {
+     "id": "UZvsvJLCXJs",
+     "title": "【40代、50代】お肌に化粧水が浸透*した気がしない！お肌のゴワゴワ、乾燥毛穴、ポツポツにおすすめ角質美容液｜タカミスキンピール｜(*角質層まで）",
+     "channel": "YORIKO makeup【60代のBeauty Life】",
+     "date": "2025-03-07",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/UZvsvJLCXJs/mqdefault.jpg",
+     "views": 6324
+    }
+   ]
+  },
+  "ropping:10011303": {
+   "date": "2026-12-31",
+   "q": [
+    "アテックス マッサージシート レビュー"
+   ],
+   "videos": []
+  },
+  "miraiblue:10000006": {
+   "date": "2026-12-31",
+   "q": [
+    "ミラブルカートリッジ トルネードスティック レビュー"
    ],
    "videos": []
   }
