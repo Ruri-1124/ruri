@@ -1,6 +1,6 @@
 {
  "_說明": "排行前面商品的 YouTube 評測影片（每天最多更新 20 件、每件 14 天重查一次）。",
- "updated": "2026-12-31T10:50+08:00",
+ "updated": "2027-01-01T10:52+08:00",
  "items": {
   "rakuten24:11405676": {
    "date": "2026-11-19",
@@ -705,27 +705,37 @@
    ]
   },
   "tsurunishi:10000288": {
-   "date": "2026-12-12",
+   "date": "2027-01-01",
    "q": [
     "オルナオーガニック アウトバス レビュー"
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "IDUeH9RP5qs",
+     "title": "Amazonベストセラー楽天1位のオーガニックシャンプーを美容師が徹底レビューします！【オルナオーガニック】",
+     "channel": "あなたの髪を美しくするチャンネル",
+     "date": "2021-07-09",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/IDUeH9RP5qs/mqdefault.jpg",
+     "views": 32044
+    }
+   ]
   },
   "harushop:10000037": {
-   "date": "2026-11-21",
+   "date": "2027-01-01",
    "q": [
     "haru kurokami 心得",
     "haru ノンシリコン レビュー"
    ],
    "videos": [
     {
-     "id": "VlRNHx2p5yE",
-     "title": "haru ハル 100% 天然由来 kurokami スカルプシャンプーってどう？正直レビュー #Shorts",
-     "channel": "東京カミマニア (TokyoKamiMania)",
-     "date": "2023-05-31",
+     "id": "tAZHhM-KXu8",
+     "title": "あらゆるサイトで高評価！最高のシャンプーを美容師がレビューします。haru kurokamiシャンプーの紹介！",
+     "channel": "あなたの髪を美しくするチャンネル",
+     "date": "2020-02-06",
      "where": "日本",
-     "thumb": "https://i.ytimg.com/vi/VlRNHx2p5yE/mqdefault.jpg",
-     "views": 75614
+     "thumb": "https://i.ytimg.com/vi/tAZHhM-KXu8/mqdefault.jpg",
+     "views": 186721
     },
     {
      "id": "WejxNiuhQxM",
@@ -734,16 +744,7 @@
      "date": "2025-12-29",
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/WejxNiuhQxM/mqdefault.jpg",
-     "views": 50000
-    },
-    {
-     "id": "YGNgf0Zmr18",
-     "title": "【まさかの結果】ヘマチン入りシャンプーの成分解析！～haruシャンプー他",
-     "channel": "縮毛専門シャンプーソムリエいばら",
-     "date": "2023-05-23",
-     "where": "日本",
-     "thumb": "https://i.ytimg.com/vi/YGNgf0Zmr18/mqdefault.jpg",
-     "views": 40026
+     "views": 83387
     }
    ]
   },
@@ -1691,7 +1692,7 @@
    ]
   },
   "rakuten24:11386627": {
-   "date": "2026-11-27",
+   "date": "2027-01-01",
    "q": [
     "エリクシール ブライトニング レビュー"
    ],
@@ -1703,16 +1704,16 @@
      "date": "2026-09-20",
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/epDQSD7IzBA/mqdefault.jpg",
-     "views": 321344
+     "views": 354713
     },
     {
-     "id": "zjF7je3-VfY",
-     "title": "【徹底比較】大人気のエリクシールの化粧水&amp;乳液に新作登場🆕😳「でもどれを選べばいいの？😱」の疑問に、69歳美容ジャーナリストが自分の肌で9種類全て検証した結果…！？",
-     "channel": "天野佳代子の大人美容 【歳をとるのは怖くない】",
-     "date": "2026-10-24",
+     "id": "_jqxpRD5YAY",
+     "title": "【質問来てた】「資生堂エリクシール ブライトニングcaの化粧水とアクアレーベルの青い乳液でもいいの？」などなど",
+     "channel": "ビブダン研究所　",
+     "date": "2026-02-13",
      "where": "日本",
-     "thumb": "https://i.ytimg.com/vi/zjF7je3-VfY/mqdefault.jpg",
-     "views": 266131
+     "thumb": "https://i.ytimg.com/vi/_jqxpRD5YAY/mqdefault.jpg",
+     "views": 62795
     }
    ]
   },
@@ -2200,7 +2201,7 @@
    "videos": []
   },
   "rakuten24:11354091": {
-   "date": "2026-11-29",
+   "date": "2027-01-01",
    "q": [
     "レチノパワー リンクルクリーム レビュー"
    ],
@@ -2212,7 +2213,7 @@
      "date": "2025-09-23",
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/CUIW93lCAFw/mqdefault.jpg",
-     "views": 186359
+     "views": 189640
     }
    ]
   },
@@ -2346,7 +2347,7 @@
    ]
   },
   "bjc-onlinestore:10000036": {
-   "date": "2026-11-30",
+   "date": "2027-01-01",
    "q": [
     "SPICARE 心得",
     "SPICARE レビュー"
@@ -2359,16 +2360,7 @@
      "date": "2025-05-22",
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/Ch5zbGDoERw/mqdefault.jpg",
-     "views": 31279
-    },
-    {
-     "id": "GUGqTLKbbmw",
-     "title": "【 SPICARE 】スピケア V3ファンデーション / 寝屋川 美容室 ユーアンボワーズ",
-     "channel": "カットユーちゃんねる　寝屋川市 美容室CUT-U",
-     "date": "2024-11-21",
-     "where": "日本",
-     "thumb": "https://i.ytimg.com/vi/GUGqTLKbbmw/mqdefault.jpg",
-     "views": 4897
+     "views": 33510
     }
    ]
   },
@@ -4725,9 +4717,9 @@
    "videos": []
   },
   "shaddy:10422410": {
-   "date": "2026-12-15",
+   "date": "2027-01-01",
    "q": [
-    "RS-BH-15A 心得",
+    "RS-BH-15A ReFa 心得",
     "RS-BH-15A リファファインバブル レビュー"
    ],
    "videos": [
@@ -4738,7 +4730,7 @@
      "date": "2024-08-26",
      "where": "日本",
      "thumb": "https://i.ytimg.com/vi/yH2DcPLAKYE/mqdefault.jpg",
-     "views": 7924
+     "views": 8112
     }
    ]
   },
@@ -6256,6 +6248,165 @@
     "ミラブルカートリッジ トルネードスティック レビュー"
    ],
    "videos": []
+  },
+  "sophieandbranca:10000366": {
+   "date": "2027-01-01",
+   "q": [
+    "Sophie 心得",
+    "Sophie フロムシーオーツー レビュー"
+   ],
+   "videos": [
+    {
+     "id": "2BzTcZZIaw8",
+     "title": "Sophie Cunningham Is MORE THAN A BASKETBALL STAR! Her PERSONALITY Has Fans Talking!",
+     "channel": "Basketball Edge",
+     "date": "2026-12-19",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/2BzTcZZIaw8/mqdefault.jpg",
+     "views": 19668
+    },
+    {
+     "id": "SJbdMi-JrLQ",
+     "title": "葉蒨文 Sophie Yip - 尋找隱藏玉桂狗~~🫰🏻",
+     "channel": "ZA",
+     "date": "2025-06-19",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/SJbdMi-JrLQ/mqdefault.jpg",
+     "views": 8133
+    },
+    {
+     "id": "1ZxsudFFPjQ",
+     "title": "葉蒨文 Sophie Yip - 再剪短啲為 31 號做準備😡 @hugopoon.hairstylist @privateisalon",
+     "channel": "ZA",
+     "date": "2026-07-30",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/1ZxsudFFPjQ/mqdefault.jpg",
+     "views": 5590
+    }
+   ]
+  },
+  "sophieandbranca:10000019": {
+   "date": "2027-01-01",
+   "q": [
+    "fift 心得",
+    "グリセリンフリー fift レビュー"
+   ],
+   "videos": []
+  },
+  "sophieandbranca:10000343": {
+   "date": "2027-01-01",
+   "q": [
+    "Sophie 心得",
+    "Sophie フロムシーオーツー レビュー"
+   ],
+   "videos": [
+    {
+     "id": "2BzTcZZIaw8",
+     "title": "Sophie Cunningham Is MORE THAN A BASKETBALL STAR! Her PERSONALITY Has Fans Talking!",
+     "channel": "Basketball Edge",
+     "date": "2026-12-19",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/2BzTcZZIaw8/mqdefault.jpg",
+     "views": 19668
+    },
+    {
+     "id": "SJbdMi-JrLQ",
+     "title": "葉蒨文 Sophie Yip - 尋找隱藏玉桂狗~~🫰🏻",
+     "channel": "ZA",
+     "date": "2025-06-19",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/SJbdMi-JrLQ/mqdefault.jpg",
+     "views": 8133
+    },
+    {
+     "id": "1ZxsudFFPjQ",
+     "title": "葉蒨文 Sophie Yip - 再剪短啲為 31 號做準備😡 @hugopoon.hairstylist @privateisalon",
+     "channel": "ZA",
+     "date": "2026-07-30",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/1ZxsudFFPjQ/mqdefault.jpg",
+     "views": 5590
+    }
+   ]
+  },
+  "sophieandbranca:10000143": {
+   "date": "2027-01-01",
+   "q": [
+    "ZEESEA 心得",
+    "ZEESEA ズーシー レビュー"
+   ],
+   "videos": [
+    {
+     "id": "kLasQzY5ztQ",
+     "title": "ZEESEA愛麗絲夢遊仙境眼影盤（全試色）⚠️超誠實心得⚠️GRWM ! ! FreshO2 HD星跡腮紅  ft.ZEESEA",
+     "channel": "SARAH'S MACUP 莎拉美妝",
+     "date": "2020-07-27",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/kLasQzY5ztQ/mqdefault.jpg",
+     "views": 33363
+    },
+    {
+     "id": "4XYbvxiQ-d8",
+     "title": "蝦皮最浮誇包裝的彩妝開箱🎁像是博物館的紀念品❗️zeesea 正宮御品系列｜BOM BOM PENG 蹦蹦",
+     "channel": "BOM BOM 蹦蹦",
+     "date": "2021-09-07",
+     "where": "台灣",
+     "thumb": "https://i.ytimg.com/vi/4XYbvxiQ-d8/mqdefault.jpg",
+     "views": 3443
+    },
+    {
+     "id": "vFhxnuvGr9M",
+     "title": "【ZEESEAレビュー】中国美女にハマってます。",
+     "channel": "整形メイクのみゆ",
+     "date": "2020-10-03",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/vFhxnuvGr9M/mqdefault.jpg",
+     "views": 29466
+    }
+   ]
+  },
+  "sophieandbranca:10000144": {
+   "date": "2027-01-01",
+   "q": [
+    "Korea mipyoru 心得",
+    "Korea mipyoru レビュー"
+   ],
+   "videos": []
+  },
+  "panasonic-store:10000020": {
+   "date": "2027-01-01",
+   "q": [
+    "パナソニック ジェットウォッシャー レビュー"
+   ],
+   "videos": [
+    {
+     "id": "CDJEFiWBArU",
+     "title": "ジェットウォッシャー(口腔洗浄器)って意味ないのか。パナソニックのドルツを実際に使ってみた",
+     "channel": "クラシキログ",
+     "date": "2024-11-15",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/CDJEFiWBArU/mqdefault.jpg",
+     "views": 221732
+    },
+    {
+     "id": "F3XcUJgzCnE",
+     "title": "ジェットウォッシャー ドルツ EW-DJ75 商品紹介【パナソニック公式】",
+     "channel": "Panasonic Japan（パナソニック公式）",
+     "date": "2023-03-22",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/F3XcUJgzCnE/mqdefault.jpg",
+     "views": 97559
+    },
+    {
+     "id": "UU-_kLmG5PI",
+     "title": "ドルツ水流洗浄器ジェットウォッシャーかくれ汚れ落とし実証動画【パナソニック公式】",
+     "channel": "Panasonic Japan（パナソニック公式）",
+     "date": "2025-12-05",
+     "where": "日本",
+     "thumb": "https://i.ytimg.com/vi/UU-_kLmG5PI/mqdefault.jpg",
+     "views": 48540
+    }
+   ]
   }
  }
 }
