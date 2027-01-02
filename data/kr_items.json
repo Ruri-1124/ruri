@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T10:52+08:00",
+ "updated": "2027-01-02T10:48+08:00",
  "types": {
   "foundation": {
    "items": [
@@ -21,7 +21,7 @@
      "itemName": "【2倍ポイント・LOT番号あり正規品】V3ファンデーション 本体 リフィル 詰め替え 15g エキサイティング シャイニング ブリリアント インテリジェント スピケア クッションファンデーション セットアップパウダー キキ＆ララ 下地不要 韓国コスメ",
      "price": 3980,
      "rating": 4.5,
-     "reviews": 2058,
+     "reviews": 2060,
      "shopName": "アリアナ ショップ",
      "shopCode": "arianakosume",
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/arianakosume/cabinet/main-ariana/v3-foundation-1-ra1.jpg?_ex=300x300",
@@ -45,7 +45,7 @@
      "itemName": "【TIRTIR公式】マスクフィットミニクッション4種[レッド/オールカバー/マスクフィット/クールサン] MINI 4.5g クッションファンデ / 韓国コスメ",
      "price": 1430,
      "rating": 4.18,
-     "reviews": 1365,
+     "reviews": 1366,
      "shopName": "TIRTIR 楽天市場店",
      "shopCode": "tirtir",
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/tirtir/cabinet/13895328/14388232/makeup_05.jpg?_ex=300x300",
@@ -337,7 +337,7 @@
      "itemName": "【平日発送】ザセム　カバーパーフェクション チップコンシーラー　パッケージリニューアル　韓国コスメ　化粧品　コンシーラー　大人気",
      "price": 560,
      "rating": 4.49,
-     "reviews": 147,
+     "reviews": 148,
      "shopName": "BIGHITSHOP",
      "shopCode": "bighitshop",
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/bighitshop/cabinet/10124021/imgrc0107238500.jpg?_ex=300x300",
@@ -431,7 +431,7 @@
      "rank": 13,
      "itemCode": "asiabnc:10000030",
      "itemName": "【ロムアンド公式】ベターザンアイズ rom&nd Official romand 全14色　Better than eyes アイシャドウ アイパレット 韓国メイク 韓国コスメ ロムアンド公式ショップ",
-     "price": 1760,
+     "price": 1000,
      "rating": 4.19,
      "reviews": 74,
      "shopName": "romand_official",
@@ -465,6 +465,18 @@
     },
     {
      "rank": 16,
+     "itemCode": "hibinotane:10000304",
+     "itemName": "即日発送【C&Wシリーズ】ABOUT TONE スキンレイヤーフィットチーク 全20色 コンシーラー 発想 チーク 韓国コスメ 落ちない 発色 密着 チークカラー リキッド パウダー ハイライト 頬紅 ナチュラル ベース メイク 血色感 毛穴カバー 崩れない 透明感 ツヤ肌",
+     "price": 1698,
+     "rating": 4.34,
+     "reviews": 70,
+     "shopName": "日々のたね",
+     "shopCode": "hibinotane",
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/hibinotane/cabinet/13426779/imgrc0148550732.jpg?_ex=300x300",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00ut9to.nrqgi160.g00ut9to.nrqgj01e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhibinotane%2Fp-mrbn22v8mjre%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhibinotane%2Fi%2F10000304%2F&rafcid=wsc_i_is_f22df348-caf1-434d-9f6b-56c437324d01"
+    },
+    {
+     "rank": 17,
      "itemCode": "ludia:10000241",
      "itemName": "韓国コスメ コンシーラー The Saem ザセム コンシーラー デュオ コンシーラー the saem duoリキッドコンシーラー シミ クマ ニキビ 隠し プチプラ",
      "price": 1250,
@@ -474,18 +486,6 @@
      "shopCode": "ludia",
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/ludia/cabinet/07561868/13478267/imgrc0119839210.jpg?_ex=300x300",
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00snkfo.nrqgi98e.g00snkfo.nrqgjc3f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fludia%2Fthe-f-t2%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fludia%2Fi%2F10000241%2F&rafcid=wsc_i_is_f22df348-caf1-434d-9f6b-56c437324d01"
-    },
-    {
-     "rank": 17,
-     "itemCode": "hibinotane:10000304",
-     "itemName": "即日発送【C&Wシリーズ】ABOUT TONE スキンレイヤーフィットチーク 全20色 コンシーラー 発想 チーク 韓国コスメ 落ちない 発色 密着 チークカラー リキッド パウダー ハイライト 頬紅 ナチュラル ベース メイク 血色感 毛穴カバー 崩れない 透明感 ツヤ肌",
-     "price": 1698,
-     "rating": 4.37,
-     "reviews": 68,
-     "shopName": "日々のたね",
-     "shopCode": "hibinotane",
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/hibinotane/cabinet/13426779/imgrc0148550732.jpg?_ex=300x300",
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00ut9to.nrqgi160.g00ut9to.nrqgj01e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhibinotane%2Fp-mrbn22v8mjre%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhibinotane%2Fi%2F10000304%2F&rafcid=wsc_i_is_f22df348-caf1-434d-9f6b-56c437324d01"
     },
     {
      "rank": 18,
@@ -617,7 +617,7 @@
      "itemName": "★ポイント10倍【ロムアンド公式】ロムアンドベターザンチーク rom&nd Official romand BETTER THAN CHEEK ロムアンド チーク 血色感 薄づき ナチュラル 粉が細かい プチプラ 韓国メイク 韓国コスメ ロムアンド公式ショップ",
      "price": 1320,
      "rating": 4.49,
-     "reviews": 204,
+     "reviews": 205,
      "shopName": "romand_official",
      "shopCode": "asiabnc",
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/asiabnc/cabinet/14468844/14489384/05.jpg?_ex=300x300",
@@ -652,8 +652,8 @@
      "itemCode": "cogit:10003269",
      "itemName": "＼楽天1位／ THE TOOL LAB ザツールラボ ツールラボ ファンデーションブラシ ファンデーションパフ 超密着グロウデュオ 超密着カバーデュオ パフ ブラシ セット メイクパフ メイクブラシ ファンデブラシ 化粧ブラシ 持ち運び ケース付き 韓国コスメ [コジット 公式]",
      "price": 3850,
-     "rating": 4.69,
-     "reviews": 124,
+     "rating": 4.7,
+     "reviews": 125,
      "shopName": "アイデア.com コジット公式ストア",
      "shopCode": "cogit",
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/cogit/cabinet/ni/ni12/091973a.jpg?_ex=300x300",
@@ -686,7 +686,7 @@
     {
      "rank": 12,
      "itemCode": "oliveyoung:10013493",
-     "itemName": "【元日限定！10%クーポン＆P10倍】楽天1位受賞【wakemake】ソフトシアーマルチパレット 10色 アイパレット アイシャドウ アイシャドー チーク ハイライター ウェイクメイク 韓国コスメ オリーブヤング公式【楽天海外通販】",
+     "itemName": "楽天1位受賞【wakemake】ソフトシアーマルチパレット 10色 アイパレット アイシャドウ アイシャドー チーク ハイライター ウェイクメイク 韓国コスメ オリーブヤング公式【楽天海外通販】",
      "price": 3120,
      "rating": 4.35,
      "reviews": 96,
@@ -756,7 +756,7 @@
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00uf6wo.nrqgi640.g00uf6wo.nrqgj7c8/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdasique%2F100000003%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdasique%2Fi%2F10000006%2F&rafcid=wsc_i_is_f22df348-caf1-434d-9f6b-56c437324d01"
     },
     {
-     "rank": 18,
+     "rank": 19,
      "itemCode": "2an-official:10000012",
      "itemName": "【楽天ランキング1位】【2aN公式】 送料無料 トゥーエーエヌ デュアルチーク チーク 2色 チークパレット グラデーション ふんわり ロングウェア 長時間キープ 微粒 パウダー ムラなし 重ね塗り イエベ ブルべ 韓国コスメ",
      "price": 1870,
@@ -784,8 +784,8 @@
      "itemCode": "c-garden:10000472",
      "itemName": "2aN チーク デュアルチーク トゥーエーエヌ 韓国 コスメ 正規品 全18色 01 02 03 04 05 06 07 08 09 10 11 12 13 14 15 16 17 18 パウダー ラッピング対応 ランキング受賞",
      "price": 1380,
-     "rating": 4.65,
-     "reviews": 60,
+     "rating": 4.66,
+     "reviews": 61,
      "shopName": "くらしの架け橋楽天市場店",
      "shopCode": "c-garden",
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/c-garden/cabinet/12020436/12030476/12974375/2ancheel1.jpg?_ex=300x300",
@@ -918,13 +918,13 @@
     {
      "rank": 4,
      "itemCode": "oliveyoung:10007146",
-     "itemName": "【元日限定！10%クーポン＆P10倍】★送料無料★楽天1位★韓国オリヤン1位【wakemake】ソフトブラーリングアイパレット 6色 アイシャドウ アイシャドウパレット アイパレット ウェイクメイク 韓国メイク 韓国コスメ オリーブヤング公式 【楽天海外通販】",
+     "itemName": "★送料無料★楽天1位★韓国オリヤン1位【wakemake】ソフトブラーリングアイパレット 6色 アイシャドウ アイシャドウパレット アイパレット ウェイクメイク 韓国メイク 韓国コスメ オリーブヤング公式 【楽天海外通販】",
      "price": 3450,
      "rating": 4.63,
      "reviews": 385,
      "shopName": "OLIVEYOUNG 公式楽天市場店",
      "shopCode": "oliveyoung",
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/oliveyoung/cabinet/12641848/14496194/imgrc0167204586.jpg?_ex=300x300",
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/oliveyoung/cabinet/12662422/12667775/imgrc0167012693.jpg?_ex=300x300",
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00teq8o.nrqgie51.g00teq8o.nrqgj23c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Foliveyoung%2Fyp1783%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Foliveyoung%2Fi%2F10007146%2F&rafcid=wsc_i_is_f22df348-caf1-434d-9f6b-56c437324d01"
     },
     {
@@ -996,7 +996,7 @@
      "reviews": 181,
      "shopName": "romand_official",
      "shopCode": "asiabnc",
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/asiabnc/cabinet/11939901/imgrc0118610862.jpg?_ex=300x300",
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/asiabnc/cabinet/11939901/imgrc0119096686.jpg?_ex=300x300",
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00ti5vo.nrqgi1d3.g00ti5vo.nrqgj765/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fasiabnc%2Fpalette_001%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fasiabnc%2Fi%2F10000078%2F&rafcid=wsc_i_is_f22df348-caf1-434d-9f6b-56c437324d01"
     },
     {
@@ -1165,7 +1165,7 @@
      "itemName": "★ポイント15倍【ロムアンド公式】ハンオールブロウカラ 眉マスカラ rom&nd official romand HAN ALL BROW CARA ロムアンド ブロウカラ 眉マスカラ アイブロウ 眉毛マスカラ 落ちにくい 塗りやすい 韓国コスメ ロムアンド公式ショップ",
      "price": 1210,
      "rating": 4.69,
-     "reviews": 2802,
+     "reviews": 2804,
      "shopName": "romand_official",
      "shopCode": "asiabnc",
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/asiabnc/cabinet/14468844/14489384/03.jpg?_ex=300x300",
@@ -1188,8 +1188,8 @@
      "itemCode": "etudehouse:10001142",
      "itemName": "＼LINE登録300円OFF／【 エチュード 公式 】ドローイングアイブロウペンシルプロ | アイブロウ ブラウン 韓国コスメ アイブロウペンシル スクリューブラシ ロングセラー ナチュラル 眉毛 エチュードハウス ETUDE",
      "price": 495,
-     "rating": 4.59,
-     "reviews": 735,
+     "rating": 4.58,
+     "reviews": 737,
      "shopName": "エチュード 公式ショップ",
      "shopCode": "etudehouse",
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/etudehouse/cabinet/thum/1eye/4eyebrow/imgrc0112292541.jpg?_ex=300x300",
@@ -1213,7 +1213,7 @@
      "itemName": "★ポイント20倍【ロムアンド公式】ハンオールフィックスマスカラ rom&nd official romand HAN ALL FIX MASCARA ロムアンド マスカラ ロング ボリューム カールキープ 繊細まつ毛 落ちにくい 滲みにくい 韓国メイク 韓国コスメ",
      "price": 1430,
      "rating": 4.63,
-     "reviews": 473,
+     "reviews": 474,
      "shopName": "romand_official",
      "shopCode": "asiabnc",
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/asiabnc/cabinet/14468844/14489384/02.jpg?_ex=300x300",
@@ -1225,7 +1225,7 @@
      "itemName": "韓国コスメ アイブロウ ETUDE HOUSE エチュードハウス アイブロウ ドローイング アイブロウ ペンシル 全7色 ブラシ付き 韓国コスメ アイメイク エチュード",
      "price": 600,
      "rating": 4.49,
-     "reviews": 384,
+     "reviews": 385,
      "shopName": "LUDIAPLUS",
      "shopCode": "ludia",
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/ludia/cabinet/07561868/10657410/imgrc0119808835.jpg?_ex=300x300",
@@ -1272,8 +1272,8 @@
      "itemCode": "asiabnc:10000075",
      "itemName": "★ポイント20倍【ロムアンド公式】ハンオールフラットブロウ ハンオールシャープブロウ rom&nd official romand HAN ALL BROW アイブロウ ブロウペンシル 韓国メイク 韓国コスメ ロムアンド公式ショップ",
      "price": 900,
-     "rating": 4.49,
-     "reviews": 209,
+     "rating": 4.5,
+     "reviews": 210,
      "shopName": "romand_official",
      "shopCode": "asiabnc",
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/asiabnc/cabinet/14468844/14489384/09.jpg?_ex=300x300",
@@ -1440,8 +1440,8 @@
      "itemCode": "ludia:10000619",
      "itemName": "韓国コスメ マスカラ ROMAND ロムアンド マスカラ ハン オール フィックス マスカラ 全4タイプ ロムアンド 新作 ますから アイメイク",
      "price": 1290,
-     "rating": 4.62,
-     "reviews": 69,
+     "rating": 4.61,
+     "reviews": 70,
      "shopName": "LUDIAPLUS",
      "shopCode": "ludia",
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/ludia/cabinet/07561868/10657410/imgrc0119690906.jpg?_ex=300x300",
@@ -1605,7 +1605,7 @@
      "itemName": "★ポイント15倍【ロムアンド公式】グラスティングカラーグロス 全21色 rom&nd official romand glasting color gloss ロムアンド ティント リップ グロス 新作 韓国メイク 韓国コスメ ロムアンド公式ショップ",
      "price": 1320,
      "rating": 4.73,
-     "reviews": 589,
+     "reviews": 590,
      "shopName": "romand_official",
      "shopCode": "asiabnc",
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/asiabnc/cabinet/14468844/14489384/08.jpg?_ex=300x300",
@@ -1661,6 +1661,18 @@
     },
     {
      "rank": 9,
+     "itemCode": "asiabnc:10000349",
+     "itemName": "【ロムアンド公式】ボリュームリップ3点セット rom&nd official ロムアンド リップオイル リップペンシル ザジューシーラスティングティント リップ グロス 新作 韓国メイク 韓国コスメ ロムアンド公式ショップ",
+     "price": 4235,
+     "rating": 4.89,
+     "reviews": 223,
+     "shopName": "romand_official",
+     "shopCode": "asiabnc",
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/asiabnc/cabinet/11939901/imgrc0119101648.jpg?_ex=300x300",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00ti5vo.nrqgi1d3.g00ti5vo.nrqgj765/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fasiabnc%2Flip_set03%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fasiabnc%2Fi%2F10000349%2F&rafcid=wsc_i_is_f22df348-caf1-434d-9f6b-56c437324d01"
+    },
+    {
+     "rank": 10,
      "itemCode": "ludia:10000417",
      "itemName": "韓国コスメ リップ ROMAND ロムアンド リップ ティント ウォーターティント ウォーターグロス rom&nd リップ ロムアンド ティント",
      "price": 1199,
@@ -1672,7 +1684,7 @@
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00snkfo.nrqgi98e.g00snkfo.nrqgjc3f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fludia%2From-l-03%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fludia%2Fi%2F10000417%2F&rafcid=wsc_i_is_f22df348-caf1-434d-9f6b-56c437324d01"
     },
     {
-     "rank": 10,
+     "rank": 11,
      "itemCode": "3ce-shop:10000021",
      "itemName": "【3CE 公式】 ベルベット リップティント 韓国コスメ マット 送料無料 STYLENANDA スタイルナンダ 国内発送",
      "price": 1969,
@@ -1684,7 +1696,7 @@
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00umwno.nrqgia9d.g00umwno.nrqgj424/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2F3ce-shop%2Fce0012%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2F3ce-shop%2Fi%2F10000021%2F&rafcid=wsc_i_is_f22df348-caf1-434d-9f6b-56c437324d01"
     },
     {
-     "rank": 11,
+     "rank": 12,
      "itemCode": "koma:10001054",
      "itemName": "【ロムアンド 公式代理店】 デュイフルウォーターティント rom&nd リップティント ウォーターティント ツヤリップ うるおい 高発色 透明感 グラデーション ナチュラルメイク 韓国コスメ 韓国メイク ピンク ブラウン レッド romand",
      "price": 1320,
@@ -1696,7 +1708,7 @@
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00r7luo.nrqgib15.g00r7luo.nrqgj208/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkoma%2Fromand_dewyful_tint%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkoma%2Fi%2F10001054%2F&rafcid=wsc_i_is_f22df348-caf1-434d-9f6b-56c437324d01"
     },
     {
-     "rank": 13,
+     "rank": 14,
      "itemCode": "storiiy:10000042",
      "itemName": "【Pyt公式】ピュット GENBA LIP TINT ゲンバリップティント 現場リップ ティント ティント 水分膜リップ 色持ちティント うるおい 発色キープ 飲み会リップ 韓国コスメ 化粧品 DASOM ダソム 発色 落ちない 長持ち 口紅 ギフト",
      "price": 1980,
@@ -1708,7 +1720,7 @@
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00unlqo.nrqgi0d1.g00unlqo.nrqgjeb5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fstoriiy%2Fpyt-liptint%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fstoriiy%2Fi%2F10000042%2F&rafcid=wsc_i_is_f22df348-caf1-434d-9f6b-56c437324d01"
     },
     {
-     "rank": 14,
+     "rank": 15,
      "itemCode": "cliojapan:10000647",
      "itemName": "＼エントリーで最大10万ポイント贈呈／★CUコラボ発売★ ムード グロイ ティント (全32色)【PERIPERA（ペリペラ）公式】リップ リップティント リップグロウ 水膜ちゅるリップ ちゅる桃リップ スティック 韓国コスメ うるツヤ リップグロス ピーチ 保湿 ミュートカラー",
      "price": 1390,
@@ -1720,7 +1732,7 @@
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00tasbo.nrqgi749.g00tasbo.nrqgj8f0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcliojapan%2F10000647%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcliojapan%2Fi%2F10000647%2F&rafcid=wsc_i_is_f22df348-caf1-434d-9f6b-56c437324d01"
     },
     {
-     "rank": 16,
+     "rank": 17,
      "itemCode": "dinto:10000029",
      "itemName": "★国内配送★【Dinto公式】ブラーグローイリップティント 全34色 ディント 送料無料 ティント リップ 口紅 グロス リップグロス 韓国コスメ メイクアップ",
      "price": 1870,
@@ -1732,7 +1744,7 @@
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00ulhjo.nrqgie99.g00ulhjo.nrqgj2b4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdinto%2Fblurglowyliptint_c_c0724%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdinto%2Fi%2F10000029%2F&rafcid=wsc_i_is_f22df348-caf1-434d-9f6b-56c437324d01"
     },
     {
-     "rank": 17,
+     "rank": 18,
      "itemCode": "koma:10000854",
      "itemName": "【ロムアンド 公式代理店】 ジューシーラスティングティント ロムアンド ティント リップ ツヤリップ rom&nd リップティント うるおい 高発色 透明感 グラデーション イエベ ブルべ 韓国コスメ 韓国メイク レッド ピンク romand",
      "price": 1320,
@@ -1744,7 +1756,7 @@
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00r7luo.nrqgib15.g00r7luo.nrqgj208/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkoma%2Fromand_juicylastingtint%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkoma%2Fi%2F10000854%2F&rafcid=wsc_i_is_f22df348-caf1-434d-9f6b-56c437324d01"
     },
     {
-     "rank": 18,
+     "rank": 19,
      "itemCode": "missha:10002349",
      "itemName": "A'pieu公式 アピュー ジューシーパン ティント（R）【メール便可】 apieu オピュ 韓国コスメ リニューアル",
      "price": 1430,
@@ -1756,7 +1768,7 @@
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00rhvvo.nrqgi704.g00rhvvo.nrqgj031/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmissha%2F10002349%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmissha%2Fi%2F10002349%2F&rafcid=wsc_i_is_f22df348-caf1-434d-9f6b-56c437324d01"
     },
     {
-     "rank": 19,
+     "rank": 20,
      "itemCode": "ludia:10000419",
      "itemName": "韓国コスメ リップ ティント ROMAND ロムアンド リップ 全20色 ゼロ べルベットティント rom&nd リップ ロムアンド ティント",
      "price": 1199,
@@ -1768,7 +1780,7 @@
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00snkfo.nrqgi98e.g00snkfo.nrqgjc3f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fludia%2From-l-02%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fludia%2Fi%2F10000419%2F&rafcid=wsc_i_is_f22df348-caf1-434d-9f6b-56c437324d01"
     },
     {
-     "rank": 20,
+     "rank": 21,
      "itemCode": "asiabnc:10000347",
      "itemName": "【ロムアンド楽天公式店】シアティンティドスティック 全6色 rom&nd official romand sheer tinted stick 口紅 リップ ティント 韓国コスメ",
      "price": 1000,
@@ -1780,7 +1792,7 @@
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00ti5vo.nrqgi1d3.g00ti5vo.nrqgj765/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fasiabnc%2Fsts%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fasiabnc%2Fi%2F10000347%2F&rafcid=wsc_i_is_f22df348-caf1-434d-9f6b-56c437324d01"
     },
     {
-     "rank": 21,
+     "rank": 22,
      "itemCode": "asiabnc:10000138",
      "itemName": "【ロムアンド公式】デュイフルウォーターティント rom&nd official Dewy ful water tint ティント リップ 韓国メイク 韓国コスメ ロムアンド公式ショップ 訳あり",
      "price": 900,
@@ -1792,7 +1804,7 @@
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00ti5vo.nrqgi1d3.g00ti5vo.nrqgj765/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fasiabnc%2Flip_027%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fasiabnc%2Fi%2F10000138%2F&rafcid=wsc_i_is_f22df348-caf1-434d-9f6b-56c437324d01"
     },
     {
-     "rank": 23,
+     "rank": 24,
      "itemCode": "hincejapan:10000225",
      "itemName": "＼1月1日からP10倍／【hince公式】ニューブラーティント / リップ / ティント / マット / ヒンス / 保湿 / イエベ / ブルべ / 仕込みリップ / ベース / 韓国コスメ / くすみ",
      "price": 1980,
@@ -1804,7 +1816,7 @@
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00ty9fo.nrqgid3d.g00ty9fo.nrqgjdec/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhincejapan%2Fnublurtint%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhincejapan%2Fi%2F10000225%2F&rafcid=wsc_i_is_f22df348-caf1-434d-9f6b-56c437324d01"
     },
     {
-     "rank": 24,
+     "rank": 25,
      "itemCode": "ludia:10000111",
      "itemName": "韓国コスメ リップ ティント ETUDE HOUSE エチュードハウス リップ ティント ディアダーリン ウォータージェル ティント 5g 全8色 ※リニューアル品",
      "price": 900,
@@ -1816,7 +1828,7 @@
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00snkfo.nrqgi98e.g00snkfo.nrqgjc3f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fludia%2Fetd-tint03%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fludia%2Fi%2F10000111%2F&rafcid=wsc_i_is_f22df348-caf1-434d-9f6b-56c437324d01"
     },
     {
-     "rank": 25,
+     "rank": 26,
      "itemCode": "asiabnc:10000056",
      "itemName": "【ロムアンド公式】ロムアンド ザジューシーラスティングティント2+1　rom&nd official The Juicy lasting tint ロムアンド ティント リップ 韓国メイク 韓国コスメ ロムアンド 新作 新発売 リニューアル",
      "price": 2640,
@@ -1828,28 +1840,16 @@
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00ti5vo.nrqgi1d3.g00ti5vo.nrqgj765/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fasiabnc%2Flip_113%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fasiabnc%2Fi%2F10000056%2F&rafcid=wsc_i_is_f22df348-caf1-434d-9f6b-56c437324d01"
     },
     {
-     "rank": 26,
+     "rank": 27,
      "itemCode": "stylenara:10004676",
-     "itemName": "★商品入れ替え新春セール中★ ★6%OFF★送料無料★【国内発送】Laka フルーティーグラムティント ミニ ラカ 韓国コスメ リップティント FRUITY GLAM TINT MINI アウトレット",
+     "itemName": "★商品入れ替え新春セール中★6%OFF★送料無料★【国内発送】Laka フルーティーグラムティント ミニ ラカ 韓国コスメ リップティント FRUITY GLAM TINT MINI アウトレット",
      "price": 1080,
      "rating": 4.65,
      "reviews": 79,
      "shopName": "Stylenara",
      "shopCode": "stylenara",
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/stylenara/cabinet/08771371/stylenara_outlet/outlet-laka-fgtm-1.jpg?_ex=300x300",
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/stylenara/cabinet/08771371/stylenara_outlet/2027newsale/outlet-laka-fgtm-3.jpg?_ex=300x300",
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00rfybo.nrqgi853.g00rfybo.nrqgj305/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fstylenara%2Flaka-fgtm%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fstylenara%2Fi%2F10004676%2F&rafcid=wsc_i_is_f22df348-caf1-434d-9f6b-56c437324d01"
-    },
-    {
-     "rank": 27,
-     "itemCode": "bighitshop:10000004",
-     "itemName": "【平日発送】ロムアンド　グラスティングメルティング バーム　全種類　韓国コスメ　ティント　rom&nd　化粧品　コスメ　大人気　リップ",
-     "price": 950,
-     "rating": 4.53,
-     "reviews": 77,
-     "shopName": "BIGHITSHOP",
-     "shopCode": "bighitshop",
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/bighitshop/cabinet/10124095/11104973/imgrc0098662118.jpg?_ex=300x300",
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00uh8to.nrqgia4a.g00uh8to.nrqgj195/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbighitshop%2From_gmt%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbighitshop%2Fi%2F10000004%2F&rafcid=wsc_i_is_f22df348-caf1-434d-9f6b-56c437324d01"
     }
    ]
   },
@@ -1872,8 +1872,8 @@
      "itemCode": "apr-japan:10000376",
      "itemName": "＼GIFT付き★PDRNアンプル10ml／【公式】トナーパッド 5種｜ゼロ毛穴パッド/コウジ酸ビタトナーパッド/シカトナーパッド/ディープビタCパッド（毛穴 角質 角栓 ブラックヘッド 拭き取りパッド 韓国コスメ medicube メディキューブ ）",
      "price": 2400,
-     "rating": 4.5,
-     "reviews": 868,
+     "rating": 4.51,
+     "reviews": 869,
      "shopName": "medicube公式楽天市場店",
      "shopCode": "apr-japan",
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/apr-japan/cabinet/12153036/14235359/imgrc0148389325.jpg?_ex=300x300",
@@ -2133,15 +2133,15 @@
     },
     {
      "rank": 25,
-     "itemCode": "charimeti:10000403",
-     "itemName": "【リニューアル】WONDER BATH ワンダーバス ベジトックスクレンザー クレンジング メイク落とし WONDER BATH クレンジング 300ml 選べる1個 チョソンア ビューティー /無添加 泡 洗顔 化粧落とし毛穴 スキンケア オーガニック フォーム 国内発送 韓国コスメ",
-     "price": 2550,
-     "rating": 4.39,
-     "reviews": 59,
-     "shopName": "カリメティ 韓国コスメ",
-     "shopCode": "charimeti",
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/charimeti/cabinet/05876460/chosungahbeauty/wonderbath-list1.jpg?_ex=300x300",
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00sxi3o.nrqgi7e8.g00sxi3o.nrqgj7dd/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcharimeti%2Fwonderbath_vegitoks_cleanser1%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcharimeti%2Fi%2F10000403%2F&rafcid=wsc_i_is_f22df348-caf1-434d-9f6b-56c437324d01"
+     "itemCode": "blancnature:10000001",
+     "itemName": "【200円OFFクーポン 12/31迄】【Blanc Nature公式】【送料無料】マジックトラブル洗顔 150ml ニキビクレンジングフォーム 洗顔フォーム 敏感肌 トラブル肌 吹き出物 スキンケア 韓国コスメ 毛穴 男女共用 美肌 鎮静",
+     "price": 3600,
+     "rating": 4.57,
+     "reviews": 60,
+     "shopName": "Blanc Nature楽天市場店",
+     "shopCode": "blancnature",
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/blancnature/cabinet/thumb202612/foam_1224b.jpg?_ex=300x300",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00tlajo.nrqgi9f9.g00tlajo.nrqgjc29/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fblancnature%2Facnefoam%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fblancnature%2Fi%2F10000001%2F&rafcid=wsc_i_is_f22df348-caf1-434d-9f6b-56c437324d01"
     }
    ]
   },
@@ -2201,7 +2201,7 @@
      "itemName": "＼5日迄★最大2,027円OFFクーポン／ [SNSで話題]【公式】アトバリア365 バブルクレンザー 150ml 洗顔フォーム 泡洗顔 泡洗顔フォーム 洗顔料 洗顔 無添加 メンズ ダーマコスメ 敏感肌 低刺激 しみない 保湿ケア 韓国コスメ",
      "price": 2200,
      "rating": 4.62,
-     "reviews": 102,
+     "reviews": 103,
      "shopName": "AESTURA OFFICIAL",
      "shopCode": "aestura-japan",
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/aestura-japan/cabinet/ev/12915154/max2027/ato_cleanser.jpg?_ex=300x300",
@@ -2209,15 +2209,15 @@
     },
     {
      "rank": 24,
-     "itemCode": "blancnature:10000001",
-     "itemName": "【200円OFFクーポン 12/31迄】【Blanc Nature公式】【送料無料】マジックトラブル洗顔 150ml ニキビクレンジングフォーム 洗顔フォーム 敏感肌 トラブル肌 吹き出物 スキンケア 韓国コスメ 毛穴 男女共用 美肌 鎮静",
-     "price": 3600,
-     "rating": 4.56,
+     "itemCode": "charimeti:10000403",
+     "itemName": "【リニューアル】WONDER BATH ワンダーバス ベジトックスクレンザー クレンジング メイク落とし WONDER BATH クレンジング 300ml 選べる1個 チョソンア ビューティー /無添加 泡 洗顔 化粧落とし毛穴 スキンケア オーガニック フォーム 国内発送 韓国コスメ",
+     "price": 2550,
+     "rating": 4.39,
      "reviews": 59,
-     "shopName": "Blanc Nature楽天市場店",
-     "shopCode": "blancnature",
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/blancnature/cabinet/thumb202612/foam_1224b.jpg?_ex=300x300",
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00tlajo.nrqgi9f9.g00tlajo.nrqgjc29/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fblancnature%2Facnefoam%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fblancnature%2Fi%2F10000001%2F&rafcid=wsc_i_is_f22df348-caf1-434d-9f6b-56c437324d01"
+     "shopName": "カリメティ 韓国コスメ",
+     "shopCode": "charimeti",
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/charimeti/cabinet/05876460/chosungahbeauty/wonderbath-list1.jpg?_ex=300x300",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00sxi3o.nrqgi7e8.g00sxi3o.nrqgj7dd/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcharimeti%2Fwonderbath_vegitoks_cleanser1%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcharimeti%2Fi%2F10000403%2F&rafcid=wsc_i_is_f22df348-caf1-434d-9f6b-56c437324d01"
     },
     {
      "rank": 25,
@@ -2253,7 +2253,7 @@
      "itemName": "角質 角栓 毛穴 ケア MJCARE ずぼらん マイルド ピーリングパッド 【30枚入 X 2個 計60枚】トナーパッド 拭き取りパッド 拭き取り化粧水 ずぼら サルチル酸 つるつる 角質ケア AHA BHA PHA 洗い流し不要 防災コスメ 韓国コスメ",
      "price": 1200,
      "rating": 4.54,
-     "reviews": 2182,
+     "reviews": 2183,
      "shopName": "APM24",
      "shopCode": "apm24",
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/apm24/cabinet/mjcare/mj_pad/mj_pad30_2s_th00.jpg?_ex=300x300",
@@ -2265,7 +2265,7 @@
      "itemName": "【エントリーで最大10万ポイント贈呈★12月31日まで！】【 d'Alba ( ダルバ ) 公式 】【 組み合わせ自由！選べる ホワイトトリュフ スプレー セラム 】 ミスト 化粧水 導入美容液 ミスト化粧水 保湿 乾燥 ツヤ ゆらぎ肌 韓国コスメ うるおい ハリ スキンケア 正規品",
      "price": 2020,
      "rating": 4.64,
-     "reviews": 2096,
+     "reviews": 2097,
      "shopName": "dAlba楽天市場店",
      "shopCode": "dalba",
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/dalba/cabinet/d_dalba_serum-02/imgrc0127867874.jpg?_ex=300x300",
@@ -2397,7 +2397,7 @@
      "itemName": "＼5日迄★最大2,027円OFFクーポン／ [高濃度セラミド/楽天1位]【公式】アトバリア365 クリームミスト 120ml 保湿ミスト 化粧水 スプレー 保湿 ミスト ダーマコスメ 敏感肌 乾燥肌 低刺激 スキンケア 韓国 韓コス 韓国コスメ 花粉 メイクの上から AESTURA エストラ",
      "price": 2500,
      "rating": 4.66,
-     "reviews": 487,
+     "reviews": 488,
      "shopName": "AESTURA OFFICIAL",
      "shopCode": "aestura-japan",
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/aestura-japan/cabinet/ev/12915154/max2027/ato_creammist.jpg?_ex=300x300",
@@ -2514,7 +2514,7 @@
     {
      "rank": 25,
      "itemCode": "manyo-official:10000133",
-     "itemName": "【1/1~1/3限定！GIFT+最大44％OFF】【manyo公式】透明肌へ導くガラク3点セット(GIFT付き)韓国コスメ スキンケア 化粧水 美容液 エッセンス マニョ manyo ガラクナイアシン 肌キメ 透明肌 保湿 ナイアシンアミド",
+     "itemName": "【1/1~1/3限定！GIFT+最大44％OFF+ポイント10倍 】【manyo公式】透明肌へ導くガラク3点セット(GIFT付き)韓国コスメ スキンケア 化粧水 美容液 エッセンス マニョ manyo ガラクナイアシン 肌キメ 透明肌 保湿 ナイアシンアミド",
      "price": 6916,
      "rating": 4.52,
      "reviews": 217,
@@ -2670,10 +2670,10 @@
     {
      "rank": 12,
      "itemCode": "skin1004-official:10000228",
-     "itemName": "＼★初売りセール20%OFF★1月1日0:00~／【アンプルパッド1+1セット】【送料無料】SKIN1004 美容液 スキンケア 韓国コスメ アンプル うるおい 保湿 センテラ トーンアップ 毛穴 鎮静 マスクパック トナーパッド 水分 centella",
+     "itemName": "＼★初売りセール20%OFF★~1月16日1:59／【アンプルパッド1+1セット】【送料無料】SKIN1004 美容液 スキンケア 韓国コスメ アンプル うるおい 保湿 センテラ トーンアップ 毛穴 鎮静 マスクパック トナーパッド 水分 centella",
      "price": 4125,
      "rating": 4.91,
-     "reviews": 45,
+     "reviews": 47,
      "shopName": "SKIN1004 OFFICIAL",
      "shopCode": "skin1004-official",
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/skin1004-official/cabinet/11309195/13332425/13332426/imgrc0345676235.jpg?_ex=300x300",
@@ -2682,7 +2682,7 @@
     {
      "rank": 13,
      "itemCode": "skin1004-official:10000153",
-     "itemName": "＼★初売りセール20%OFF★1月1日0:00~／ 【3ステップセット★おまけ付き】★送料無料★保湿 美容液 韓国 コスメ スキンケア トナーパッド ブースター 鎮静 キメ 肌荒れ 水分チャージ クレンジングオイル SKIN1004 導入美容液 レチノール ナイアシンアミド",
+     "itemName": "＼★初売りセール20%OFF★~1月16日1:59／ 【3ステップセット★おまけ付き】★送料無料★保湿 美容液 韓国 コスメ スキンケア トナーパッド ブースター 鎮静 キメ 肌荒れ 水分チャージ クレンジングオイル SKIN1004 導入美容液 レチノール ナイアシンアミド",
      "price": 5500,
      "rating": 4.79,
      "reviews": 42,
@@ -2706,13 +2706,13 @@
     {
      "rank": 15,
      "itemCode": "celimaxjapan:10000029",
-     "itemName": "【celimax公式】＼1/1(金)限定★最大58%OFF！／★朝晩スキンケア5点セット★ブライトニングセラム＋クリーム＋レチナールトナー＋レチナールショットブースター トナーパッド 韓国コスメ 福袋 コスメ セリマックス レチノール トナーパッド 美容液 celimax",
+     "itemName": "【celimax公式】＼1/5(火)マデ★最大50%OFF！／★朝晩スキンケア5点セット★ブライトニングセラム クリーム＋レチナールトナー＋レチナールショットブースター トナーパッド 韓国コスメ 福袋 コスメ セリマックス レチノール トナーパッド 美容液 celimax",
      "price": 6300,
      "rating": 4.16,
      "reviews": 31,
      "shopName": "celimax公式楽天市場店",
      "shopCode": "celimaxjapan",
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/celimaxjapan/cabinet/12950820/14518207/14518319/i26123021045604.jpg?_ex=300x300",
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/celimaxjapan/cabinet/12950820/14518207/14518319/i26123021044502.jpg?_ex=300x300",
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00usm9o.nrqgiad9.g00usm9o.nrqgj3cd/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcelimaxjapan%2Fcmxset00772%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcelimaxjapan%2Fi%2F10000029%2F&rafcid=wsc_i_is_f22df348-caf1-434d-9f6b-56c437324d01"
     },
     {
@@ -2845,7 +2845,7 @@
      "itemName": "【最大1,000円OFFクーポン】【TVで紹介/楽天1位】リップ 唇 縦じわ パック マスク バーム リップパック リップケア リップマスク リップバーム リップスリーピングマスク ラネージュ laneige リップ 韓国 韓国コスメ 韓コス うるおい",
      "price": 2365,
      "rating": 4.62,
-     "reviews": 1879,
+     "reviews": 1880,
      "shopName": "LANEIGE公式 楽天市場店",
      "shopCode": "laneige-r",
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/laneige-r/cabinet/thumb/normal/1212040001_261211.jpg?_ex=300x300",
@@ -2917,7 +2917,7 @@
      "itemName": "＼LINE登録で300円OFF／【公式】レチノール シカ リペア セラム｜イニスフリー innisfree｜美容液 スキンケア 低刺激 保湿 化粧品 肌荒れ 乾燥 毛穴 韓国コスメ 角質ケア エイジングケア 毛穴ケア 脂性肌 化粧品【No.1肌トラブルケア美容液】",
      "price": 3960,
      "rating": 4.45,
-     "reviews": 1042,
+     "reviews": 1043,
      "shopName": "INNISFREE公式ショップ 楽天市場店",
      "shopCode": "innisfree-official",
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/innisfree-official/cabinet/09973004/13716576/131173569_02.jpg?_ex=300x300",
@@ -3038,13 +3038,13 @@
     {
      "rank": 9,
      "itemCode": "biohealboh:10000003",
-     "itemName": "【1日限定★20％クーポン&P10倍★】【BIOHEAL BOH公式】プロバイオダーム 3D リフティングクリーム 50ml+リフィル企画 フェイスクリーム 韓国 スキンケア 保湿 弾力 ラッピング オリーブヤング 韓国コスメ ナイトクリーム 【楽天海外通販】",
+     "itemName": "【初売り★先着最大27％クーポン★】【BIOHEAL BOH公式】プロバイオダーム 3D リフティングクリーム 50ml+リフィル企画 フェイスクリーム 韓国 スキンケア 保湿 弾力 ラッピング オリーブヤング 韓国コスメ ナイトクリーム 【楽天海外通販】",
      "price": 6300,
      "rating": 4.59,
-     "reviews": 1148,
+     "reviews": 1150,
      "shopName": "BIOHEAL BOH公式楽天市場店",
      "shopCode": "biohealboh",
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/biohealboh/cabinet/event/14505175/i26123110411803.jpg?_ex=300x300",
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/biohealboh/cabinet/11641876/12084137/imgrc0111001128.jpg?_ex=300x300",
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00ums4o.nrqgi385.g00ums4o.nrqgjb14/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiohealboh%2Fyp0001%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiohealboh%2Fi%2F10000003%2F&rafcid=wsc_i_is_f22df348-caf1-434d-9f6b-56c437324d01"
     },
     {
@@ -3125,7 +3125,7 @@
      "itemName": "【エントリーで最大10万ポイント贈呈★12月31日まで！】【 d'Alba ( ダルバ ) 公式 】【 ビタトーニング ガルバニック リンクル アイクリーム 15ml 】アイクリーム 振動 目元 美容液 ビタミンC ナイアシンアミド レチノール 保湿 くすみ くま ハリ ツヤ 韓国コスメ",
      "price": 2900,
      "rating": 4.7,
-     "reviews": 461,
+     "reviews": 462,
      "shopName": "dAlba楽天市場店",
      "shopCode": "dalba",
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/dalba/cabinet/d_dalba_eyecream/imgrc0122733111.jpg?_ex=300x300",
@@ -3137,7 +3137,7 @@
      "itemName": "MISSHA公式 ミシャ M プロカバー BBクリーム 35g bbクリーム 下地 ファンデーション 韓国 カバー力 毛穴カバー 日焼け止め 敏感肌 spf42",
      "price": 1650,
      "rating": 4.42,
-     "reviews": 437,
+     "reviews": 438,
      "shopName": "ミシャ日本公式楽天市場店",
      "shopCode": "missha",
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/missha/cabinet/goodsimg2/pro/mpro_bbcream_mv.jpg?_ex=300x300",
@@ -3397,7 +3397,7 @@
      "itemName": "【1月4日までポイント20倍！】【 d'Alba ( ダルバ ) 公式 】【 選べる トーンアップUV下地 SPF50+ PA++++ 50ml 】化粧下地 日焼け止め トーンアップ下地 紫外線 保湿 カバー力 ツヤ肌 乾燥肌 韓国コスメ くすみ 毛穴 敏感肌 UVカット スキンケア",
      "price": 2090,
      "rating": 4.45,
-     "reviews": 2286,
+     "reviews": 2287,
      "shopName": "dAlba楽天市場店",
      "shopCode": "dalba",
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/dalba/cabinet/d_10000072/imgrc0127437949.jpg?_ex=300x300",
@@ -3418,13 +3418,13 @@
     {
      "rank": 7,
      "itemCode": "byurjapan:10000101",
-     "itemName": "＼本日限定ポイント10倍／下地 トーンアップUV 下地 化粧下地 日焼け止め トーンアップ 下地 ツヤ肌 保湿 毛穴カバー くすみ パープル 紫 UV 紫外線 UVカット 紫外線カット 乾燥崩れ防止 カット SPF50+ PA++++ 毛穴 透明感 皮脂 美容液 成分 乾燥 美容 韓国 韓国コスメ",
+     "itemName": "下地 トーンアップUV 下地 化粧下地 日焼け止め トーンアップ 下地 ツヤ肌 保湿 毛穴カバー くすみ パープル 紫 UV 紫外線 UVカット 紫外線カット 乾燥崩れ防止 カット SPF50+ PA++++ 毛穴 透明感 皮脂 美容液 成分 乾燥 美容 韓国 韓国コスメ",
      "price": 2420,
      "rating": 4.48,
      "reviews": 518,
      "shopName": "ByUR 公式 楽天市場店",
      "shopCode": "byurjapan",
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_gold/byurjapan/event/today-p10/a200210-289000.jpg?_ex=300x300",
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/byurjapan/cabinet/basemakeup/toneupuv/toneupuv_rakuten_01.jpg?_ex=300x300",
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00ub5ho.nrqgi9e1.g00ub5ho.nrqgjdc8/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbyurjapan%2Fa200210-289000%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbyurjapan%2Fi%2F10000101%2F&rafcid=wsc_i_is_f22df348-caf1-434d-9f6b-56c437324d01"
     },
     {
@@ -3673,18 +3673,6 @@
    "items": [
     {
      "rank": 1,
-     "itemCode": "cosmelink:10075729",
-     "itemName": "【P5倍★1/1〜1/3 20時〜4h限定】クンダル KUNDAL ネイチャーシャンプー& プロテイントリートメントセット プロテイントリートメント2本セット 500ml×2選べる香りとセット 【ランキングNo.1】 【国内発送 韓国コスメ まとめ買い】",
-     "price": 2580,
-     "rating": 4.7,
-     "reviews": 843,
-     "shopName": "コスメリンク",
-     "shopCode": "cosmelink",
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/cosmelink/cabinet/itemimg/c07418529629-7_cp.jpg?_ex=300x300",
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00pu2mo.nrqgi633.g00pu2mo.nrqgjb68/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcosmelink%2Fc07418529629%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcosmelink%2Fi%2F10075729%2F&rafcid=wsc_i_is_f22df348-caf1-434d-9f6b-56c437324d01"
-    },
-    {
-     "rank": 2,
      "itemCode": "bene-c:10000512",
      "itemName": "【公式】ハニーチェ クリーミーハニー シャンプー & トリートメント セット（各1本）| ヘアケア ダメージ補修 ダメージケア まとまり 保湿 はちみつ サロン品質 韓国人気 送料無料 シャンプー トリートメント セット",
      "price": 1980,
@@ -3696,7 +3684,7 @@
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00q5qmo.nrqgi950.g00q5qmo.nrqgj733/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbene-c%2F8868232%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbene-c%2Fi%2F10000512%2F&rafcid=wsc_i_is_f22df348-caf1-434d-9f6b-56c437324d01"
     },
     {
-     "rank": 3,
+     "rank": 2,
      "itemCode": "balla-japan:10000526",
      "itemName": "【選べる4コ】KUNDALハニー＆マカデミア ネイチャー シャンプー / タンパク質 トリートメント 弱酸性 自然派 植物由来エキス シャンプー/ トリートメント 各500ml ×4個 韓国 ヘアケア クンダル【海外通販】",
      "price": 6270,
@@ -3708,7 +3696,7 @@
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00twdwo.nrqgi1a7.g00twdwo.nrqgj690/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fballa-japan%2Fkundal-shampoo_treatment-x4%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fballa-japan%2Fi%2F10000526%2F&rafcid=wsc_i_is_f22df348-caf1-434d-9f6b-56c437324d01"
     },
     {
-     "rank": 4,
+     "rank": 3,
      "itemCode": "cosmelink:10079890",
      "itemName": "【P5倍★1/1〜1/3 20時〜4h限定】クンダル KUNDAL ハニー&マカデミア ネイチャーシャンプー & プロテイントリートメント 詰替用セット 400ml×2 選べる香り 【韓国シャンプー】 【国内発送 韓国コスメ まとめ買い】",
      "price": 2200,
@@ -3720,7 +3708,7 @@
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00pu2mo.nrqgi633.g00pu2mo.nrqgjb68/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcosmelink%2F1484400218%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcosmelink%2Fi%2F10079890%2F&rafcid=wsc_i_is_f22df348-caf1-434d-9f6b-56c437324d01"
     },
     {
-     "rank": 5,
+     "rank": 4,
      "itemCode": "bene-c:10000435",
      "itemName": "【公式】ハニーチェ クリーミーハニー シャンプー つめかえ【詰め替え用】| ノンシリコンシャンプー 泡立ち ヘアケア ダメージ補修 UVダメージケア まとまり なめらか 指通り 潤い 保湿 はちみつ サロン品質 美容室 韓国人気",
      "price": 770,
@@ -3732,7 +3720,7 @@
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00q5qmo.nrqgi950.g00q5qmo.nrqgj733/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbene-c%2F32308%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbene-c%2Fi%2F10000435%2F&rafcid=wsc_i_is_f22df348-caf1-434d-9f6b-56c437324d01"
     },
     {
-     "rank": 6,
+     "rank": 5,
      "itemCode": "bene-c:10000516",
      "itemName": "【公式】ハニーチェ クリーミーハニー シャンプー&トリートリートメント つめかえ ペアセット(各3個) | ノンシリコンシャンプー ヘアケア ダメージケア まとまり なめらか 保湿 はちみつ サロン品質 韓国人気 詰め替えセット シャンプー トリートメント セット 詰め替え",
      "price": 4620,
@@ -3744,7 +3732,7 @@
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00q5qmo.nrqgi950.g00q5qmo.nrqgj733/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbene-c%2F3230893%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbene-c%2Fi%2F10000516%2F&rafcid=wsc_i_is_f22df348-caf1-434d-9f6b-56c437324d01"
     },
     {
-     "rank": 7,
+     "rank": 6,
      "itemCode": "bene-c:10000515",
      "itemName": "【公式】ハニーチェ クリーミーハニー シャンプー詰め替え（3個）&トリートメント詰め替え（2個）| ノンシリコンシャンプー ヘアケア 補修 ダメージケア まとまり なめらか 保湿 はちみつ サロン品質 韓国人気 詰め替えセット 送料無料",
      "price": 3850,
@@ -3756,7 +3744,7 @@
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00q5qmo.nrqgi950.g00q5qmo.nrqgj733/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbene-c%2F3230839%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbene-c%2Fi%2F10000515%2F&rafcid=wsc_i_is_f22df348-caf1-434d-9f6b-56c437324d01"
     },
     {
-     "rank": 8,
+     "rank": 7,
      "itemCode": "balla-japan:10000525",
      "itemName": "【2コ選択】KUNDALクンダル ハニー＆マカデミア ネイチャー シャンプー/ タンパク質 トリートメン 弱酸性 植物由来エキス シャンプー/ トリートメント 各500ml セット韓国 ヘアケア【海外通販】",
      "price": 3300,
@@ -3768,7 +3756,7 @@
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00twdwo.nrqgi1a7.g00twdwo.nrqgj690/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fballa-japan%2Fkundal-shampoo_treatment-x2%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fballa-japan%2Fi%2F10000525%2F&rafcid=wsc_i_is_f22df348-caf1-434d-9f6b-56c437324d01"
     },
     {
-     "rank": 9,
+     "rank": 8,
      "itemCode": "bene-c:10000440",
      "itemName": "【公式】ハニーチェ クリーミーハニー シャンプー & ヘアマスク 1day お試し(3枚セット) | トライアル ノンシリコンシャンプー 泡立ち ハイダメージケア 集中ケア ヘアケア ダメージケア はちみつ 保湿 指通り サロン品質 美容室 韓国人気 3日分 送料無料 メール便",
      "price": 297,
@@ -3780,7 +3768,7 @@
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00q5qmo.nrqgi950.g00q5qmo.nrqgj733/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbene-c%2F32313%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbene-c%2Fi%2F10000440%2F&rafcid=wsc_i_is_f22df348-caf1-434d-9f6b-56c437324d01"
     },
     {
-     "rank": 10,
+     "rank": 9,
      "itemCode": "beautyeveryday:10000541",
      "itemName": "エラスティン ラブミー ピュアブリーズ スプリングプロローグ パヒューム シャンプー コンデショナー 詰め替え 350ml 2個セット 韓国 トリートメント いい匂い 保湿 ダメージ ツヤ ツヤサラ 集中ケア 香水 ヘアケア ギフト 1位 プレゼント ドンキホーテ さらさら エラスチン",
      "price": 1090,
@@ -3792,7 +3780,7 @@
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00uh2zo.nrqgi213.g00uh2zo.nrqgj838/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbeautyeveryday%2F4985275798899%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbeautyeveryday%2Fi%2F10000541%2F&rafcid=wsc_i_is_f22df348-caf1-434d-9f6b-56c437324d01"
     },
     {
-     "rank": 11,
+     "rank": 10,
      "itemCode": "kanryubijin:10002952",
      "itemName": "シンビ shinbee 固形 石鹸 シンビ 韓方ハーブ石鹸 or ハーブソープ 85g/個 洗顔石鹸 韓国 石鹸 石鹸 韓国 洗顔 石鹸 石鹸 洗顔 高麗人参 固形石鹸 洗顔 石鹸シャンプー 臭い 汚れ 乾燥 毛穴 ザラザラ あせも 肌荒れ 敏感肌 メイク落とし くすみ 毛穴 子ども 石けん",
      "price": 1045,
@@ -3804,7 +3792,7 @@
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00qhn4o.nrqgid5c.g00qhn4o.nrqgj8e0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkanryubijin%2Fshi-her-soa%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkanryubijin%2Fi%2F10002952%2F&rafcid=wsc_i_is_f22df348-caf1-434d-9f6b-56c437324d01"
     },
     {
-     "rank": 12,
+     "rank": 11,
      "itemCode": "kanryubijin:10003682",
      "itemName": "【380mL送料無料】シャンプー shinbee シンビ 3S スカルプシャンプー 韓方 シャンプー 380mL 頭皮ケア スカルプケア ノンシリコン 高麗人参 スカルプ ボリューム ハリ コシ フケ かゆみ 匂い 臭い におい 対策 泡立ち 保湿 ヘアケ 韓国 シャンプー 抜け毛",
      "price": 270,
@@ -3816,7 +3804,7 @@
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00qhn4o.nrqgid5c.g00qhn4o.nrqgj8e0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkanryubijin%2Fshi-3ss-6004%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkanryubijin%2Fi%2F10003682%2F&rafcid=wsc_i_is_f22df348-caf1-434d-9f6b-56c437324d01"
     },
     {
-     "rank": 13,
+     "rank": 12,
      "itemCode": "fashionbeauty:10003994",
      "itemName": "【KERASYS公式】【1000ml×2個】ケラシス デビルズ パフューム シャンプー コンディショナー 選べる2本セット 大容量 香水のような香り 韓国シャンプー ヘアケア ダメージケア",
      "price": 3460,
@@ -3828,7 +3816,7 @@
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00t34bo.nrqgi4b2.g00t34bo.nrqgj77d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffashionbeauty%2Fk_p00000ig2%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ffashionbeauty%2Fi%2F10003994%2F&rafcid=wsc_i_is_f22df348-caf1-434d-9f6b-56c437324d01"
     },
     {
-     "rank": 14,
+     "rank": 13,
      "itemCode": "bene-c:10000538",
      "itemName": "【公式】ハニーチェ クリーミーハニー シャンプー & トリートメント つめかえ ペアセット(各1個) | ノンシリコンシャンプー 泡立ち ヘアケア 補修 ダメージケア まとまり なめらか 保湿 はちみつ サロン品質 韓国人気 詰め替えセット",
      "price": 1540,
@@ -3840,7 +3828,7 @@
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00q5qmo.nrqgi950.g00q5qmo.nrqgj733/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbene-c%2F32308911%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbene-c%2Fi%2F10000538%2F&rafcid=wsc_i_is_f22df348-caf1-434d-9f6b-56c437324d01"
     },
     {
-     "rank": 15,
+     "rank": 14,
      "itemCode": "bene-c:10000433",
      "itemName": "【公式】ハニーチェ クリーミーハニー シャンプー | ノンシリコンシャンプー 泡立ち ヘアケア ダメージ補修 UVダメージケア まとまり なめらか 指通り 潤い 保湿 はちみつ サロン品質 美容室 韓国人気",
      "price": 990,
@@ -3852,7 +3840,7 @@
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00q5qmo.nrqgi950.g00q5qmo.nrqgj733/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbene-c%2F32306%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbene-c%2Fi%2F10000433%2F&rafcid=wsc_i_is_f22df348-caf1-434d-9f6b-56c437324d01"
     },
     {
-     "rank": 16,
+     "rank": 15,
      "itemCode": "grabity-official:10000001",
      "itemName": "【1年満足保証】グラビティシャンプー | 韓国発！毛髪にハリ・コシを与える ボリュームケアシャンプー 30ml / 475ml",
      "price": 1490,
@@ -3864,7 +3852,7 @@
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00urqro.nrqgi6e6.g00urqro.nrqgje73/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgrabity-official%2Fshampoo%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgrabity-official%2Fi%2F10000001%2F&rafcid=wsc_i_is_f22df348-caf1-434d-9f6b-56c437324d01"
     },
     {
-     "rank": 17,
+     "rank": 16,
      "itemCode": "cosmelink:10079891",
      "itemName": "【P5倍★1/1〜1/3 20時〜4h限定】クンダル KUNDAL プロテイン ダメージケア シャンプー&トリートメント セット 500ml+250ml 選べる香り 【国内発送】 【韓国コスメ】",
      "price": 3000,
@@ -3876,7 +3864,7 @@
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00pu2mo.nrqgi633.g00pu2mo.nrqgjb68/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcosmelink%2F1484400188%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcosmelink%2Fi%2F10079891%2F&rafcid=wsc_i_is_f22df348-caf1-434d-9f6b-56c437324d01"
     },
     {
-     "rank": 18,
+     "rank": 17,
      "itemCode": "xation:10000018",
      "itemName": "★送料無料★[JULYME公式] ヘア選べるセット・自然由来成分・韓国コスメ・SNS話題・ブランド香水の香り・JULYME・自然由来・水分・栄養・パフューム・ヘアケア・傷んだ髪・ジュライミー",
      "price": 4843,
@@ -3888,7 +3876,7 @@
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00tk4zo.nrqgi7ee.g00tk4zo.nrqgj2df/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fxation%2F10000015%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fxation%2Fi%2F10000018%2F&rafcid=wsc_i_is_f22df348-caf1-434d-9f6b-56c437324d01"
     },
     {
-     "rank": 19,
+     "rank": 18,
      "itemCode": "skingarden:10010102",
      "itemName": "KUNDAL クンダル 詰め替え 2点セット [GIFT付 正規品扱い店 国内発送] NEW香り追加 シャンプートリートメント ハニーマカデミア ネイチャー プロテイン 400ml 韓国コスメ",
      "price": 2420,
@@ -3900,7 +3888,7 @@
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00s493o.nrqgib95.g00s493o.nrqgjea6/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fskingarden%2F10005663%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fskingarden%2Fi%2F10010102%2F&rafcid=wsc_i_is_f22df348-caf1-434d-9f6b-56c437324d01"
     },
     {
-     "rank": 20,
+     "rank": 19,
      "itemCode": "skingarden:10009795",
      "itemName": "KERASYS ケラシス [大容量1,000ml x 2本セット][国内発送] デビルズ パフュームド シャンプー トリートメント ミッドナイト ファンタジー / ゴージャスムスク 韓国ヘアケア 韓国コスメ",
      "price": 3360,
@@ -3912,7 +3900,7 @@
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00s493o.nrqgib95.g00s493o.nrqgjea6/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fskingarden%2F10005559%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fskingarden%2Fi%2F10009795%2F&rafcid=wsc_i_is_f22df348-caf1-434d-9f6b-56c437324d01"
     },
     {
-     "rank": 21,
+     "rank": 20,
      "itemCode": "azabustore-tokyo:10000071",
      "itemName": "【近藤真彦さん紹介】【公式】美容液クレンジング コスメドルチェ 美容液クレンジング 済州島シトラス 泡 メイク落とし 洗顔 毛穴 パック クレンジングジェル ザクロ 柘榴 韓国 w洗顔不要 毛穴ケア 角質ケア 透明感 韓国 コスメ 公式 送料無料",
      "price": 6740,
@@ -3924,7 +3912,7 @@
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00u7wao.nrqgi918.g00u7wao.nrqgj09a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fazabustore-tokyo%2Fcosmedolce_citrus_2pc_set%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fazabustore-tokyo%2Fi%2F10000071%2F&rafcid=wsc_i_is_f22df348-caf1-434d-9f6b-56c437324d01"
     },
     {
-     "rank": 22,
+     "rank": 21,
      "itemCode": "bene-c:10000514",
      "itemName": "【公式】ハニーチェ クリーミーハニー シャンプー&トリートメント（詰め替え付き）| ノンシリコンシャンプー 泡立ち ヘアケア 補修 ダメージケア まとまり なめらか 潤い 保湿 はちみつ サロン品質 韓国人気 セット商品 送料無料 シャンプー トリートメント セット",
      "price": 3520,
@@ -3936,7 +3924,7 @@
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00q5qmo.nrqgi950.g00q5qmo.nrqgj733/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbene-c%2F88682389%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbene-c%2Fi%2F10000514%2F&rafcid=wsc_i_is_f22df348-caf1-434d-9f6b-56c437324d01"
     },
     {
-     "rank": 23,
+     "rank": 22,
      "itemCode": "santemina:10000101",
      "itemName": "【高評価★4.8】クリームシャンプー クレイクリームシャンプー オールインワン 韓国 韓国シャンプー トリートメント不要 ヘアケア トリートメント コンディショナー サロン サロンシャンプー くせ毛 うねり 髪 泡立たない シャンプー Belloom ベルーム 380g",
      "price": 3980,
@@ -3946,6 +3934,18 @@
      "shopCode": "santemina",
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/santemina/cabinet/thumb/normal/imgrc0108291318.jpg?_ex=300x300",
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00u8e4o.nrqgi499.g00u8e4o.nrqgj7b3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsantemina%2Fbe%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsantemina%2Fi%2F10000101%2F&rafcid=wsc_i_is_f22df348-caf1-434d-9f6b-56c437324d01"
+    },
+    {
+     "rank": 23,
+     "itemCode": "bene-c:10000485",
+     "itemName": "【公式】ハニーチェ クリーミーハニー セット | ノンシリコンシャンプー 洗い流す ハイダメージケア 集中ケア ダメージ予防 UVダメージケア 補修 保湿 ヘアケア はちみつ サロン品質 美容室 韓国人気 セット商品 ボトルセット 送料無料",
+     "price": 2970,
+     "rating": 4.56,
+     "reviews": 36,
+     "shopName": "b-exオンラインショップ",
+     "shopCode": "bene-c",
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/bene-c/cabinet/goods/honeyce/honeyce/3230670.jpg?_ex=300x300",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00q5qmo.nrqgi950.g00q5qmo.nrqgj733/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbene-c%2F3230670%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbene-c%2Fi%2F10000485%2F&rafcid=wsc_i_is_f22df348-caf1-434d-9f6b-56c437324d01"
     }
    ]
   },
@@ -4169,6 +4169,18 @@
     },
     {
      "rank": 19,
+     "itemCode": "unove-official:10000003",
+     "itemName": "【公式】 シルク ヘア オイル エッセンス 70ml 送料無料 ヘアオイル ヘアエッセンス 韓国ヘアケア ヘアケア ダメージケア アノブ UNOVE 洗い流さない スタイリングオイル",
+     "price": 2430,
+     "rating": 4.7,
+     "reviews": 23,
+     "shopName": "UNOVE_official",
+     "shopCode": "unove-official",
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/unove-official/cabinet/11850490/11850549/13713319/imgrc0122449773.jpg?_ex=300x300",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00uocvo.nrqgib9b.g00uocvo.nrqgj746/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Funove-official%2Fun0009%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Funove-official%2Fi%2F10000003%2F&rafcid=wsc_i_is_f22df348-caf1-434d-9f6b-56c437324d01"
+    },
+    {
+     "rank": 20,
      "itemCode": "aromatica:10000032",
      "itemName": "【 アロマティカ 公式 】【 リチュアル ヘア オイル ラベンダー & パチュリ 50ml 】 ノンシリコン 洗い流さない トリートメント 美容液オイル ダメージ補修 キューティクル パサつき 毛先 さっぱり ヘアケア 韓国 コスメ 化粧品 AROMATICA ツヤ 栄養 補給",
      "price": 2650,
@@ -4178,18 +4190,6 @@
      "shopCode": "aromatica",
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/aromatica/cabinet/a1201/800.jpg?_ex=300x300",
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00ugweo.nrqgi73c.g00ugweo.nrqgj1b8/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Faromatica%2Fa1201%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Faromatica%2Fi%2F10000032%2F&rafcid=wsc_i_is_f22df348-caf1-434d-9f6b-56c437324d01"
-    },
-    {
-     "rank": 20,
-     "itemCode": "unove-official:10000003",
-     "itemName": "【公式】 シルク ヘア オイル エッセンス 70ml 送料無料 ヘアオイル ヘアエッセンス 韓国ヘアケア ヘアケア ダメージケア アノブ UNOVE 洗い流さない スタイリングオイル",
-     "price": 2430,
-     "rating": 4.68,
-     "reviews": 22,
-     "shopName": "UNOVE_official",
-     "shopCode": "unove-official",
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/unove-official/cabinet/11850490/11850549/13713319/imgrc0122449773.jpg?_ex=300x300",
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00uocvo.nrqgib9b.g00uocvo.nrqgj746/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Funove-official%2Fun0009%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Funove-official%2Fi%2F10000003%2F&rafcid=wsc_i_is_f22df348-caf1-434d-9f6b-56c437324d01"
     },
     {
      "rank": 21,
@@ -4521,15 +4521,15 @@
     },
     {
      "rank": 24,
-     "itemCode": "amorepacific:10003323",
-     "itemName": "【ILLIYOON 公式】 ヒアルロン モイスチャー 水分 クリーム 100ml 【 イリユン 】 保湿 潤い 顔 ボディ 肌 弾力 乾燥 肌バリア 敏感肌 低刺激 ジェルクリーム 韓国 コスメ スキン ケア 保湿クリーム ボディクリーム",
-     "price": 1807,
-     "rating": 5.0,
+     "itemCode": "petitfee-koelf:10000085",
+     "itemName": "2個セット首年輪ケア・送料無料【Petitfee公式プチフェ】 【首ケア】ゴールドネッククリーム(50ml)＆ゴールドネックパック5枚入り　韓国コスメ/首ケア フェイスパック 保湿 ハリケア スキンケア ネック",
+     "price": 3800,
+     "rating": 4.5,
      "reviews": 2,
-     "shopName": "AMOREMALL",
-     "shopCode": "amorepacific",
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/amorepacific/cabinet/illiyoon/111271261a/800.jpg?_ex=300x300",
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00tbhno.nrqgi742.g00tbhno.nrqgjc63/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Famorepacific%2F111271261a%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Famorepacific%2Fi%2F10003323%2F&rafcid=wsc_i_is_f22df348-caf1-434d-9f6b-56c437324d01"
+     "shopName": "Petitfee&Koelf",
+     "shopCode": "petitfee-koelf",
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/petitfee-koelf/cabinet/08679407/09936456/compass1695365401.jpg?_ex=300x300",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00u4gfo.nrqgif83.g00u4gfo.nrqgjd40/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpetitfee-koelf%2Fneck-set-cream-pack%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fpetitfee-koelf%2Fi%2F10000085%2F&rafcid=wsc_i_is_f22df348-caf1-434d-9f6b-56c437324d01"
     }
    ]
   }
